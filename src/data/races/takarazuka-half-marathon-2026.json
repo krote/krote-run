@@ -137,7 +137,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T08:49:25.205Z",
-  "updated_at": "2026-11-17T15:12:10.602Z",
+  "updated_at": "2026-11-28T13:36:56.523Z",
   "_metadata": {
     "data_source": "公式サイト（https://takarazuka-half.com/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -200,7 +200,7 @@
   "completion_gifts": [],
   "venue_name_ja": "花のみち河川敷会場（10マイル・クォーター）／末広中央公園会場（ファミリー3km・ゴール）",
   "venue_name_en": "Hana-no-Michi Riverside Venue (10-mile and quarter marathon) / Suehiro Chuo Park Venue (Family 3km and finish)",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "兵庫県宝塚市栄町1丁目（花のみち）",
+  "start_lat": 34.80835,
+  "start_lng": 135.344788
 }

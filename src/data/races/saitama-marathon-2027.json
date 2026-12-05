@@ -108,7 +108,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-06-27T00:00:00Z",
-  "updated_at": "2026-11-27T23:11:31.768Z",
+  "updated_at": "2026-11-28T13:36:53.322Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -186,7 +186,7 @@
   "completion_gifts": [],
   "venue_name_ja": "GMOアリーナさいたま（さいたまスーパーアリーナ）",
   "venue_name_en": "GMO Arena Saitama (Saitama Super Arena)",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "埼玉県さいたま市中央区新都心8",
+  "start_lat": 35.896194,
+  "start_lng": 139.630676
 }

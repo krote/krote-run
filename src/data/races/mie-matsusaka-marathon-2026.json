@@ -112,7 +112,7 @@
   ],
   "result": null,
   "created_at": "2026-03-15T00:00:00Z",
-  "updated_at": "2026-11-17T15:08:31.862Z",
+  "updated_at": "2026-11-28T13:36:49.073Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -240,7 +240,7 @@
   ],
   "venue_name_ja": "クラギ文化ホール前",
   "venue_name_en": "Kuragi Culture Hall (Front)",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "三重県松阪市川井町690",
+  "start_lat": 34.578339,
+  "start_lng": 136.518692
 }

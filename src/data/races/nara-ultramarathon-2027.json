@@ -104,7 +104,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T09:30:24.009Z",
-  "updated_at": "2026-11-17T15:09:26.024Z",
+  "updated_at": "2026-11-28T13:36:51.197Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.r-wellness.com/nara/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -177,6 +177,6 @@
   "venue_name_ja": "藤原宮跡 朝堂院西門跡",
   "venue_name_en": "Fujiwara Palace Site, West Gate of Chodoin",
   "venue_address": "〒634-0073 奈良県橿原市縄手町324",
-  "start_lat": null,
-  "start_lng": null
+  "start_lat": 34.500206,
+  "start_lng": 135.802979
 }

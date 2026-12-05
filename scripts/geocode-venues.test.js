@@ -7,7 +7,7 @@
 
 const { test, describe, mock } = require('node:test');
 const assert = require('node:assert/strict');
-const { isInJapan, extractCoords, buildGeocodingUrl, geocodeAll } = require('./geocode-venues');
+const { isInJapan, extractCoords, buildGeocodingUrl, normalizeAddress, geocodeAll } = require('./geocode-venues');
 
 // ── isInJapan ────────────────────────────────────────────────────────
 
@@ -94,7 +94,41 @@ describe('extractCoords', () => {
 
 // ── buildGeocodingUrl ────────────────────────────────────────────────
 
+// ── normalizeAddress ─────────────────────────────────────────────────
+// 国土地理院APIは先頭に郵便番号があると結果を返さない（2026-11-28 確認）
+
+describe('normalizeAddress', () => {
+  test('先頭の「〒xxx-xxxx 」を除去する', () => {
+    assert.equal(normalizeAddress('〒634-0073 奈良県橿原市縄手町324'), '奈良県橿原市縄手町324');
+  });
+
+  test('〒なし・全角ハイフン・全角数字・全角スペースの郵便番号も除去する', () => {
+    assert.equal(normalizeAddress('634-0073 奈良県橿原市縄手町324'), '奈良県橿原市縄手町324');
+    assert.equal(normalizeAddress('〒６３４－００７３　奈良県橿原市縄手町324'), '奈良県橿原市縄手町324');
+    assert.equal(normalizeAddress('〒6340073奈良県橿原市縄手町324'), '奈良県橿原市縄手町324');
+  });
+
+  test('末尾の括弧書き（全角・半角）を除去する', () => {
+    assert.equal(normalizeAddress('〒174-0041 東京都板橋区舟渡4丁目7（受付場所）'), '東京都板橋区舟渡4丁目7');
+    assert.equal(normalizeAddress('東京都板橋区舟渡4丁目7 (受付)'), '東京都板橋区舟渡4丁目7');
+  });
+
+  test('郵便番号も括弧も無い住所はそのまま（前後の空白のみ除去）', () => {
+    assert.equal(normalizeAddress('  長野県南佐久郡南牧村大字野辺山120 '), '長野県南佐久郡南牧村大字野辺山120');
+  });
+
+  test('番地中の数字列（郵便番号形式でないもの）は除去しない', () => {
+    assert.equal(normalizeAddress('東京都千代田区丸の内1-1'), '東京都千代田区丸の内1-1');
+  });
+});
+
 describe('buildGeocodingUrl', () => {
+  test('郵便番号を除去した住所で問い合わせる', () => {
+    const url = buildGeocodingUrl('〒634-0073 奈良県橿原市縄手町324');
+    const q = decodeURIComponent(new URL(url).searchParams.get('q'));
+    assert.equal(q, '奈良県橿原市縄手町324');
+  });
+
   test('住所をURLエンコードして国土地理院のエンドポイントを返す', () => {
     const url = buildGeocodingUrl('長野市南長野運動公園総合運動場');
     assert.ok(url.startsWith('https://msearch.gsi.go.jp/address-search/AddressSearch'));
@@ -137,8 +171,20 @@ describe('geocodeAll', () => {
   });
 
   test('進捗は log に1件1行で渡す（住所と結果を同じ行にまとめる）', async () => {
+    // 実データは全件座標済みになり得るため、座標未設定の大会を置いた一時ディレクトリで検証する
+    const os = require('node:os');
+    const fs = require('node:fs');
+    const path = require('node:path');
+    const racesDir = fs.mkdtempSync(path.join(os.tmpdir(), 'geocode-test-'));
+    fs.writeFileSync(path.join(racesDir, 'sample-2027.json'), JSON.stringify({
+      id: 'sample-2027', venue_address: '〒100-0005 東京都千代田区丸の内1丁目', start_lat: null, start_lng: null,
+    }));
     const lines = [];
-    await geocodeAll({ dryRun: true, fetchFn: async () => null, _delayMs: 0, log: (l) => lines.push(l) });
+    try {
+      await geocodeAll({ dryRun: true, racesDir, fetchFn: async () => null, _delayMs: 0, log: (l) => lines.push(l) });
+    } finally {
+      fs.rmSync(racesDir, { recursive: true, force: true });
+    }
     assert.ok(lines.length > 0, 'log に出力されていない');
     assert.ok(lines.some((l) => /: ".+" → 結果なし（スキップ）$/.test(l)), '住所と結果が同じ行に出ていない');
   });

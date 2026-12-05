@@ -205,7 +205,7 @@
   ],
   "result": null,
   "created_at": "2026-10-24T00:00:00Z",
-  "updated_at": "2026-10-31T15:14:53.194Z",
+  "updated_at": "2026-11-28T13:36:37.357Z",
   "_metadata": {
     "data_source": "公式サイト（https://shining-foundation.wixsite.com/5shikisakura）およびRUNNET大会ページ（raceId=401835）の公開情報から作成（2026-10-24）",
     "data_accuracy_notes": [
@@ -292,7 +292,7 @@
   ],
   "venue_name_ja": "足立区荒川江北橋緑地",
   "venue_name_en": "Arakawa Kohokubashi Ryokuchi (Adachi)",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "東京都足立区（荒川河川敷 江北橋緑地）",
+  "start_lat": 35.775002,
+  "start_lng": 139.804733
 }

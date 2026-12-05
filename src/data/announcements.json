@@ -119,5 +119,16 @@
     "link_href": "/races",
     "link_label_ja": "大会一覧を見る",
     "link_label_en": "Browse all races"
+  },
+  {
+    "slug": "2026-12-06-race-data-update",
+    "date": "2026-12-06",
+    "title_ja": "2大会の情報を更新しました",
+    "title_en": "2 Races Updated",
+    "body_ja": "以下の2大会の情報を各公式サイトの最新内容に更新しました。\n・いすみ健康マラソン（12/6・千葉県いすみ市）\n・リバーサイドマラソン淀川大会【上流コース】（1/31・大阪府大阪市）\n主な更新内容は、参加賞・完走賞です。",
+    "body_en": "We've updated the following 2 races with the latest information from their official websites:\n- Isumi Health Marathon (Dec 6, Isumi, Chiba)\n- Riverside Marathon Yodogawa (Upstream Course) (Jan 31, Osaka)\nUpdates mainly cover participation and finisher gifts.",
+    "link_href": "/races",
+    "link_label_ja": "大会一覧を見る",
+    "link_label_en": "Browse all races"
   }
 ]

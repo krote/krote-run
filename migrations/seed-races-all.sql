@@ -1,5 +1,5 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-11-28T13:37:19.255Z
+-- 生成日時: 2026-12-05T22:32:56.145Z
 -- 対象ファイル数: 212 件（既存 2 件はskip）
 
 -- ==================
@@ -9281,8 +9281,8 @@ INSERT INTO races (
   NULL,
   NULL,
   NULL,
-  NULL,
-  NULL,
+  '都会に近い「身近な田舎＝いすみ」を舞台に、のんびり、楽しく走りませんか!?',
+  'Enjoy a relaxed, fun run in Isumi, the countryside close to the city!',
   NULL,
   NULL,
   NULL,
@@ -9292,7 +9292,7 @@ INSERT INTO races (
   35.300663,
   140.387711,
   '2026-11-15T08:37:17.362Z',
-  '2026-11-21T05:26:40.988Z'
+  '2026-12-05T22:31:55.724Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -20378,7 +20378,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-11-21T05:28:23.855Z',
-  '2026-11-27T23:11:21.077Z'
+  '2026-12-05T22:32:34.073Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -20433,6 +20433,8 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('riverside-marathon-yodogawa-2027', '5k', 5, 50, '', 100, 3500, NULL, '5kmの部', '5 km', NULL, NULL, NULL, NULL, NULL, '[]', 3);
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
   ('riverside-marathon-yodogawa-2027', '西中島南方駅', 'Nishinakajima-Minamigata Station', '', 'Osaka Metro御堂筋線「西中島南方駅」2番出口より南へ徒歩5分', '5 min walk south from Exit 2 of Nishinakajima-Minamigata Station (Osaka Metro Midosuji Line)', 0, 0, 5, 1, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('riverside-marathon-yodogawa-2027', '["other"]', '大会オリジナル記念シューズケース', 'Original commemorative shoe case', NULL, 0);
 
 -- ==================
 -- 佐渡トキマラソン (sado-toki-marathon-2026)

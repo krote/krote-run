@@ -593,3 +593,42 @@ describe('collectAnnouncementInputs（#201）', () => {
     assert.deepEqual(updated, []);
   });
 });
+
+describe('revertChecksums（抽出失敗時のハッシュ巻き戻し）', () => {
+  const { revertChecksums } = require('./index');
+
+  test('既存URLは hash だけ前回値に戻し、last_checked は今回の値を残す', () => {
+    const checksums = {
+      'https://a.example/': { hash: 'new', last_checked: '2026-12-06T00:00:00Z', race_id: 'r' },
+    };
+    const previous = {
+      'https://a.example/': { hash: 'old', last_checked: '2026-11-27T00:00:00Z', race_id: 'r' },
+    };
+    revertChecksums(checksums, previous, ['https://a.example/']);
+    assert.deepEqual(checksums['https://a.example/'], {
+      hash: 'old', last_checked: '2026-12-06T00:00:00Z', race_id: 'r',
+    });
+  });
+
+  test('今回初めて登録したURLはエントリごと消し、次回も新規として検出させる', () => {
+    const checksums = {
+      'https://b.example/': { hash: 'new', last_checked: '2026-12-06T00:00:00Z', race_id: 'r' },
+    };
+    revertChecksums(checksums, {}, ['https://b.example/']);
+    assert.equal('https://b.example/' in checksums, false);
+  });
+
+  test('指定していないURLには触れない', () => {
+    const checksums = {
+      'https://a.example/': { hash: 'new-a', last_checked: 't', race_id: 'r' },
+      'https://c.example/': { hash: 'new-c', last_checked: 't', race_id: 'r' },
+    };
+    const previous = {
+      'https://a.example/': { hash: 'old-a', last_checked: 't0', race_id: 'r' },
+      'https://c.example/': { hash: 'old-c', last_checked: 't0', race_id: 'r' },
+    };
+    revertChecksums(checksums, previous, ['https://a.example/']);
+    assert.equal(checksums['https://a.example/'].hash, 'old-a');
+    assert.equal(checksums['https://c.example/'].hash, 'new-c');
+  });
+});

@@ -177,13 +177,25 @@
       "closing_time": "13:46"
     }
   ],
-  "access_points": [],
+  "access_points": [
+    {
+      "station_name_ja": "福山駅",
+      "station_name_en": "Fukuyama Station",
+      "station_code": "",
+      "transport_to_venue_ja": "JR福山駅から車で10分。バスは「エフピコアリーナふくやま前」下車",
+      "transport_to_venue_en": "10 min by car from JR Fukuyama Station; or take a bus and get off at Efpico Arena Fukuyama-mae",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": null,
+      "is_primary": true
+    }
+  ],
   "nearby_spots": [],
   "weather_history": [],
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T09:04:04.793Z",
-  "updated_at": "2026-11-17T15:12:51.349Z",
+  "updated_at": "2026-12-05T22:48:31.107Z",
   "_metadata": {
     "data_source": "公式サイト（https://race.rdc-run.com/series/hiroshima/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -196,9 +208,10 @@
       "公式ページ内では当日スケジュール上のスタート時刻が9:30（1マイルは9:33）。大会要項では複数日開催と記載されている。",
       "会場住所は受付場所（芦田川かわまち広場）の住所。",
       "年間プランやポイント利用、会員限定エントリー（10%割引など）の条件がある。表示の参加費は通常料金。",
-      "2026-11-17: 自動クロールで更新"
+      "2026-11-17: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-17",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [

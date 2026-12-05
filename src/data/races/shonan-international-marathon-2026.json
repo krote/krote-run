@@ -151,20 +151,22 @@
       "station_name_ja": "大磯駅",
       "station_name_en": "Oiso Station",
       "station_code": "",
-      "transport_to_venue_ja": "大会当日は無料シャトルバスを運行",
-      "transport_to_venue_en": "Free shuttle bus available on race day",
+      "transport_to_venue_ja": "無料シャトルバス（5:30から随時運行、乗車約10分）／徒歩約3.5km・約45分",
+      "transport_to_venue_en": "Free shuttle bus from 5:30 (about 10 min ride) / about 3.5 km, 45 min walk",
       "latitude": 0,
       "longitude": 0,
+      "walk_minutes": 45,
       "is_primary": true
     },
     {
       "station_name_ja": "二宮駅",
       "station_name_en": "Ninomiya Station",
       "station_code": "",
-      "transport_to_venue_ja": "大会当日は無料シャトルバスを運行",
-      "transport_to_venue_en": "Free shuttle bus available on race day",
+      "transport_to_venue_ja": "無料シャトルバス（5:30から随時運行、乗車約10分）／徒歩約3km・約40分",
+      "transport_to_venue_en": "Free shuttle bus from 5:30 (about 10 min ride) / about 3 km, 40 min walk",
       "latitude": 0,
       "longitude": 0,
+      "walk_minutes": 40,
       "is_primary": false
     }
   ],
@@ -194,7 +196,7 @@
   ],
   "result": null,
   "created_at": "2026-03-15T00:00:00Z",
-  "updated_at": "2026-11-28T13:36:55.458Z",
+  "updated_at": "2026-12-05T22:48:16.779Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -204,9 +206,10 @@
       "2026-07-27: 自動クロールで更新",
       "2026-08-24: 自動クロールで更新",
       "2026-09-18: 自動クロールで更新",
-      "2026-11-21: 自動クロールで更新"
+      "2026-11-21: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-05",
     "detail_level": "medium"
   },
   "entry_periods": [

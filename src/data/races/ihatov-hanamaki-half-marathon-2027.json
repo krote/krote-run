@@ -18,8 +18,8 @@
   "entry_start_date": "2026-11-28",
   "entry_end_date": "2027-02-28",
   "reception_type": "pre_mail",
-  "reception_note_ja": "ナンバーカードと計測タグ（ランナーズチップ）は大会の10日前までに郵送され、当日の受付はない（第14回大会の例）。参加賞の引き換えは前日と当日に花巻市総合体育館で行う。忘れた場合の再発行は手数料1,500円。",
-  "reception_note_en": "Bibs and timing tags (RunnersChip) are mailed at least 10 days before the race; there is no race-day check-in (as at the 14th edition). Participation gifts are collected at Hanamaki City General Gymnasium on the day before and on race day. Reissue costs 1,500 yen if forgotten.",
+  "reception_note_ja": "ナンバーカードと計測タグ（ランナーズチップ）は大会の10日前までに郵送され、事前送付のため受付はない。参加賞の引き換えは4月24日（土）15:00〜18:00と4月25日（日）6:30〜13:00に花巻市総合体育館 第2アリーナで行う。忘れた場合の再発行は手数料1,500円。",
+  "reception_note_en": "Bibs and timing tags (RunnersChip) are mailed at least 10 days before the race, so no bib check-in is needed. Participation gifts are collected at Hanamaki City General Gymnasium, 2nd Arena, on April 24 (Sat) 15:00-18:00 and April 25 (Sun) 6:30-13:00. Reissue costs 1,500 yen if forgotten.",
   "tags": [],
   "course_gpx_file": null,
   "course_info": {
@@ -100,14 +100,14 @@
         "towel",
         "local_product"
       ],
-      "description_ja": "大会オリジナルTシャツ・スポーツタオル・エーデルワイン ハーフボトル（360ml）から1つを選択（第14回大会の例。ワインは20歳以上）",
-      "description_en": "Choice of an original T-shirt, a sports towel, or a half bottle (360 ml) of Edelwein wine (as at the 14th edition; wine for ages 20 and over)",
+      "description_ja": "大会オリジナルTシャツ・スポーツタオル・エーデルワイン ハーフボトル（360ml）から1つを選択（申込後の変更不可。ワイン選択は20歳以上）",
+      "description_en": "Choice of an original T-shirt, a sports towel, or a half bottle (360 ml) of Edelwein wine (cannot be changed after entry; wine for ages 20 and over)",
       "image": null
     }
   ],
   "result": null,
   "created_at": "2026-11-21T05:40:15.221Z",
-  "updated_at": "2026-11-27T23:09:50.918Z",
+  "updated_at": "2026-12-05T22:45:44.727Z",
   "_metadata": {
     "data_source": "公式サイト（https://hanamaki-half.jp/）の公開情報から作成（2026-11-21）",
     "data_accuracy_notes": [
@@ -116,9 +116,10 @@
       "参加料は第15回が未発表のため categories[].entry_fee は null とし、第14回の金額を各種目の説明に記載した",
       "entry_capacity 3,000名は第14回大会の定員（全種目合計）",
       "certification JAAF は第14回の大会概要の「日本陸上競技連盟公認コース」による",
-      "2026-11-27: 自動クロールで更新"
+      "2026-11-27: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-27",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [

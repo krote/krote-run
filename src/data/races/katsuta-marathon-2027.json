@@ -64,7 +64,56 @@
       "start_time": ""
     }
   ],
-  "aid_stations": [],
+  "aid_stations": [
+    {
+      "distance_km": 7,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 11,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 16,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 21,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 26,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 31,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 37,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    },
+    {
+      "distance_km": 40,
+      "offerings_ja": null,
+      "offerings_en": null,
+      "is_featured": false
+    }
+  ],
   "checkpoints": [],
   "access_points": [
     {
@@ -116,14 +165,15 @@
   ],
   "result": null,
   "created_at": "2026-08-31T13:33:14.228Z",
-  "updated_at": "2026-09-03T14:52:07.730Z",
+  "updated_at": "2026-12-05T22:46:22.208Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
       "2026-08-31: 自動クロールで katsuta-marathon-2026 を元に2027年大会ファイルを新規作成",
-      "2026-08-31: info_urlsの/info/abbott/がHTTP 404だったため、公式サイトの現在のページ構成を確認し/abbott/（AbbottWMM年代別世界ランキング大会加盟についてのページ）に修正。ラベルも実態に合わせて「AbbottWMM加盟情報」に変更"
+      "2026-08-31: info_urlsの/info/abbott/がHTTP 404だったため、公式サイトの現在のページ構成を確認し/abbott/（AbbottWMM年代別世界ランキング大会加盟についてのページ）に修正。ラベルも実態に合わせて「AbbottWMM加盟情報」に変更",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-08-31",
+    "last_verified": "2026-12-05",
     "detail_level": "medium"
   },
   "entry_periods": [

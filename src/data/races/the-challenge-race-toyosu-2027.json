@@ -9,8 +9,8 @@
   "prefecture": "13",
   "city_ja": "江東区",
   "city_en": "Koto City",
-  "description_ja": "東京・豊洲の豊洲ぐるり公園を使用する日本陸連公認の記録挑戦型マラソン大会。全長5kmの周回コースは高低差1.5m以内のフラットな高速コースで、フルマラソン・30km・ハーフマラソン・10km・5km・1マイルの6種目を実施する。目標タイム別にペーサーが配置され、給水ではドリンクとジェルが提供される。",
-  "description_en": "A JAAF-certified, record-oriented race held at Toyosu Gururi Park in Koto City, Tokyo. The flat, fast 5km loop course has an elevation difference of 1.5m or less, and the event offers six categories: full marathon, 30km, half marathon, 10km, 5km and 1 mile. Pacers are provided for different target times, and drinks and gels are available at the aid stations.",
+  "description_ja": "東京・豊洲の豊洲市場前の海沿いを往復する、日本陸連公認の記録挑戦型マラソン大会。1周3kmの折り返しコースは高低差1.5m以内のフラットな高速コースで、フルマラソン・30km・ハーフマラソン・10km・5km・1マイルの6種目を実施する。目標タイム別に11グループのペーサーが配置され、給水所ではドリンクとジェルが提供される。",
+  "description_en": "A JAAF-certified, record-oriented race held along the seaside in front of Toyosu Market in Koto City, Tokyo. The flat, fast 3km out-and-back loop course has an elevation difference of 1.5m or less, and the event offers six categories: full marathon, 30km, half marathon, 10km, 5km and 1 mile. Pacers are provided in 11 target-time groups, and drinks and gels are available at the aid station.",
   "official_url": "https://race.rdc-run.com/event/tokyo-toyosu/",
   "entry_fee": null,
   "entry_fee_by_category": true,
@@ -18,8 +18,8 @@
   "entry_start_date": "2026-09-27",
   "entry_end_date": "2027-03-23",
   "reception_type": "race_day",
-  "reception_note_ja": "ゼッケン等の事前送付はなし。当日8:00〜9:00に受付場所（豊洲ぐるり公園 花木とモニュメント広場前）でエントリーサイトの決済ページを提示してゼッケン等を受け取る。受付時間に遅れると出走できない。",
-  "reception_note_en": "Race numbers are not mailed in advance. On race day, between 8:00 and 9:00, show the payment page of the entry site at the reception area (in front of the Flowering Trees and Monument Plaza, Toyosu Gururi Park) to receive your bib and other items. Runners who miss the reception hours cannot start.",
+  "reception_note_ja": "ゼッケン等の事前送付はなし。当日8:00〜9:00に受付場所（新豊洲さくら広場 コース沿い階段付近（海側））でエントリーサイトの決済ページを提示してゼッケン等を受け取る。受付時間に遅れると出走できない。",
+  "reception_note_en": "Race numbers are not mailed in advance. On race day, between 8:00 and 9:00, show the payment page of the entry site at the reception area (near the stairs along the course on the seaside of Shin-Toyosu Sakura Plaza) to receive your bib and other items. Runners who miss the reception hours cannot start.",
   "tags": [
     "フラットコース",
     "高低差1.5m以内",
@@ -34,8 +34,8 @@
     "certification": [
       "JAAF"
     ],
-    "highlights_ja": "豊洲ぐるり公園の全長5kmの周回コース。高低差1.5m以内のフラットな高速コースで、日本陸連公認。",
-    "highlights_en": "A 5km loop course in Toyosu Gururi Park. The flat, fast course has an elevation difference of 1.5m or less and is JAAF-certified.",
+    "highlights_ja": "豊洲市場前の海沿いを往復する1周3kmの折り返しコース。高低差1.5m以内のフラットな高速コースで、日本陸連公認。",
+    "highlights_en": "A 3km out-and-back loop course along the seaside in front of Toyosu Market. The flat, fast course has an elevation difference of 1.5m or less and is JAAF-certified.",
     "notes_ja": null,
     "notes_en": null
   },
@@ -127,15 +127,9 @@
   ],
   "aid_stations": [
     {
-      "distance_km": 1.2,
-      "offerings_ja": "ドリンク（アミノバイタルGOLD）",
-      "offerings_en": "Drinks (Amino Vital GOLD)",
-      "is_featured": false
-    },
-    {
-      "distance_km": 4.9,
-      "offerings_ja": "ドリンク（アミノバイタルGOLD）・ジェル（アミノショット パーフェクトエネルギー、スタート1時間後に設置）",
-      "offerings_en": "Drinks (Amino Vital GOLD) and gels (Amino Shot Perfect Energy, set out one hour after the start)",
+      "distance_km": 2.6,
+      "offerings_ja": "ドリンク（アミノバイタルGOLD）・ジェル（アミノショット パーフェクトエネルギー、スタート1時間後に設置）。豊洲大橋付近の海側、復路のみ利用可",
+      "offerings_en": "Drinks (Amino Vital GOLD) and gels (Amino Shot Perfect Energy, set out one hour after the start). Located on the seaside near Toyosu Ohashi Bridge; available on the return leg only",
       "is_featured": false
     }
   ],
@@ -175,14 +169,14 @@
   ],
   "access_points": [
     {
-      "station_name_ja": "豊洲駅",
-      "station_name_en": "Toyosu Station",
+      "station_name_ja": "市場前駅",
+      "station_name_en": "Shijomae Station",
       "station_code": "",
-      "transport_to_venue_ja": "徒歩3分",
-      "transport_to_venue_en": "3 min walk",
+      "transport_to_venue_ja": "徒歩10分",
+      "transport_to_venue_en": "10 min walk",
       "latitude": 0,
       "longitude": 0,
-      "walk_minutes": 3,
+      "walk_minutes": 10,
       "is_primary": true
     }
   ],
@@ -191,7 +185,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T09:25:04.943Z",
-  "updated_at": "2026-11-21T05:29:13.435Z",
+  "updated_at": "2026-12-05T22:49:09.222Z",
   "_metadata": {
     "data_source": "公式サイト（https://race.rdc-run.com/event/tokyo-toyosu/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -205,9 +199,10 @@
       "会場住所は受付場所の住所（東京都江東区豊洲2丁目3）。",
       "エントリーページは設計プレビューのため、情報源としては使用していない。",
       "2026-11-17: 自動クロールで更新",
-      "2026-11-21: 自動クロールで更新"
+      "2026-11-21: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [
@@ -254,7 +249,7 @@
   "completion_gifts": [],
   "venue_name_ja": "豊洲ぐるり公園マラソンコース",
   "venue_name_en": "Toyosu Gururi Park Marathon Course",
-  "venue_address": "東京都江東区豊洲2丁目3",
+  "venue_address": "東京都江東区豊洲6丁目",
   "start_lat": 35.652561,
   "start_lng": 139.792892
 }

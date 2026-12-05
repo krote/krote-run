@@ -119,5 +119,16 @@
     "link_href": "/races",
     "link_label_ja": "大会一覧を見る",
     "link_label_en": "Browse all races"
+  },
+  {
+    "slug": "2026-12-06-race-data-update",
+    "date": "2026-12-06",
+    "title_ja": "13大会の情報を更新しました",
+    "title_en": "13 Races Updated",
+    "body_ja": "以下の13大会の情報を各公式サイトの最新内容に更新しました。\n・いすみ健康マラソン（12/6・千葉県いすみ市）\n・湘南国際マラソン（12/6・神奈川県大磯町〜江の島）\n・東京都北区赤羽年の瀬マラソン（12/12・東京都北区）\n・富士山マラソン（12/13・山梨県富士河口湖町）\n・THE CHALLENGE RACE NAGOYA（1/17・愛知県名古屋市）\n・THE CHALLENGE RACE HIROSHIMA（1/23・広島県福山市）\n・勝田全国マラソン（1/31・茨城県ひたちなか市）\n・リバーサイドマラソン淀川大会【上流コース】（1/31・大阪府大阪市）\n・愛媛マラソン（2/7・愛媛県松山市）\n・石岡つくばねハーフマラソン（2/14・茨城県石岡市）\n・THE CHALLENGE RACE TOYOSU（3/27・東京都江東区）\n・イーハトーブ花巻ハーフマラソン大会（4/25・岩手県花巻市）\n・奈良ウルトラマラソン（5/30・奈良県橿原市）\n主な更新内容は、エントリー期間、アクセス、コース情報、参加賞・完走賞、エイドステーション、受付方法です。",
+    "body_en": "We've updated the following 13 races with the latest information from their official websites:\n- Isumi Health Marathon (Dec 6, Isumi, Chiba)\n- Shonan International Marathon (Dec 6, Oiso to Enoshima, Kanagawa)\n- Tokyo Kita-ku Akabane Year-End Marathon (Dec 12, Kita, Tokyo)\n- Mt. Fuji Marathon (Dec 13, Fujikawaguchiko, Yamanashi)\n- THE CHALLENGE RACE NAGOYA (Jan 17, Nagoya, Aichi)\n- THE CHALLENGE RACE HIROSHIMA (Jan 23, Fukuyama, Hiroshima)\n- Katsuta National Marathon (Jan 31, Hitachinaka, Ibaraki)\n- Riverside Marathon Yodogawa (Upstream Course) (Jan 31, Osaka)\n- Ehime Marathon (Feb 7, Matsuyama, Ehime)\n- Ishioka Tsukubane Half Marathon (Feb 14, Ishioka, Ibaraki)\n- THE CHALLENGE RACE TOYOSU (Mar 27, Koto, Tokyo)\n- Ihatov Hanamaki Half Marathon (Apr 25, Hanamaki, Iwate)\n- Nara Ultramarathon (May 30, Kashihara, Nara)\nUpdates mainly cover entry periods, access, course information, participation and finisher gifts, aid stations, and check-in procedures.",
+    "link_href": "/races",
+    "link_label_ja": "大会一覧を見る",
+    "link_label_en": "Browse all races"
   }
 ]

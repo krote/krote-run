@@ -343,6 +343,25 @@ function saveChecksums(checksums) {
   fs.writeFileSync(CHECKSUMS_FILE, JSON.stringify(checksums, null, 2) + '\n', 'utf-8');
 }
 
+/**
+ * LLM 抽出に失敗したレースのハッシュを前回値に戻す。
+ * 戻さないと次回の crawl で「変更なし」と判定され、そのページの更新を取りこぼす。
+ * last_checked は今回の値を残す（取得自体は成功しているため）。前回エントリが無い URL は削除し、次回も新規として扱わせる。
+ * @param {object} checksums - 更新後のチェックサム（破壊的に変更する）
+ * @param {object} previous - crawl 前のエントリ（URL → エントリ。無い URL は未登録だったもの）
+ * @param {string[]} urls - 巻き戻す URL
+ */
+function revertChecksums(checksums, previous, urls) {
+  for (const url of urls) {
+    const prev = previous[url];
+    if (!prev) {
+      delete checksums[url];
+    } else if (checksums[url]) {
+      checksums[url] = { ...checksums[url], hash: prev.hash };
+    }
+  }
+}
+
 // ── HTML処理 ─────────────────────────────────────────────────────
 
 function cleanHtml(html) {
@@ -579,6 +598,8 @@ async function run(options = {}) {
     }
 
     process.stdout.write(`[${race.id}] `);
+    // 抽出に失敗したときにハッシュを戻せるよう、crawl 前のエントリを控えておく
+    const previous = Object.fromEntries(urls.filter((u) => checksums[u]).map((u) => [u, { ...checksums[u] }]));
     const results = await crawlRace(race, checksums, dryRun);
     const forcedReasons = getForcedExtractionReasons(race);
     const forceExtract = forcedReasons.length > 0;
@@ -622,19 +643,17 @@ async function run(options = {}) {
       if (forceExtract && !hasRealChange) {
         summary.forced.push({ race_id: race.id, race_name: race.name_ja, reasons: forcedReasons });
       }
-      changedRaces.push({ race, changedTexts });
+      // 巻き戻し対象はハッシュが変わった URL のみ（強制抽出の無変更ページは戻す必要がない）
+      const changedUrls = results.filter((r) => r.status === 'changed' || r.status === 'new').map((r) => r.url);
+      changedRaces.push({ race, changedTexts, previous, changedUrls });
     }
-  }
-
-  if (!dryRun) {
-    saveChecksums(checksums);
   }
 
   // ── LLM抽出フェーズ ──────────────────────────────────────────
   if (changedRaces.length > 0) {
     console.log(`\n[extract] 変更が検出された ${changedRaces.length}件のレースを抽出中...\n`);
 
-    for (const { race, changedTexts } of changedRaces) {
+    for (const { race, changedTexts, previous, changedUrls } of changedRaces) {
       process.stdout.write(`[extract] ${race.id} ... `);
       try {
         const { extracted: rawExtracted, meta, truncated } = await extractFromPages(race, changedTexts, extractOptions);
@@ -695,8 +714,16 @@ async function run(options = {}) {
       } catch (err) {
         console.error(`エラー: ${err.message}`);
         summary.errors.push({ race_id: race.id, url: '(extract)', error: err.message });
+        // 抽出できなかった変更を次回の crawl で再検出させる
+        if (!dryRun) revertChecksums(checksums, previous, changedUrls);
       }
     }
+  }
+
+  // チェックサムは抽出の後に保存する。抽出前に保存すると、抽出中に失敗・中断したとき
+  // 未抽出の変更が「確認済み」として残り、次回の crawl で検出されなくなる
+  if (!dryRun) {
+    saveChecksums(checksums);
   }
 
   // ── ジオコーディングフェーズ ──────────────────────────────────
@@ -820,5 +847,5 @@ if (require.main === module && shouldRelaunchWithExtraCa(process.env)) {
     process.exit(1);
   });
 } else {
-  module.exports = { computeHash, hasChanged, buildUrlsToCheck, getLatestFilesPerSeries, discoverInfoLinks, isMissingCriticalFields, getForcedExtractionReasons, isPastRace, isEditionTransition, buildExtractOptions, accumulateLlmUsage, emptyLlmUsage, fetchPageText, fetchPage, isPdfBytes, extractPdfText, SPARSE_PDF_CHARS, isUrlExpired, recordFetchFailure, findRelinkCandidates, EXPIRE_AFTER_5XX, collectAnnouncementInputs };
+  module.exports = { computeHash, hasChanged, buildUrlsToCheck, getLatestFilesPerSeries, discoverInfoLinks, isMissingCriticalFields, getForcedExtractionReasons, isPastRace, isEditionTransition, buildExtractOptions, accumulateLlmUsage, emptyLlmUsage, fetchPageText, fetchPage, isPdfBytes, extractPdfText, SPARSE_PDF_CHARS, isUrlExpired, recordFetchFailure, findRelinkCandidates, EXPIRE_AFTER_5XX, collectAnnouncementInputs, revertChecksums };
 }

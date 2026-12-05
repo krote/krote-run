@@ -2102,3 +2102,13 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
 - `migrations/seed-races-all.sql`: 再生成。ローカル D1 への投入成功を確認
 - `validate-races.js` の警告23件は変更前と同じ（既存の参加費未設定等）
 - 未対応: 座標を補完した29大会の移動時間計算（NAVITIME API 232リクエスト）と、stg・本番 D1 への反映
+
+## 2026-12-06 crawl: LLM 抽出に失敗したレースのチェックサムを巻き戻す
+
+12-06 の crawl で `claude` のセッション切れにより LLM 抽出が全件失敗したが、チェックサムは抽出前に保存されていたため新しいハッシュのまま残った。続けて再実行した crawl では、それらのページが「変更なし」と判定されて抽出対象から外れ、更新が2大会にとどまった（`main` 時点との比較でハッシュが変わっていた大会は65件）。#238 はクローズし、`main` のチェックサムから再実行する。
+
+- `tools/crawl/index.js`
+  - `revertChecksums()` を追加。抽出に失敗したレースの変更・新規 URL について、ハッシュを crawl 前の値に戻す（`last_checked` は今回の値を残す。未登録だった URL はエントリごと削除）
+  - `run()`: crawl 前のエントリを控え、抽出の `catch` で `revertChecksums()` を呼ぶ
+  - `saveChecksums()` を抽出フェーズの後に移動。抽出中に異常終了したときも、未抽出の変更が確認済みとして残らない
+- テスト: `tools/crawl/index.test.js` に `revertChecksums` のケースを3件追加（`pnpm run test:tools` 572件 pass）

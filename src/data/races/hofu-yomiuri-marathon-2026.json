@@ -71,7 +71,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-03-15T00:00:00Z",
-  "updated_at": "2026-09-04T14:10:39.204Z",
+  "updated_at": "2026-11-28T13:36:42.701Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -168,7 +168,7 @@
   ],
   "venue_name_ja": "ダイキョーニシカワ スクエア ソルトアリーナ防府",
   "venue_name_en": "Daikyo Nishikawa Square Salt Arena Hofu",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "山口県防府市浜方174-1",
+  "start_lat": 34.023911,
+  "start_lng": 131.568024
 }

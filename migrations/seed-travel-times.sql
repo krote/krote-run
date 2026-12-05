@@ -2188,3 +2188,1853 @@ ON CONFLICT(race_id, hub_id) DO UPDATE SET
   departure_time = excluded.departure_time,
   calculated_at = excluded.calculated_at;
 
+-- 追加: 2026-11-28 calc-travel-times.js（33大会・264行）
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'sapporo', 273, NULL, '2026-11-28T13:20:25.545Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'sendai', 163, NULL, '2026-11-28T13:20:25.910Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'tokyo', 46, NULL, '2026-11-28T13:20:26.590Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'nagoya', 166, NULL, '2026-11-28T13:20:27.000Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'osaka', 245, NULL, '2026-11-28T13:20:27.516Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'kyoto', 228, NULL, '2026-11-28T13:20:27.943Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'hiroshima', 313, NULL, '2026-11-28T13:20:28.357Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2026', 'fukuoka', 252, NULL, '2026-11-28T13:20:28.730Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'sapporo', 273, NULL, '2026-11-28T13:20:29.562Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'sendai', 163, NULL, '2026-11-28T13:20:29.933Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'tokyo', 46, NULL, '2026-11-28T13:20:30.517Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'nagoya', 166, NULL, '2026-11-28T13:20:31.030Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'osaka', 245, NULL, '2026-11-28T13:20:31.456Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'kyoto', 228, NULL, '2026-11-28T13:20:31.883Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'hiroshima', 313, NULL, '2026-11-28T13:20:32.314Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('akabane-trial-2027', 'fukuoka', 252, NULL, '2026-11-28T13:20:32.727Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'sapporo', 455, NULL, '2026-11-28T13:20:33.449Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'sendai', 409, NULL, '2026-11-28T13:20:33.922Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'tokyo', 325, NULL, '2026-11-28T13:20:34.621Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'nagoya', 223, NULL, '2026-11-28T13:20:34.994Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'osaka', 182, NULL, '2026-11-28T13:20:35.468Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'kyoto', 211, NULL, '2026-11-28T13:20:35.881Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'hiroshima', 203, NULL, '2026-11-28T13:20:36.303Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ako-gishi-marathon-2026', 'fukuoka', 259, NULL, '2026-11-28T13:20:36.842Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'sapporo', 390, NULL, '2026-11-28T13:20:37.500Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'sendai', 214, NULL, '2026-11-28T13:20:37.884Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'tokyo', 292, NULL, '2026-11-28T13:20:38.435Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'nagoya', 411, NULL, '2026-11-28T13:20:38.836Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'osaka', 438, NULL, '2026-11-28T13:20:39.391Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'kyoto', 473, NULL, '2026-11-28T13:20:39.805Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'hiroshima', 513, NULL, '2026-11-28T13:20:40.290Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('aomori-sakura-marathon-2027', 'fukuoka', 453, NULL, '2026-11-28T13:20:40.659Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'sapporo', 430, NULL, '2026-11-28T13:20:41.244Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'sendai', 376, NULL, '2026-11-28T13:20:41.650Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'tokyo', 317, NULL, '2026-11-28T13:20:42.613Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'nagoya', 216, NULL, '2026-11-28T13:20:43.021Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'osaka', 163, NULL, '2026-11-28T13:20:43.467Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'kyoto', 203, NULL, '2026-11-28T13:20:43.828Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'hiroshima', 246, NULL, '2026-11-28T13:20:44.149Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('awaji-island-trail-2026', 'fukuoka', 302, NULL, '2026-11-28T13:20:44.502Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'sapporo', 577, NULL, '2026-11-28T13:20:45.203Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'sendai', 479, NULL, '2026-11-28T13:20:45.686Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'tokyo', 352, NULL, '2026-11-28T13:20:46.514Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'nagoya', 441, NULL, '2026-11-28T13:20:46.988Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'osaka', 516, NULL, '2026-11-28T13:20:47.538Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'kyoto', 505, NULL, '2026-11-28T13:20:48.055Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'hiroshima', 603, NULL, '2026-11-28T13:20:48.473Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('challenge-fuji5lakes-2027', 'fukuoka', 554, NULL, '2026-11-28T13:20:49.071Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'sapporo', 294, NULL, '2026-11-28T13:20:49.769Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'sendai', 268, NULL, '2026-11-28T13:20:50.175Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'tokyo', 129, NULL, '2026-11-28T13:21:55.896Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'nagoya', 244, NULL, '2026-11-28T13:21:56.343Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'osaka', 290, NULL, '2026-11-28T13:21:56.858Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'kyoto', 306, NULL, '2026-11-28T13:21:57.310Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'hiroshima', 330, NULL, '2026-11-28T13:21:57.761Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-aqualine-marathon-2027', 'fukuoka', 271, NULL, '2026-11-28T13:21:58.213Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'sapporo', 336, NULL, '2026-11-28T13:21:58.918Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'sendai', 251, NULL, '2026-11-28T13:21:59.385Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'tokyo', 113, NULL, '2026-11-28T13:21:59.999Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'nagoya', 227, NULL, '2026-11-28T13:22:00.465Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'osaka', 306, NULL, '2026-11-28T13:22:01.034Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'kyoto', 289, NULL, '2026-11-28T13:22:01.528Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'hiroshima', 390, NULL, '2026-11-28T13:22:02.111Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('chiba-ichigo-marathon-2027', 'fukuoka', 315, NULL, '2026-11-28T13:22:02.597Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'sapporo', 499, NULL, '2026-11-28T13:22:03.377Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'sendai', 421, NULL, '2026-11-28T13:22:03.876Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'tokyo', 278, NULL, '2026-11-28T13:22:04.548Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'nagoya', 351, NULL, '2026-11-28T13:22:05.188Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'osaka', 435, NULL, '2026-11-28T13:22:05.871Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'kyoto', 418, NULL, '2026-11-28T13:22:06.447Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'hiroshima', 526, NULL, '2026-11-28T13:22:06.903Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('fuji-marathon-festa-2027', 'fukuoka', 476, NULL, '2026-11-28T13:22:07.364Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'sapporo', 358, NULL, '2026-11-28T13:22:07.974Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'sendai', 331, NULL, '2026-11-28T13:22:08.338Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'tokyo', 188, NULL, '2026-11-28T13:22:09.189Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'nagoya', 98, NULL, '2026-11-28T13:22:09.509Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'osaka', 192, NULL, '2026-11-28T13:22:10.029Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'kyoto', 175, NULL, '2026-11-28T13:22:10.561Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'hiroshima', 275, NULL, '2026-11-28T13:22:10.955Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('gamagori-bayside-trail-2027', 'fukuoka', 297, NULL, '2026-11-28T13:22:11.339Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'sapporo', 417, NULL, '2026-11-28T13:22:11.950Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'sendai', 186, NULL, '2026-11-28T13:22:12.306Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'tokyo', 281, NULL, '2026-11-28T13:22:12.998Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'nagoya', 400, NULL, '2026-11-28T13:22:13.358Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'osaka', 388, NULL, '2026-11-28T13:22:13.837Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'kyoto', 427, NULL, '2026-11-28T13:22:14.240Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'hiroshima', 512, NULL, '2026-11-28T13:22:14.712Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('higashine-sakuranbo-marathon-2027', 'fukuoka', 451, NULL, '2026-11-28T13:22:15.202Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'sapporo', 510, NULL, '2026-11-28T13:22:15.795Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'sendai', 421, NULL, '2026-11-28T13:22:16.260Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'tokyo', 353, NULL, '2026-11-28T13:22:16.824Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'nagoya', 354, NULL, '2026-11-28T13:22:17.209Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'osaka', 341, NULL, '2026-11-28T13:22:17.667Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'kyoto', 349, NULL, '2026-11-28T13:22:18.068Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'hiroshima', 261, NULL, '2026-11-28T13:22:18.372Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('hita-hinamatsuri-marathon-2027', 'fukuoka', 168, NULL, '2026-11-28T13:22:18.689Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'sapporo', 546, NULL, '2026-11-28T13:22:19.246Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'sendai', 484, NULL, '2026-11-28T13:22:19.623Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'tokyo', 384, NULL, '2026-11-28T13:22:20.252Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'nagoya', 376, NULL, '2026-11-28T13:22:20.747Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'osaka', 374, NULL, '2026-11-28T13:22:21.282Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'kyoto', 408, NULL, '2026-11-28T13:22:21.691Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'hiroshima', 321, NULL, '2026-11-28T13:22:22.038Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ibusuki-nanohana-2027', 'fukuoka', 230, NULL, '2026-11-28T13:22:22.395Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'sapporo', 389, NULL, '2026-11-28T13:23:28.139Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'sendai', 166, NULL, '2026-11-28T13:23:28.589Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'tokyo', 278, NULL, '2026-11-28T13:23:29.219Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'nagoya', 401, NULL, '2026-11-28T13:23:29.624Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'osaka', 359, NULL, '2026-11-28T13:23:30.197Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'kyoto', 398, NULL, '2026-11-28T13:23:30.577Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'hiroshima', 482, NULL, '2026-11-28T13:23:30.978Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ihatov-hanamaki-half-marathon-2027', 'fukuoka', 423, NULL, '2026-11-28T13:23:31.357Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'sapporo', 312, NULL, '2026-11-28T13:23:32.261Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'sendai', 181, NULL, '2026-11-28T13:23:32.844Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'tokyo', 87, NULL, '2026-11-28T13:23:33.462Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'nagoya', 208, NULL, '2026-11-28T13:23:34.128Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'osaka', 286, NULL, '2026-11-28T13:23:34.828Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'kyoto', 269, NULL, '2026-11-28T13:23:35.562Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'hiroshima', 360, NULL, '2026-11-28T13:23:36.231Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('kisetsu-no-saiko-half-marathon-2027', 'fukuoka', 291, NULL, '2026-11-28T13:23:36.845Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'sapporo', 307, NULL, '2026-11-28T13:23:37.558Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'sendai', 173, NULL, '2026-11-28T13:23:37.933Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'tokyo', 81, NULL, '2026-11-28T13:23:38.410Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'nagoya', 198, NULL, '2026-11-28T13:23:38.824Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'osaka', 277, NULL, '2026-11-28T13:23:39.379Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'kyoto', 260, NULL, '2026-11-28T13:23:39.861Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'hiroshima', 361, NULL, '2026-11-28T13:23:40.366Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('koedo-oedo-200k-2027', 'fukuoka', 286, NULL, '2026-11-28T13:23:40.812Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'sapporo', 307, NULL, '2026-11-28T13:23:41.589Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'sendai', 220, NULL, '2026-11-28T13:23:42.063Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'tokyo', 84, NULL, '2026-11-28T13:23:42.677Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'nagoya', 204, NULL, '2026-11-28T13:23:43.242Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'osaka', 283, NULL, '2026-11-28T13:23:44.267Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'kyoto', 266, NULL, '2026-11-28T13:23:44.993Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'hiroshima', 357, NULL, '2026-11-28T13:23:45.615Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('moriya-half-marathon-2027', 'fukuoka', 286, NULL, '2026-11-28T13:23:46.251Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'sapporo', 152, NULL, '2026-11-28T13:23:47.026Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'sendai', 356, NULL, '2026-11-28T13:23:47.686Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'tokyo', 342, NULL, '2026-11-28T13:23:48.611Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'nagoya', 384, NULL, '2026-11-28T13:23:49.332Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'osaka', 403, NULL, '2026-11-28T13:23:49.932Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'kyoto', 442, NULL, '2026-11-28T13:23:50.548Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'hiroshima', 527, NULL, '2026-11-28T13:23:51.115Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('sapporo-international-ski-marathon-2027', 'fukuoka', 478, NULL, '2026-11-28T13:23:51.684Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'sapporo', 386, NULL, '2026-11-28T13:23:52.682Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'sendai', 241, NULL, '2026-11-28T13:23:53.173Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'tokyo', 152, NULL, '2026-11-28T13:23:53.955Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'nagoya', 272, NULL, '2026-11-28T13:23:54.517Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'osaka', 347, NULL, '2026-11-28T13:23:55.113Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'kyoto', 333, NULL, '2026-11-28T13:23:55.729Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'hiroshima', 426, NULL, '2026-11-28T13:25:01.316Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('shinrinkoen-winter-marathon-2026', 'fukuoka', 365, NULL, '2026-11-28T13:25:01.846Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'sapporo', 430, NULL, '2026-11-28T13:25:02.752Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'sendai', 385, NULL, '2026-11-28T13:25:03.384Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'tokyo', 300, NULL, '2026-11-28T13:25:04.145Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'nagoya', 199, NULL, '2026-11-28T13:25:04.852Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'osaka', 158, NULL, '2026-11-28T13:25:05.320Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'kyoto', 186, NULL, '2026-11-28T13:25:05.734Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'hiroshima', 194, NULL, '2026-11-28T13:25:06.447Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tatsuno-umeshio-marathon-2027', 'fukuoka', 257, NULL, '2026-11-28T13:25:06.911Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'sapporo', 287, NULL, '2026-11-28T13:25:07.621Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'sendai', 173, NULL, '2026-11-28T13:25:08.023Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'tokyo', 63, NULL, '2026-11-28T13:25:08.670Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'nagoya', 184, NULL, '2026-11-28T13:25:09.230Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'osaka', 263, NULL, '2026-11-28T13:25:09.752Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'kyoto', 246, NULL, '2026-11-28T13:25:10.279Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'hiroshima', 326, NULL, '2026-11-28T13:25:10.692Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-goat-2026', 'fukuoka', 266, NULL, '2026-11-28T13:25:11.192Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'sapporo', 419, NULL, '2026-11-28T13:25:12.165Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'sendai', 384, NULL, '2026-11-28T13:25:12.730Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'tokyo', 288, NULL, '2026-11-28T13:25:13.425Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'nagoya', 186, NULL, '2026-11-28T13:25:14.062Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'osaka', 157, NULL, '2026-11-28T13:25:14.539Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'kyoto', 174, NULL, '2026-11-28T13:25:14.992Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'hiroshima', 110, NULL, '2026-11-28T13:25:15.478Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-hiroshima-2027', 'fukuoka', 181, NULL, '2026-11-28T13:25:16.016Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'sapporo', 296, NULL, '2026-11-28T13:25:16.711Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'sendai', 294, NULL, '2026-11-28T13:25:17.064Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'tokyo', 151, NULL, '2026-11-28T13:25:17.734Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'nagoya', 32, NULL, '2026-11-28T13:25:18.035Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'osaka', 125, NULL, '2026-11-28T13:25:18.481Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'kyoto', 111, NULL, '2026-11-28T13:25:18.845Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'hiroshima', 212, NULL, '2026-11-28T13:25:19.271Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-nagoya-2027', 'fukuoka', 204, NULL, '2026-11-28T13:25:19.638Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'sapporo', 293, NULL, '2026-11-28T13:25:20.212Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'sendai', 248, NULL, '2026-11-28T13:25:20.746Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'tokyo', 185, NULL, '2026-11-28T13:25:21.418Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'nagoya', 84, NULL, '2026-11-28T13:25:21.752Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'osaka', 19, NULL, '2026-11-28T13:25:22.122Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'kyoto', 71, NULL, '2026-11-28T13:25:22.412Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'hiroshima', 142, NULL, '2026-11-28T13:25:22.733Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-osaka-2027', 'fukuoka', 198, NULL, '2026-11-28T13:25:23.193Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'sapporo', 254, NULL, '2026-11-28T13:25:24.020Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'sendai', 177, NULL, '2026-11-28T13:25:24.433Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'tokyo', 31, NULL, '2026-11-28T13:25:25.141Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'nagoya', 154, NULL, '2026-11-28T13:25:25.543Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'osaka', 229, NULL, '2026-11-28T13:25:26.047Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'kyoto', 216, NULL, '2026-11-28T13:25:26.466Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'hiroshima', 295, NULL, '2026-11-28T13:25:26.907Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-toyosu-2027', 'fukuoka', 233, NULL, '2026-11-28T13:25:27.301Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'sapporo', 265, NULL, '2026-11-28T13:26:33.012Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'sendai', 189, NULL, '2026-11-28T13:26:33.353Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'tokyo', 46, NULL, '2026-11-28T13:26:34.061Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'nagoya', 110, NULL, '2026-11-28T13:26:34.524Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'osaka', 186, NULL, '2026-11-28T13:26:34.988Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'kyoto', 172, NULL, '2026-11-28T13:26:35.416Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'hiroshima', 273, NULL, '2026-11-28T13:26:35.839Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('the-challenge-race-yokohama-2027', 'fukuoka', 242, NULL, '2026-11-28T13:26:36.264Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'sapporo', 384, NULL, '2026-11-28T13:26:37.050Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'sendai', 299, NULL, '2026-11-28T13:26:37.454Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'tokyo', 158, NULL, '2026-11-28T13:26:38.284Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'nagoya', 275, NULL, '2026-11-28T13:26:38.693Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'osaka', 354, NULL, '2026-11-28T13:26:39.251Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'kyoto', 337, NULL, '2026-11-28T13:26:39.882Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'hiroshima', 438, NULL, '2026-11-28T13:26:40.299Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('togane-kujukuri-naminori-half-marathon-2027', 'fukuoka', 363, NULL, '2026-11-28T13:26:40.737Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'sapporo', 467, NULL, '2026-11-28T13:26:41.357Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'sendai', 463, NULL, '2026-11-28T13:26:41.745Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'tokyo', 319, NULL, '2026-11-28T13:26:42.430Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'nagoya', 317, NULL, '2026-11-28T13:26:42.836Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'osaka', 276, NULL, '2026-11-28T13:26:43.246Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'kyoto', 305, NULL, '2026-11-28T13:26:43.654Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'hiroshima', 313, NULL, '2026-11-28T13:26:44.043Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tottori-marathon-2027', 'fukuoka', 369, NULL, '2026-11-28T13:26:44.395Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'sapporo', 537, NULL, '2026-11-28T13:26:45.634Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'sendai', 516, NULL, '2026-11-28T13:26:46.123Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'tokyo', 388, NULL, '2026-11-28T13:26:46.735Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'nagoya', 438, NULL, '2026-11-28T13:26:47.121Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'osaka', 373, NULL, '2026-11-28T13:26:47.555Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'kyoto', 411, NULL, '2026-11-28T13:26:47.992Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'hiroshima', 411, NULL, '2026-11-28T13:26:48.382Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuno-osuzu-marathon-2027', 'fukuoka', 306, NULL, '2026-11-28T13:26:48.729Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'sapporo', 569, NULL, '2026-11-28T13:26:49.419Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'sendai', 520, NULL, '2026-11-28T13:26:49.861Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'tokyo', 433, NULL, '2026-11-28T13:26:50.545Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'nagoya', 331, NULL, '2026-11-28T13:26:50.923Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'osaka', 298, NULL, '2026-11-28T13:26:51.357Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'kyoto', 319, NULL, '2026-11-28T13:26:51.777Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'hiroshima', 300, NULL, '2026-11-28T13:26:52.177Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('tsuyama-kamogo-full-marathon-2027', 'fukuoka', 355, NULL, '2026-11-28T13:26:52.580Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'sapporo', 244, NULL, '2026-11-28T13:26:53.204Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'sendai', 144, NULL, '2026-11-28T13:26:53.651Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'tokyo', 22, NULL, '2026-11-28T13:26:54.344Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'nagoya', 142, NULL, '2026-11-28T13:26:54.780Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'osaka', 221, NULL, '2026-11-28T13:26:55.265Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'kyoto', 204, NULL, '2026-11-28T13:28:00.930Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'hiroshima', 283, NULL, '2026-11-28T13:28:01.342Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('ueno-no-mori-half-marathon-2026', 'fukuoka', 223, NULL, '2026-11-28T13:28:01.770Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'sapporo', 528, NULL, '2026-11-28T13:28:02.380Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'sendai', 555, NULL, '2026-11-28T13:28:02.861Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'tokyo', 478, NULL, '2026-11-28T13:28:03.641Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'nagoya', 386, NULL, '2026-11-28T13:28:04.402Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'osaka', 319, NULL, '2026-11-28T13:28:04.847Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'kyoto', 374, NULL, '2026-11-28T13:28:05.327Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'hiroshima', 445, NULL, '2026-11-28T13:28:05.785Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('umenosato-trail-run-2027', 'fukuoka', 459, NULL, '2026-11-28T13:28:06.351Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'sapporo', 273, NULL, '2026-11-28T13:28:07.043Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'sendai', 189, NULL, '2026-11-28T13:28:07.546Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'tokyo', 57, NULL, '2026-11-28T13:28:08.117Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'nagoya', 175, NULL, '2026-11-28T13:28:08.598Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'osaka', 254, NULL, '2026-11-28T13:28:09.078Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'kyoto', 237, NULL, '2026-11-28T13:28:09.589Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'hiroshima', 313, NULL, '2026-11-28T13:28:10.226Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+
+INSERT INTO race_travel_times (race_id, hub_id, duration_minutes, departure_time, calculated_at) VALUES
+  ('uprun-shibamata-edogawa-marathon-2026', 'fukuoka', 250, NULL, '2026-11-28T13:28:10.669Z')
+ON CONFLICT(race_id, hub_id) DO UPDATE SET
+  duration_minutes = excluded.duration_minutes,
+  departure_time = excluded.departure_time,
+  calculated_at = excluded.calculated_at;
+

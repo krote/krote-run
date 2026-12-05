@@ -168,7 +168,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T08:47:24.249Z",
-  "updated_at": "2026-11-17T15:16:11.091Z",
+  "updated_at": "2026-11-28T13:37:05.923Z",
   "_metadata": {
     "data_source": "公式サイト（https://yaocitymarathon.jimdofree.com/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -231,7 +231,7 @@
   "completion_gifts": [],
   "venue_name_ja": "久宝寺緑地陸上競技場",
   "venue_name_en": "Kyuhoji Ryokuchi Athletics Stadium",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "大阪府八尾市西久宝寺323",
+  "start_lat": 34.631413,
+  "start_lng": 135.578796
 }

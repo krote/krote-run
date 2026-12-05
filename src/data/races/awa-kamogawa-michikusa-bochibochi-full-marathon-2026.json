@@ -61,7 +61,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:46:22.743Z",
-  "updated_at": "2026-11-15T08:46:22.743Z",
+  "updated_at": "2026-11-28T13:36:40.562Z",
   "_metadata": {
     "data_source": "公式サイト（https://michikusa-ultra.com/event/3rd_b_kamogawa.html）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -110,7 +110,7 @@
   "completion_gifts": [],
   "venue_name_ja": "三日月シーパークホテル安房鴨川",
   "venue_name_en": "Mikazuki Sea Park Hotel Awa-Kamogawa",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "千葉県鴨川市内浦2781",
+  "start_lat": 35.124092,
+  "start_lng": 140.194717
 }

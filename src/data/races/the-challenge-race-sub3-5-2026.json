@@ -127,7 +127,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:48:32.932Z",
-  "updated_at": "2026-11-17T15:13:26.868Z",
+  "updated_at": "2026-11-28T13:36:58.654Z",
   "_metadata": {
     "data_source": "公式サイト（https://race.rdc-run.com/series/sub35-sub4/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -189,6 +189,6 @@
   "venue_name_ja": "荒川河川敷（受付: 荒川戸田橋陸上競技場前）",
   "venue_name_en": "Arakawa Riverbed (Reception: in front of Arakawa Todabashi Athletics Stadium)",
   "venue_address": "〒174-0041 東京都板橋区舟渡4丁目7",
-  "start_lat": null,
-  "start_lng": null
+  "start_lat": 35.796265,
+  "start_lng": 139.671936
 }

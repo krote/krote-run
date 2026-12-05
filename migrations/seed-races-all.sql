@@ -1,5 +1,5 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-11-27T23:13:54.617Z
+-- 生成日時: 2026-11-28T13:37:19.255Z
 -- 対象ファイル数: 212 件（既存 2 件はskip）
 
 -- ==================
@@ -224,11 +224,11 @@ INSERT INTO races (
   NULL,
   '足立区荒川江北橋緑地',
   'Arakawa Kohokubashi Ryokuchi (Adachi)',
-  NULL,
-  NULL,
-  NULL,
+  '東京都足立区（荒川河川敷 江北橋緑地）',
+  35.775002,
+  139.804733,
   '2026-10-24T00:00:00Z',
-  '2026-10-31T15:14:53.194Z'
+  '2026-11-28T13:36:37.357Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -680,11 +680,11 @@ INSERT INTO races (
   NULL,
   '新荒川大橋区営野球場',
   'Shin-Arakawa Ohashi Ward Baseball Ground',
-  NULL,
-  NULL,
-  NULL,
+  '東京都北区赤羽北1丁目（荒川河川敷 新荒川大橋区営野球場）',
+  35.787933,
+  139.713577,
   '2026-08-31T00:00:00Z',
-  '2026-09-28T13:57:16.400Z'
+  '2026-11-28T13:36:38.420Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -2302,11 +2302,11 @@ INSERT INTO races (
   NULL,
   '芦北海浜総合公園',
   'Ashikita Seaside Park',
-  NULL,
-  NULL,
-  NULL,
+  '熊本県葦北郡芦北町大字鶴木山1400',
+  32.314598,
+  130.476974,
   '2026-10-24T00:00:00Z',
-  '2026-11-14T02:59:56.647Z'
+  '2026-11-28T13:36:39.484Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -2456,11 +2456,11 @@ INSERT INTO races (
   NULL,
   '三日月シーパークホテル安房鴨川',
   'Mikazuki Sea Park Hotel Awa-Kamogawa',
-  NULL,
-  NULL,
-  NULL,
+  '千葉県鴨川市内浦2781',
+  35.124092,
+  140.194717,
   '2026-11-15T08:46:22.743Z',
-  '2026-11-15T08:46:22.743Z'
+  '2026-11-28T13:36:40.562Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -3444,11 +3444,11 @@ INSERT INTO races (
   NULL,
   '皇子山陸上競技場',
   'Ojiyama Stadium',
-  NULL,
-  NULL,
-  NULL,
+  '滋賀県大津市御陵町4-1',
+  35.019146,
+  135.857162,
   '2026-07-27T14:07:25.820Z',
-  '2026-07-27T14:07:25.820Z'
+  '2026-11-28T13:36:41.630Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -7534,11 +7534,11 @@ INSERT INTO races (
   NULL,
   'ダイキョーニシカワ スクエア ソルトアリーナ防府',
   'Daikyo Nishikawa Square Salt Arena Hofu',
-  NULL,
-  NULL,
-  NULL,
+  '山口県防府市浜方174-1',
+  34.023911,
+  131.568024,
   '2026-03-15T00:00:00Z',
-  '2026-09-04T14:10:39.204Z'
+  '2026-11-28T13:36:42.701Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -8826,11 +8826,11 @@ INSERT INTO races (
   NULL,
   '三重県営サンアリーナ',
   'Mie Prefectural Sun Arena',
-  NULL,
-  NULL,
-  NULL,
+  '三重県伊勢市朝熊町4383-4',
+  34.490124,
+  136.768219,
   '2026-08-31T13:29:34.000Z',
-  '2026-08-31T13:29:34.000Z'
+  '2026-11-28T13:36:43.756Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -8974,11 +8974,11 @@ INSERT INTO races (
   NULL,
   '伊勢崎市華蔵寺公園運動施設',
   'Kezoji Park Sports Facility',
-  NULL,
-  NULL,
-  NULL,
+  '群馬県伊勢崎市華蔵寺町1-1',
+  36.343395,
+  139.197052,
   '2026-08-31T00:00:00Z',
-  '2026-11-21T05:26:35.505Z'
+  '2026-11-28T13:36:44.816Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -11427,11 +11427,11 @@ INSERT INTO races (
   NULL,
   '亀岡運動公園競技場',
   'Kameoka Sports Park Stadium',
-  NULL,
-  NULL,
-  NULL,
+  '京都府亀岡市曽我部町穴太土渕33-1',
+  35.011322,
+  135.549881,
   '2026-08-25T00:00:00Z',
-  '2026-08-31T13:30:35.844Z'
+  '2026-11-28T13:36:45.880Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -12023,11 +12023,11 @@ INSERT INTO races (
   NULL,
   '千葉県立柏の葉公園 総合競技場',
   'Chiba Prefectural Kashiwanoha Park Athletic Stadium',
-  NULL,
-  NULL,
-  NULL,
+  '千葉県柏市柏の葉4-1',
+  35.896393,
+  139.937592,
   '2026-11-15T09:23:21.798Z',
-  '2026-11-17T15:07:32.638Z'
+  '2026-11-28T13:36:46.942Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -14387,11 +14387,11 @@ INSERT INTO races (
   NULL,
   'ラクロフィールド鴻巣（鴻巣市立陸上競技場）',
   'Lacrofield Konosu (Konosu City Athletics Stadium)',
-  NULL,
-  NULL,
-  NULL,
+  '埼玉県鴻巣市鴻巣634-2',
+  36.06839,
+  139.520493,
   '2026-10-24T00:00:00Z',
-  '2026-10-31T15:31:20.454Z'
+  '2026-11-28T13:36:48.010Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -15435,11 +15435,11 @@ INSERT INTO races (
   NULL,
   'クラギ文化ホール前',
   'Kuragi Culture Hall (Front)',
-  NULL,
-  NULL,
-  NULL,
+  '三重県松阪市川井町690',
+  34.578339,
+  136.518692,
   '2026-03-15T00:00:00Z',
-  '2026-11-17T15:08:31.862Z'
+  '2026-11-28T13:36:49.073Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -17457,11 +17457,11 @@ INSERT INTO races (
   NULL,
   '奥武山陸上競技場',
   'Ounoyama Athletic Stadium',
-  NULL,
-  NULL,
-  NULL,
+  '沖縄県那覇市奥武山町45',
+  26.204479,
+  127.676147,
   '2026-03-15T00:00:00Z',
-  '2026-09-28T14:02:05.879Z'
+  '2026-11-28T13:36:50.134Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -17758,10 +17758,10 @@ INSERT INTO races (
   '藤原宮跡 朝堂院西門跡',
   'Fujiwara Palace Site, West Gate of Chodoin',
   '〒634-0073 奈良県橿原市縄手町324',
-  NULL,
-  NULL,
+  34.500206,
+  135.802979,
   '2026-11-15T09:30:24.009Z',
-  '2026-11-17T15:09:26.024Z'
+  '2026-11-28T13:36:51.197Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -20786,11 +20786,11 @@ INSERT INTO races (
   NULL,
   'SAGAサンライズパーク',
   'SAGA Sunrise Park',
-  NULL,
-  NULL,
-  NULL,
+  '佐賀県佐賀市日の出2丁目1-10',
+  33.275669,
+  130.291061,
   '2026-08-24T16:15:46.106Z',
-  '2026-11-17T15:10:54.137Z'
+  '2026-11-28T13:36:52.266Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -21084,11 +21084,11 @@ INSERT INTO races (
   NULL,
   'GMOアリーナさいたま（さいたまスーパーアリーナ）',
   'GMO Arena Saitama (Saitama Super Arena)',
-  NULL,
-  NULL,
-  NULL,
+  '埼玉県さいたま市中央区新都心8',
+  35.896194,
+  139.630676,
   '2026-06-27T00:00:00Z',
-  '2026-11-27T23:11:31.768Z'
+  '2026-11-28T13:36:53.322Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -22009,11 +22009,11 @@ INSERT INTO races (
   NULL,
   '瀬戸田市民会館',
   'Setoda Civic Hall',
-  NULL,
-  NULL,
-  NULL,
+  '広島県尾道市瀬戸田町瀬戸田535-1',
+  34.305954,
+  133.089325,
   '2026-11-15T09:14:53.412Z',
-  '2026-11-17T15:11:22.685Z'
+  '2026-11-28T13:36:54.387Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -23275,11 +23275,11 @@ INSERT INTO races (
   NULL,
   '大磯プリンスホテル',
   'Oiso Prince Hotel',
-  NULL,
-  NULL,
-  NULL,
+  '神奈川県中郡大磯町国府本郷546',
+  35.30196,
+  139.279037,
   '2026-03-15T00:00:00Z',
-  '2026-11-21T05:28:46.531Z'
+  '2026-11-28T13:36:55.458Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -23937,11 +23937,11 @@ INSERT INTO races (
   NULL,
   '花のみち河川敷会場（10マイル・クォーター）／末広中央公園会場（ファミリー3km・ゴール）',
   'Hana-no-Michi Riverside Venue (10-mile and quarter marathon) / Suehiro Chuo Park Venue (Family 3km and finish)',
-  NULL,
-  NULL,
-  NULL,
+  '兵庫県宝塚市栄町1丁目（花のみち）',
+  34.80835,
+  135.344788,
   '2026-11-15T08:49:25.205Z',
-  '2026-11-17T15:12:10.602Z'
+  '2026-11-28T13:36:56.523Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -24217,11 +24217,11 @@ INSERT INTO races (
   NULL,
   '篠山城跡三の丸広場',
   'Sasayama Castle Ruins Sannomaru Plaza',
-  NULL,
-  NULL,
-  NULL,
+  '兵庫県丹波篠山市北新町2-3',
+  35.072681,
+  135.218323,
   '2026-10-02T22:45:10.093Z',
-  '2026-10-24T13:41:38.303Z'
+  '2026-11-28T13:36:57.589Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -25733,10 +25733,10 @@ INSERT INTO races (
   '荒川河川敷（受付: 荒川戸田橋陸上競技場前）',
   'Arakawa Riverbed (Reception: in front of Arakawa Todabashi Athletics Stadium)',
   '〒174-0041 東京都板橋区舟渡4丁目7',
-  NULL,
-  NULL,
+  35.796265,
+  139.671936,
   '2026-11-15T08:48:32.932Z',
-  '2026-11-17T15:13:26.868Z'
+  '2026-11-28T13:36:58.654Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -25887,10 +25887,10 @@ INSERT INTO races (
   '荒川河川敷（受付：荒川戸田橋陸上競技場前）',
   'Arakawa Riverbank (reception: in front of Arakawa Todabashi Athletics Stadium)',
   '〒174-0041 東京都板橋区舟渡4丁目7',
-  NULL,
-  NULL,
+  35.796265,
+  139.671936,
   '2026-11-15T08:19:22.907Z',
-  '2026-11-15T08:19:22.907Z'
+  '2026-11-28T13:36:59.672Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -26029,10 +26029,10 @@ INSERT INTO races (
   '荒川河川敷（受付: 荒川戸田橋陸上競技場前）',
   'Arakawa Riverbed (reception: in front of Arakawa Todabashi Athletics Stadium)',
   '〒174-0041 東京都板橋区舟渡4丁目7',
-  NULL,
-  NULL,
+  35.796265,
+  139.671936,
   '2026-11-15T09:00:28.192Z',
-  '2026-11-17T15:13:46.848Z'
+  '2026-11-28T13:37:00.690Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -26195,10 +26195,10 @@ INSERT INTO races (
   '荒川河川敷（受付：荒川戸田橋陸上競技場前）',
   'Arakawa Riverbed (Reception: in front of Arakawa Todabashi Athletic Stadium)',
   '〒174-0041 東京都板橋区舟渡4丁目7',
-  NULL,
-  NULL,
+  35.796265,
+  139.671936,
   '2026-11-15T08:39:36.229Z',
-  '2026-11-15T08:39:36.229Z'
+  '2026-11-28T13:37:01.703Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -26337,10 +26337,10 @@ INSERT INTO races (
   '荒川河川敷（受付：荒川戸田橋陸上競技場前）',
   'Arakawa Riverbed (reception: in front of Arakawa Todabashi Athletics Stadium)',
   '〒174-0041 東京都板橋区舟渡4丁目7（受付場所）',
-  NULL,
-  NULL,
+  35.796265,
+  139.671936,
   '2026-11-15T09:12:10.974Z',
-  '2026-11-15T09:12:10.974Z'
+  '2026-11-28T13:37:02.724Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -27496,11 +27496,11 @@ INSERT INTO races (
   NULL,
   '東京都北区赤羽河川敷 JR京浜東北線高架下 特設会場',
   'Akabane Riverbank Special Venue (under the JR Keihin-Tohoku Line viaduct), Kita City, Tokyo',
-  NULL,
-  NULL,
-  NULL,
+  '東京都北区赤羽（荒川河川敷 JR京浜東北線高架下）',
+  35.780739,
+  139.720612,
   '2026-11-15T08:41:32.042Z',
-  '2026-11-17T15:14:29.940Z'
+  '2026-11-28T13:37:03.787Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -30185,11 +30185,11 @@ INSERT INTO races (
   NULL,
   '宇佐神宮',
   'Usa Jingu Shrine',
-  NULL,
-  NULL,
-  NULL,
+  '大分県宇佐市南宇佐2859',
+  33.526234,
+  131.374924,
   '2026-11-15T08:38:44.784Z',
-  '2026-11-15T08:38:44.784Z'
+  '2026-11-28T13:37:04.857Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -30887,11 +30887,11 @@ INSERT INTO races (
   NULL,
   '久宝寺緑地陸上競技場',
   'Kyuhoji Ryokuchi Athletics Stadium',
-  NULL,
-  NULL,
-  NULL,
+  '大阪府八尾市西久宝寺323',
+  34.631413,
+  135.578796,
   '2026-11-15T08:47:24.249Z',
-  '2026-11-17T15:16:11.091Z'
+  '2026-11-28T13:37:05.923Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -31034,10 +31034,10 @@ INSERT INTO races (
   '南牧村社会体育館',
   'Minamimaki Village Gymnasium',
   '〒384-1305 長野県南佐久郡南牧村大字野辺山120',
-  NULL,
-  NULL,
+  35.948509,
+  138.466583,
   '2026-11-15T09:29:46.084Z',
-  '2026-11-17T15:16:20.665Z'
+  '2026-11-28T13:37:07.017Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -31173,11 +31173,11 @@ INSERT INTO races (
   NULL,
   '国営昭和記念公園 うんどう広場',
   'Showa Kinen Park Undo Hiroba (Sports Field)',
-  NULL,
-  NULL,
-  NULL,
+  '東京都立川市緑町3173',
+  35.707981,
+  139.397079,
   '2026-11-15T08:55:14.521Z',
-  '2026-11-15T08:55:14.521Z'
+  '2026-11-28T13:37:08.080Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -31314,10 +31314,10 @@ INSERT INTO races (
   '横浜ランドマークタワー前',
   NULL,
   '〒220-0012 神奈川県横浜市西区みなとみらい2丁目2-1',
-  NULL,
-  NULL,
+  35.455093,
+  139.631454,
   '2026-03-15T00:00:00Z',
-  '2026-05-30T06:44:28.893Z'
+  '2026-11-28T13:37:09.147Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,

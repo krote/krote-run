@@ -131,7 +131,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:55:14.521Z",
-  "updated_at": "2026-11-15T08:55:14.521Z",
+  "updated_at": "2026-11-28T13:37:08.080Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.shining-foundation.org/outline）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -184,7 +184,7 @@
   "completion_gifts": [],
   "venue_name_ja": "国営昭和記念公園 うんどう広場",
   "venue_name_en": "Showa Kinen Park Undo Hiroba (Sports Field)",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "東京都立川市緑町3173",
+  "start_lat": 35.707981,
+  "start_lng": 139.397079
 }

@@ -99,7 +99,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:38:44.784Z",
-  "updated_at": "2026-11-15T08:38:44.784Z",
+  "updated_at": "2026-11-28T13:37:04.857Z",
   "_metadata": {
     "data_source": "公式サイト（https://i-sam.co.jp/usajingu/gaiyou.html）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -152,7 +152,7 @@
   "completion_gifts": [],
   "venue_name_ja": "宇佐神宮",
   "venue_name_en": "Usa Jingu Shrine",
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_address": "大分県宇佐市南宇佐2859",
+  "start_lat": 33.526234,
+  "start_lng": 131.374924
 }

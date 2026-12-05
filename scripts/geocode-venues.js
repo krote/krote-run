@@ -50,12 +50,33 @@ function extractCoords(apiResponse) {
 }
 
 /**
+ * ジオコーディング用に住所を正規化する。
+ * 国土地理院APIは先頭に郵便番号があると結果を返さないため除去する（2026-11-28 確認）。
+ * 「（受付場所）」のような末尾の括弧書きも除去する。
+ * @param {string} address
+ * @returns {string}
+ */
+function normalizeAddress(address) {
+  return address
+    // 全角数字・全角ハイフン類・全角スペースを半角に
+    .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+    .replace(/[－−‐ー―]/g, (c, i, s) => (/\d/.test(s[i - 1] ?? '') && /[\d０-９]/.test(s[i + 1] ?? '') ? '-' : c))
+    .replace(/　/g, ' ')
+    .trim()
+    // 先頭の郵便番号（〒あり・なし、ハイフンあり・なし）
+    .replace(/^〒?\s*\d{3}-?\d{4}\s*/, '')
+    // 末尾の括弧書き
+    .replace(/\s*[（(][^（）()]*[）)]\s*$/, '')
+    .trim();
+}
+
+/**
  * 住所から国土地理院ジオコーディング URL を構築する
  * @param {string} address
  * @returns {string}
  */
 function buildGeocodingUrl(address) {
-  return `${GSI_ENDPOINT}?q=${encodeURIComponent(address)}`;
+  return `${GSI_ENDPOINT}?q=${encodeURIComponent(normalizeAddress(address))}`;
 }
 
 // ── 副作用関数 ────────────────────────────────────────────────────────
@@ -89,10 +110,10 @@ async function geocodeAddress(address) {
  * 全レース JSON を走査し、venue_address がありかつ座標が未設定のものを geocode する
  * 進捗は log に1件1行で出力する。process.stdout.write で改行なしの部分出力をすると
  * node --test の子プロセス通信を壊すため使わない。
- * @param {{ dryRun?: boolean, fetchFn?: Function, _delayMs?: number, log?: (line: string) => void }} opts
+ * @param {{ dryRun?: boolean, fetchFn?: Function, _delayMs?: number, log?: (line: string) => void, racesDir?: string }} opts
  */
-async function geocodeAll({ dryRun = false, fetchFn = geocodeAddress, _delayMs = 1000, log = console.log } = {}) {
-  const files = fs.readdirSync(RACES_DIR)
+async function geocodeAll({ dryRun = false, fetchFn = geocodeAddress, _delayMs = 1000, log = console.log, racesDir = RACES_DIR } = {}) {
+  const files = fs.readdirSync(racesDir)
     .filter(f => f.endsWith('.json') && f !== 'index.json')
     .sort();
 
@@ -101,7 +122,7 @@ async function geocodeAll({ dryRun = false, fetchFn = geocodeAddress, _delayMs =
   let failed = 0;
 
   for (const file of files) {
-    const fp = path.join(RACES_DIR, file);
+    const fp = path.join(racesDir, file);
     const race = JSON.parse(fs.readFileSync(fp, 'utf-8'));
 
     if (!race.venue_address) { skipped++; continue; }
@@ -154,4 +175,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { isInJapan, extractCoords, buildGeocodingUrl, geocodeAll };
+module.exports = { isInJapan, extractCoords, buildGeocodingUrl, normalizeAddress, geocodeAll };

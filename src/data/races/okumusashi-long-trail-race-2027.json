@@ -1,0 +1,192 @@
+{
+  "id": "okumusashi-long-trail-race-2027",
+  "name_ja": "奥武蔵ロングトレイルレース",
+  "name_en": "Okumusashi Long Trail Race",
+  "full_name_ja": "第5回奥武蔵ロングトレイルレース 105K/105Kペア/35K/20K",
+  "full_name_en": "5th Okumusashi Long Trail Race 105K / 105K Pair / 35K / 20K",
+  "edition": 5,
+  "date": "2027-05-29",
+  "prefecture": "11",
+  "city_ja": "飯能市",
+  "city_en": "Hanno City",
+  "description_ja": "飯能市中央公園を発着に奥武蔵の山々をつなぐトレイルレース。105Kは累積標高約8,300m・制限時間36時間で夜間走行を含む。ペア部門のほか35K・20Kもある。",
+  "description_en": "A trail race linking the mountains of Okumusashi, starting and finishing at Hanno Central Park. The 105K has about 8,300m of elevation gain and a 36-hour time limit including night running. There are also a pair division, a 35K and a 20K.",
+  "official_url": "https://okumusashi105k-race.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 0,
+  "entry_start_date": "2026-12-12",
+  "entry_end_date": "2027-04-15",
+  "reception_type": "both",
+  "reception_note_ja": "受付は飯能中央公園。105K・105Kペアは5/28（金）15:00〜20:00の前日受付のみで必携品チェックあり。35Kは5/28・5/29の15:00〜20:00、または5/30当日6:00〜7:30（当日受付は先着400名・エントリー時に希望した人のみ）。20Kは5/29当日6:30〜9:30のみ。ゼッケン引換書と写真付き身分証明書が必要。",
+  "reception_note_en": "Check-in is at Hanno Central Park. 105K / 105K Pair: day-before check-in only, Fri May 28 15:00-20:00, with a mandatory gear check. 35K: May 28 or 29 15:00-20:00, or race day May 30 6:00-7:30 (race-day check-in limited to the first 400 who requested it at entry). 20K: race day May 29 6:30-9:30 only. Bring your bib exchange form and photo ID.",
+  "tags": [
+    "トレイル",
+    "里山コース"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": "105Kは多峯主山・天覚山・子ノ権現・棒ノ折山・武川岳・伊豆ヶ岳・関八州見晴台・顔振峠など奥武蔵の山と峠をつなぐ。35Kは吾野・顔振峠経由、20Kは東吾野経由で飯能中央公園に戻る",
+    "highlights_en": "The 105K links Okumusashi's peaks and passes including Mt. Tonosu, Mt. Tenkaku, Nenogongen, Mt. Bonoore, Mt. Takegawa, Mt. Izugatake, Kanhasshu Miharashidai and Kaburi Pass. The 35K goes via Agano and Kaburi Pass, and the 20K via Higashi-Agano, back to Hanno Central Park.",
+    "notes_ja": "105K（5/29 6:00スタート）の関門: 原市場27km 13:00、ノーラ名栗41km 18:00、名栗げんきプラザ59km 翌3:00、ビジターセンター（旧北川小学校）72km 翌8:00、長念寺98km 翌15:30、ゴール 翌18:00。35Kは5/30（日）8:00（ウェーブA）/8:15（ウェーブB）スタート、20Kは5/29（土）11:00スタート。105Kは夜間走行がありヘッドランプ2台・レインウェア上下・IBUKI発信機等が必携。ポールは105Kのみ原市場から使用可。ドロップバッグは105K・105Kペアのみ名栗げんきプラザで受け取り可",
+    "notes_en": "105K (starts May 29 6:00) cutoffs: Haraichiba 27km 13:00, Nora Naguri 41km 18:00, Naguri Genki Plaza 59km 3:00 next day, Visitor Center (former Kitagawa Elementary) 72km 8:00 next day, Chonenji 98km 15:30 next day, finish 18:00 next day. The 35K starts Sun May 30 at 8:00 (Wave A) / 8:15 (Wave B); the 20K starts Sat May 29 at 11:00. The 105K includes night running; two headlamps, full rain gear and an IBUKI tracker are mandatory. Poles are allowed only on the 105K from Haraichiba. Drop bags are available only for 105K / 105K Pair at Naguri Genki Plaza."
+  },
+  "categories": [
+    {
+      "distance_type": "other",
+      "distance_km": 105,
+      "time_limit_minutes": 2160,
+      "start_time": "06:00",
+      "capacity": 400,
+      "entry_fee": 28000,
+      "entry_fee_u25": null,
+      "name_ja": "ロング105K",
+      "name_en": "Long 105K",
+      "description_ja": "5/29（土）6:00スタート。累積標高8,300m。ITRA 5ポイント（予定）、UTMBインデックス100M",
+      "description_en": "Starts Sat May 29 at 6:00. 8,300m elevation gain. 5 ITRA points (planned), UTMB Index 100M.",
+      "waves": null,
+      "eligibility_ja": "大会当日満18歳以上",
+      "eligibility_en": "18 or older on race day",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 105,
+      "time_limit_minutes": 2160,
+      "start_time": "06:00",
+      "capacity": 100,
+      "entry_fee": 54000,
+      "entry_fee_u25": null,
+      "name_ja": "ロング105Kペア",
+      "name_en": "Long 105K Pair",
+      "description_ja": "5/29（土）6:00スタート。定員50組（100人）、参加費は1組の金額。男女ペア・女子ペアのみ。各エイドとゴールは2人同時到着が必須。UTMBインデックスは付与されない",
+      "description_en": "Starts Sat May 29 at 6:00. 50 pairs (100 runners); fee is per pair. Mixed or women's pairs only. Both members must arrive together at every aid station and the finish. No UTMB Index.",
+      "waves": null,
+      "eligibility_ja": "大会当日満18歳以上",
+      "eligibility_en": "18 or older on race day",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 35,
+      "time_limit_minutes": 600,
+      "start_time": "08:00",
+      "capacity": 800,
+      "entry_fee": 14000,
+      "entry_fee_u25": null,
+      "name_ja": "ショート35K",
+      "name_en": "Short 35K",
+      "description_ja": "5/30（日）8:00（ウェーブA）/8:15（ウェーブB）スタート。累積標高2,200m。ITRA 2ポイント（予定）、UTMBインデックス50K",
+      "description_en": "Starts Sun May 30 at 8:00 (Wave A) / 8:15 (Wave B). 2,200m elevation gain. 2 ITRA points (planned), UTMB Index 50K.",
+      "waves": null,
+      "eligibility_ja": "大会当日満18歳以上",
+      "eligibility_en": "18 or older on race day",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 20,
+      "time_limit_minutes": 360,
+      "start_time": "11:00",
+      "capacity": 600,
+      "entry_fee": 9000,
+      "entry_fee_u25": null,
+      "name_ja": "チャレンジ20K",
+      "name_en": "Challenge 20K",
+      "description_ja": "5/29（土）11:00スタート。累積標高1,000m。ITRA 1ポイント（予定）、UTMBインデックス20K（予定）",
+      "description_en": "Starts Sat May 29 at 11:00. 1,000m elevation gain. 1 ITRA point (planned), UTMB Index 20K (planned).",
+      "waves": null,
+      "eligibility_ja": "大会当日満18歳以上",
+      "eligibility_en": "18 or older on race day",
+      "course_gpx_file": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [
+    {
+      "station_name_ja": "西武池袋線 飯能駅",
+      "station_name_en": "Seibu Ikebukuro Line Hanno Station",
+      "station_code": "",
+      "transport_to_venue_ja": "徒歩約20分",
+      "transport_to_venue_en": "About 20 min walk",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 20,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T02:10:40.988Z",
+  "_metadata": {
+    "data_source": "公式サイト（okumusashi105k-race.com）のトップ・大会要項・コースマップ・アクセスから転記",
+    "data_accuracy_notes": [
+      "2026-12-06: 第5回（2027年）の日程・種目・参加費・定員・受付・関門は大会要項ページの記載で作成",
+      "date は105Kのスタート日（5/29）。35Kは5/30開催",
+      "大会要項とコースマップで数値に差異あり（35K累積標高 2,200m/2,000m、20K 1,000m/780m、105K長念寺 98km/96km）。大会要項の値を採用",
+      "会場住所は公式サイトに記載がなく、飯能市のハイキング資料の「中央公園（飯能223-1）」を使用",
+      "参加賞は全員に配布とあるが内容未記載。申込はRUNNET（定員に達し次第締切、抽選/先着の明記なし）"
+    ],
+    "last_verified": "2026-12-06",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "start_date": "2026-12-12",
+      "end_date": "2027-04-15",
+      "entry_fee": null,
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry"
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "info_urls": [
+    {
+      "url": "https://okumusashi105k-race.com/",
+      "label": "トップ"
+    },
+    {
+      "url": "https://okumusashi105k-race.com/race-info/",
+      "label": "大会要項"
+    },
+    {
+      "url": "https://okumusashi105k-race.com/cource-map/",
+      "label": "コースマップ"
+    },
+    {
+      "url": "https://okumusashi105k-race.com/access/",
+      "label": "アクセス"
+    }
+  ],
+  "entry_closed": false,
+  "entry_links": [],
+  "completion_gifts": [],
+  "venue_name_ja": "飯能市中央公園",
+  "venue_name_en": "Hanno Central Park",
+  "venue_address": "埼玉県飯能市飯能223-1",
+  "start_lat": 35.859196,
+  "start_lng": 139.310669
+}

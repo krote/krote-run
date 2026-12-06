@@ -147,6 +147,63 @@ function findRelinkCandidates(html, baseUrl, registeredUrls) {
   return discoverInfoLinks(html, baseUrl).filter((l) => !registered.has(l.href));
 }
 
+/**
+ * 年度番号入りの URL を次年度版に置き換える（例: race_info26.html → race_info27.html）。
+ * パス・クエリ中の数字の並びのうち、大会年の4桁（2026）か下2桁（26）と完全に一致するものだけを1つ進める。
+ * ホスト名は対象外。該当する数字が無ければ null。
+ * @param {string} url
+ * @param {string} year - 大会年（4桁）
+ * @returns {string|null}
+ */
+function toNextEditionUrl(url, year) {
+  let parsed;
+  try { parsed = new URL(url); } catch { return null; }
+  const y4 = String(year);
+  const y2 = y4.slice(2);
+  const next4 = String(Number(y4) + 1);
+  const next2 = next4.slice(2);
+
+  let replaced = false;
+  const bump = (s) => s.replace(/\d+/g, (digits) => {
+    if (digits === y4) { replaced = true; return next4; }
+    if (digits === y2) { replaced = true; return next2; }
+    return digits;
+  });
+  const rest = bump(parsed.pathname + parsed.search + parsed.hash);
+  return replaced ? parsed.origin + rest : null;
+}
+
+/**
+ * 開催済みの大会について、info_urls の年度番号入り URL から次年度ページの URL を推測する。
+ * 次年度の案内は年度番号違いの別 URL で公開されることが多く、登録済み URL だけを見ていると検知できないため。
+ * @param {object} race
+ * @param {Date} [now]
+ * @returns {{ from: string, to: string }[]}
+ */
+function buildNextEditionUrls(race, now = new Date()) {
+  if (!isPastRace(race, now)) return [];
+  const year = race.date.slice(0, 4);
+  const pairs = [];
+  const seen = new Set();
+  for (const { url } of race.info_urls ?? []) {
+    const to = toNextEditionUrl(url, year);
+    if (!to || seen.has(to)) continue;
+    seen.add(to);
+    pairs.push({ from: url, to });
+  }
+  return pairs;
+}
+
+/**
+ * info_urls の URL を対応表に従って置き換える（新しい配列を返す）
+ * @param {{ url: string, label: string }[]} infoUrls
+ * @param {{ from: string, to: string }[]} pairs
+ */
+function replaceInfoUrls(infoUrls, pairs) {
+  const map = new Map(pairs.map((p) => [p.from, p.to]));
+  return (infoUrls ?? []).map((u) => (map.has(u.url) ? { ...u, url: map.get(u.url) } : { ...u }));
+}
+
 /** テキストの SHA-256 ハッシュを返す */
 function computeHash(text) {
   return crypto.createHash('sha256').update(text).digest('hex');
@@ -508,6 +565,32 @@ async function crawlRace(race, checksums, dryRun = false) {
 }
 
 /**
+ * 次年度ページの候補 URL を取得し、前回から変わったもの（新規・変更）だけを返す。
+ * 候補は推測なので、取得できない（404 等）のは正常扱いで、エラーにも失効にも数えない。
+ * 取得できたページはチェックサムに記録し、内容が変わらない限り毎回の抽出対象にはしない。
+ * @returns {Promise<{ from: string, to: string, text: string, status: 'new'|'changed' }[]>}
+ */
+async function probeNextEditionPages(race, pairs, checksums, dryRun = false) {
+  const found = [];
+  for (const { from, to } of pairs) {
+    let page;
+    try {
+      page = await fetchPage(to);
+    } catch {
+      continue;
+    }
+    const hash = computeHash(page.text);
+    if (!hasChanged(to, hash, checksums)) continue;
+    const status = checksums[to] ? 'changed' : 'new';
+    if (!dryRun) {
+      checksums[to] = { hash, last_checked: new Date().toISOString(), race_id: race.id };
+    }
+    found.push({ from, to, text: page.text, status });
+  }
+  return found;
+}
+
+/**
  * URL 失効の記録を作る。全 URL が失効していればトップページから候補リンクを探す（#208）
  */
 async function buildExpiredEntry(race, results, expired) {
@@ -579,6 +662,7 @@ async function run(options = {}) {
     expired: [],       // { race_id, race_name, all_expired, urls: [{ url, error, fail_count }], suggestions } URL失効（#208）
     truncated: [],     // { race_id, pages: [{ url, kept, total }] } 総量予算に収めるため切り詰めたページ（#210）
     sparse_pdfs: [],   // { race_id, url, chars } テキストの少ない PDF（画像中心。#211）
+    next_edition_pages: [], // { race_id, url } 年度番号から推測して取得できた次年度ページ
   };
 
   // 変更が検出されたレースを収集（LLM抽出用）
@@ -599,7 +683,11 @@ async function run(options = {}) {
 
     process.stdout.write(`[${race.id}] `);
     // 抽出に失敗したときにハッシュを戻せるよう、crawl 前のエントリを控えておく
-    const previous = Object.fromEntries(urls.filter((u) => checksums[u]).map((u) => [u, { ...checksums[u] }]));
+    const nextEditionPairs = buildNextEditionUrls(race);
+    const probeUrls = nextEditionPairs.map((p) => p.to);
+    const previous = Object.fromEntries(
+      [...urls, ...probeUrls].filter((u) => checksums[u]).map((u) => [u, { ...checksums[u] }]),
+    );
     const results = await crawlRace(race, checksums, dryRun);
     const forcedReasons = getForcedExtractionReasons(race);
     const forceExtract = forcedReasons.length > 0;
@@ -639,13 +727,28 @@ async function run(options = {}) {
       summary.expired.push(await buildExpiredEntry(race, results, expired));
     }
 
+    // 開催済みの大会は、年度番号違いの次年度ページも見に行く。
+    // 見つかれば抽出にかけ、次年度と判定されれば新しい年度のファイルを作る（info_urls も次年度版に差し替える）
+    const nextEditionPages = nextEditionPairs.length > 0
+      ? await probeNextEditionPages(race, nextEditionPairs, checksums, dryRun)
+      : [];
+    for (const p of nextEditionPages) {
+      hasRealChange = true;
+      changedTexts.push({ url: p.to, text: p.text });
+      summary.next_edition_pages.push({ race_id: race.id, url: p.to });
+      console.log(`  次年度ページ候補: ${p.to}`);
+    }
+
     if (changedTexts.length > 0) {
       if (forceExtract && !hasRealChange) {
         summary.forced.push({ race_id: race.id, race_name: race.name_ja, reasons: forcedReasons });
       }
       // 巻き戻し対象はハッシュが変わった URL のみ（強制抽出の無変更ページは戻す必要がない）
-      const changedUrls = results.filter((r) => r.status === 'changed' || r.status === 'new').map((r) => r.url);
-      changedRaces.push({ race, changedTexts, previous, changedUrls });
+      const changedUrls = [
+        ...results.filter((r) => r.status === 'changed' || r.status === 'new').map((r) => r.url),
+        ...nextEditionPages.map((p) => p.to),
+      ];
+      changedRaces.push({ race, changedTexts, previous, changedUrls, nextEditionPages });
     }
   }
 
@@ -653,7 +756,7 @@ async function run(options = {}) {
   if (changedRaces.length > 0) {
     console.log(`\n[extract] 変更が検出された ${changedRaces.length}件のレースを抽出中...\n`);
 
-    for (const { race, changedTexts, previous, changedUrls } of changedRaces) {
+    for (const { race, changedTexts, previous, changedUrls, nextEditionPages } of changedRaces) {
       process.stdout.write(`[extract] ${race.id} ... `);
       try {
         const { extracted: rawExtracted, meta, truncated } = await extractFromPages(race, changedTexts, extractOptions);
@@ -698,7 +801,11 @@ async function run(options = {}) {
           const saveResult = applyAndSave(race, extracted);
           if (saveResult.yearMismatch) {
             console.log(`  次年度大会を検出: ${race.id} (${saveResult.currentYear} → ${saveResult.extractedYear})`);
-            const createResult = createNewEditionFile(race, extracted);
+            // 次年度ページから読み取れた場合は、新しい年度のファイルの info_urls をその URL に差し替える
+            const base = nextEditionPages.length > 0
+              ? { ...race, info_urls: replaceInfoUrls(race.info_urls, nextEditionPages) }
+              : race;
+            const createResult = createNewEditionFile(base, extracted);
             if (createResult.created) {
               console.log(`  → 新規ファイル作成: src/data/races/${createResult.newId}.json`);
               summary.new_editions.push({ race_id: race.id, new_race_id: createResult.newId });
@@ -847,5 +954,5 @@ if (require.main === module && shouldRelaunchWithExtraCa(process.env)) {
     process.exit(1);
   });
 } else {
-  module.exports = { computeHash, hasChanged, buildUrlsToCheck, getLatestFilesPerSeries, discoverInfoLinks, isMissingCriticalFields, getForcedExtractionReasons, isPastRace, isEditionTransition, buildExtractOptions, accumulateLlmUsage, emptyLlmUsage, fetchPageText, fetchPage, isPdfBytes, extractPdfText, SPARSE_PDF_CHARS, isUrlExpired, recordFetchFailure, findRelinkCandidates, EXPIRE_AFTER_5XX, collectAnnouncementInputs, revertChecksums };
+  module.exports = { computeHash, hasChanged, buildUrlsToCheck, getLatestFilesPerSeries, discoverInfoLinks, isMissingCriticalFields, getForcedExtractionReasons, isPastRace, isEditionTransition, buildExtractOptions, accumulateLlmUsage, emptyLlmUsage, fetchPageText, fetchPage, isPdfBytes, extractPdfText, SPARSE_PDF_CHARS, isUrlExpired, recordFetchFailure, findRelinkCandidates, EXPIRE_AFTER_5XX, collectAnnouncementInputs, revertChecksums, toNextEditionUrl, buildNextEditionUrls, replaceInfoUrls };
 }

@@ -29,11 +29,13 @@
   "course_info": {
     "max_elevation_m": null,
     "min_elevation_m": null,
-    "elevation_diff_m": null,
+    "elevation_diff_m": 1.5,
     "surface": "road",
-    "certification": [],
-    "highlights_ja": null,
-    "highlights_en": null,
+    "certification": [
+      "JAAF"
+    ],
+    "highlights_ja": "高低差1.5m以内のフラットな高速周回コース。最終周は競技場に入ってフィニッシュ",
+    "highlights_en": "A flat, fast loop course with an elevation difference of 1.5 m or less; the final lap enters the stadium for the finish",
     "notes_ja": null,
     "notes_en": null
   },
@@ -171,7 +173,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T09:02:01.240Z",
-  "updated_at": "2026-11-17T15:13:04.429Z",
+  "updated_at": "2026-12-05T22:48:39.257Z",
   "_metadata": {
     "data_source": "公式サイト（https://race.rdc-run.com/series/nagoya/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -184,9 +186,10 @@
       "定員は大会要項の『全種目合計500人で受付終了』を全体定員とした。1マイルの個別定員は記載なし。",
       "参加費は大会要項・料金表の共通額で、エントリー期間ごとの料金差は記載がないため、期間の entry_fee は null とした。",
       "大会要項には『複数日開催のためHPを確認』とあり、回数「1」は大会名『NAGOYA 1』から採用した。",
-      "2026-11-17: 自動クロールで更新"
+      "2026-11-17: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-17",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [

@@ -126,7 +126,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T08:41:32.042Z",
-  "updated_at": "2026-11-28T13:37:03.787Z",
+  "updated_at": "2026-12-05T22:49:22.332Z",
   "_metadata": {
     "data_source": "公式サイト（https://akabane-marathon.tokyo/yearend/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -139,9 +139,10 @@
       "種目のdistance_typeについて、スリークォーターとハーフリレーは other、クォーターは約10.5kmのため10k、ワンエイトは約5.3kmのため5kとした。",
       "制限時間は公式記載の各種目の時間。全種目共通の関門時刻は13:35。",
       "アクセスの徒歩時間は大会要項（赤羽駅徒歩約20分、赤羽岩淵駅約10分）とアクセス欄（約18分、約12分）で記載が異なる。",
-      "2026-11-17: 自動クロールで更新"
+      "2026-11-17: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-17",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [
@@ -152,7 +153,8 @@
       "end_date": null,
       "entry_fee": null,
       "category_id": null,
-      "sort_order": 0
+      "sort_order": 0,
+      "closed_early": true
     },
     {
       "label_ja": "スポーツエントリー",
@@ -161,7 +163,8 @@
       "end_date": null,
       "entry_fee": null,
       "category_id": null,
-      "sort_order": 1
+      "sort_order": 1,
+      "closed_early": true
     }
   ],
   "motif": null,

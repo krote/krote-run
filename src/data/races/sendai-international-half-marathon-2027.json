@@ -1,0 +1,277 @@
+{
+  "id": "sendai-international-half-marathon-2027",
+  "name_ja": "仙台国際ハーフマラソン",
+  "name_en": "Sendai International Half Marathon",
+  "full_name_ja": "仙台国際ハーフマラソン2027",
+  "full_name_en": "Sendai International Half Marathon 2027",
+  "edition": null,
+  "date": "2027-05-09",
+  "prefecture": "04",
+  "city_ja": "仙台市",
+  "city_en": "Sendai City",
+  "description_ja": "新緑の「杜の都」仙台を舞台にした国内屈指の都市型ハーフマラソン。弘進ゴム アスリートパーク仙台を発着に、定禅寺通・青葉通を走る。ジャパンプレミアハーフシリーズ加盟大会。",
+  "description_en": "One of Japan's leading city half marathons, held in Sendai, the 'City of Trees', in fresh early-summer green. Starting and finishing at Koshin Gomu Athlete Park Sendai, the course runs along Jozenji-dori and Aoba-dori. A member of the Japan Premier Half Series.",
+  "official_url": "https://www.sendaihalf.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 0,
+  "entry_start_date": "2026-12-01",
+  "entry_end_date": null,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "参加案内とアスリートビブス（BibTag付き）は4月中旬頃に事前発送され、当日の受付は不要。4月19日（月）までに届かない場合は大会事務局へ問い合わせる。",
+  "reception_note_en": "Race guides and athlete bibs (with BibTag) are mailed in advance around mid-April; no on-site check-in is required. Contact the race office if they have not arrived by Monday, April 19.",
+  "tags": [
+    "日本陸連公認",
+    "大規模",
+    "観光"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [
+      "JAAF",
+      "WA"
+    ],
+    "highlights_ja": "弘進パーク仙台東側路上をスタートし、イオンスタイル仙台卸町前・定禅寺通１４１ビル前・二十人町いたがき本店前の3か所で折り返して弘進パーク仙台にフィニッシュ。新緑の定禅寺通・青葉通を走る",
+    "highlights_en": "Starting on the road east of Koshin Park Sendai, the course turns back at three points (in front of AEON Style Sendai Oroshimachi, Jozenji-dori 141 Building and Itagaki in Nijunin-machi) before finishing at Koshin Park Sendai, running along leafy Jozenji-dori and Aoba-dori.",
+    "notes_ja": "日本陸連公認・WA認証・WPA認証コース。第1ウェーブ（エリート・日本陸連登録・一般の部Ⅰ）10:05、第2ウェーブ（一般の部Ⅱ）10:15スタート、12:48競技終了。全部門先着順。会場に駐車場はない",
+    "notes_en": "JAAF-certified, World Athletics and World Para Athletics certified course. Wave 1 (Elite, JAAF-registered, General I) starts at 10:05 and Wave 2 (General II) at 10:15; the race closes at 12:48. All divisions are first-come, first-served. No parking at the venue."
+  },
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 150,
+      "start_time": "10:05",
+      "capacity": 1000,
+      "entry_fee": 8000,
+      "entry_fee_u25": null,
+      "name_ja": "エリート・日本陸連登録競技者の部",
+      "name_en": "Elite / JAAF-Registered Division",
+      "description_ja": "第1ウェーブ。2024年12月1日〜2026年11月30日の大会で参加設定記録（エリート：男子1:10:00・女子1:30:00、日本陸連登録：男子1:40:00・女子1:50:00）を満たすこと",
+      "description_en": "Wave 1. Qualifying times set between Dec 1, 2024 and Nov 30, 2026 (Elite: men 1:10:00 / women 1:30:00; JAAF-registered: men 1:40:00 / women 1:50:00).",
+      "waves": null,
+      "eligibility_ja": "大会当日満18歳以上（高校生除く）、2026年度日本陸連登録者",
+      "eligibility_en": "18 or older on race day (excluding high school students), registered with JAAF for FY2026",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 150,
+      "start_time": "10:05",
+      "capacity": 9100,
+      "entry_fee": 8000,
+      "entry_fee_u25": null,
+      "name_ja": "一般の部Ⅰ・Ⅱ",
+      "name_en": "General Division I / II",
+      "description_ja": "一般の部Ⅰは第1ウェーブ（10:05）でハーフ2時間00分以内等の参加設定記録が必要。一般の部Ⅱは第2ウェーブ（10:15）で記録提出なし。定員はふるさと納税枠・チャリティ枠・海外枠を含む",
+      "description_en": "General I runs in Wave 1 (10:05) and requires a qualifying time such as a sub-2:00:00 half. General II runs in Wave 2 (10:15) with no qualifying time. Capacity includes hometown tax, charity and overseas slots.",
+      "waves": null,
+      "eligibility_ja": "満18歳以上。2時間30分以内に完走できること",
+      "eligibility_en": "18 or older; able to finish within 2 hours 30 minutes",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 90,
+      "start_time": "09:45",
+      "capacity": 100,
+      "entry_fee": 7000,
+      "entry_fee_u25": null,
+      "name_ja": "車いすの部",
+      "name_en": "Wheelchair Division",
+      "description_ja": "レース用車いすでの参加設定記録（ハーフ1時間30分00秒等）を満たすこと",
+      "description_en": "Must have met a qualifying time in a racing wheelchair (e.g. half marathon 1:30:00).",
+      "waves": null,
+      "eligibility_ja": "満16歳以上。身体障害者手帳を持つ方またはそれに準ずる方",
+      "eligibility_en": "16 or older; holders of a physical disability certificate or equivalent",
+      "course_gpx_file": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [
+    {
+      "distance_km": 5.1,
+      "offerings_ja": "水・スポーツドリンク",
+      "offerings_en": "Water, sports drink",
+      "is_featured": false
+    },
+    {
+      "distance_km": 7.1,
+      "offerings_ja": "水・スポーツドリンク",
+      "offerings_en": "Water, sports drink",
+      "is_featured": false
+    },
+    {
+      "distance_km": 9.3,
+      "offerings_ja": "水・スポーツドリンク",
+      "offerings_en": "Water, sports drink",
+      "is_featured": false
+    },
+    {
+      "distance_km": 13.2,
+      "offerings_ja": "水・スポーツドリンク",
+      "offerings_en": "Water, sports drink",
+      "is_featured": false
+    },
+    {
+      "distance_km": 16.1,
+      "offerings_ja": "水・スポーツドリンク・スポンジ",
+      "offerings_en": "Water, sports drink, sponges",
+      "is_featured": false
+    },
+    {
+      "distance_km": 18.7,
+      "offerings_ja": "水・スポーツドリンク",
+      "offerings_en": "Water, sports drink",
+      "is_featured": false
+    }
+  ],
+  "checkpoints": [
+    {
+      "distance_km": 8.1,
+      "closing_time": "11:16"
+    },
+    {
+      "distance_km": 11.6,
+      "closing_time": "11:41"
+    },
+    {
+      "distance_km": 13.6,
+      "closing_time": "11:55"
+    },
+    {
+      "distance_km": 16.6,
+      "closing_time": "12:17"
+    },
+    {
+      "distance_km": 19.6,
+      "closing_time": "12:38"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR仙石線 宮城野原駅",
+      "station_name_en": "JR Senseki Line Miyaginohara Station",
+      "station_code": "",
+      "transport_to_venue_ja": "徒歩約5分",
+      "transport_to_venue_en": "About 5 min walk",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 5,
+      "is_primary": true
+    },
+    {
+      "station_name_ja": "仙台市地下鉄東西線 連坊駅",
+      "station_name_en": "Sendai Subway Tozai Line Rembo Station",
+      "station_code": "",
+      "transport_to_venue_ja": "徒歩約16分",
+      "transport_to_venue_en": "About 16 min walk",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 16,
+      "is_primary": false
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T02:10:43.122Z",
+  "_metadata": {
+    "data_source": "公式サイト（www.sendaihalf.com）の開催要項・お知らせ、仙台市の車いすの部ページから転記",
+    "data_accuracy_notes": [
+      "2026-12-06: 開催要項・アクセス・2026-11-26のエントリー日程のお知らせを確認して作成。回数は公式ページで確認できず未設定",
+      "一般の部Ⅰ・Ⅱの申込締切は確認できず end_date を null にした（先着順で定員に達し次第締切）。エリートの部は定員到達で受付終了済み、日本陸連登録競技者の部は12/7まで",
+      "エリート・日本陸連登録の定員1,000名が両部門の合計かどうか、エリートの制限時間は開催要項の表が読み取れず未確認。募集要項PDFで要確認",
+      "関門は一般の部の閉鎖時刻（車いすの部は別時刻：8.1km 10:25 ほか）。参加記念品は制作予定で内容未定",
+      "RUNNETは12/3の不正アクセスで一時停止後、一部再開（公式サイト告知）"
+    ],
+    "last_verified": "2026-12-06",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-07",
+      "entry_fee": 8000,
+      "label_ja": "エリート・日本陸連登録競技者の部",
+      "label_en": "Elite / JAAF-Registered Entry"
+    },
+    {
+      "start_date": "2026-12-08",
+      "end_date": null,
+      "entry_fee": 8000,
+      "label_ja": "一般の部Ⅰ",
+      "label_en": "General Division I Entry"
+    },
+    {
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-23",
+      "entry_fee": 7000,
+      "label_ja": "車いすの部",
+      "label_en": "Wheelchair Division Entry"
+    },
+    {
+      "start_date": "2026-12-15",
+      "end_date": null,
+      "entry_fee": 8000,
+      "label_ja": "一般の部Ⅱ",
+      "label_en": "General Division II Entry"
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "info_urls": [
+    {
+      "url": "https://www.sendaihalf.com/info/requirements/",
+      "label": "開催要項"
+    },
+    {
+      "url": "https://www.sendaihalf.com/runner/entry/",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://www.sendaihalf.com/access/",
+      "label": "アクセス"
+    },
+    {
+      "url": "https://www.city.sendai.jp/shogai-sanka/sendaihalf_wc.html",
+      "label": "車いすの部（仙台市）"
+    }
+  ],
+  "entry_closed": false,
+  "entry_links": [],
+  "completion_gifts": [
+    {
+      "gift_categories": [
+        "towel"
+      ],
+      "description_ja": "フィニッシャータオル（制限時間内完走者）",
+      "description_en": "Finisher towel (for runners finishing within the time limit)",
+      "image": null
+    }
+  ],
+  "venue_name_ja": "弘進ゴム アスリートパーク仙台（仙台市陸上競技場）",
+  "venue_name_en": "Koshin Gomu Athlete Park Sendai (Sendai City Athletic Stadium)",
+  "venue_address": "〒983-0045 宮城県仙台市宮城野区宮城野二丁目11-6",
+  "start_lat": 38.258293,
+  "start_lng": 140.902039
+}

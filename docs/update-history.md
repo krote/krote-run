@@ -2145,3 +2145,16 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
   - 公式サイトが `https://tokushima-marathon.jp/`（wwwなし）にリニューアル。`official_url` と `info_urls`（大会要項・コース・エントリー・アクセス・FAQ）を新サイトに差し替え
   - 新サイトは2027年大会（2027-03-14）の内容。次回 crawl で新規 URL として抽出され、年度違いとして `tokushima-marathon-2027.json` が作成される見込み
 - `migrations/seed-races-all.sql` を再生成、ローカル D1 への投入成功を確認。`validate-races.js` エラー0件
+
+## 2026-12-06 #237・#240 の内容を stg・本番 D1 へ適用
+
+- `pnpm run db:seed-races:stg` → `pnpm run db:seed-races:remote` の順に適用（changes 4,825 / rows_written 10,025、両環境とも同値）
+- #237 の会場座標補完（seed-races-all.sql）は未適用だったため、今回の seed で同時に反映
+- 適用前後の件数（両環境とも同値）
+  - `races` 214 → 217（佐渡トキ2027・仙台国際ハーフ2027・奥武蔵ロングトレイル2027）
+  - `race_categories` 590 → 603（新規3大会で10件、とかしき2027で3件）
+  - 開催前で座標未設定の大会 45 → 16
+  - `race_travel_times` 576・`weather_history` 10 は変化なし
+- 本番は #240 マージ時の GitHub Actions でデプロイ済み。stg は `pnpm run cf:deploy:stg` で main（de1251e）をデプロイ
+- stg・本番とも、追加3大会ととかしき2027のページが 200 で新しい内容（会場・種目・完走賞）を表示し、`/ja/news` に13大会更新のお知らせが出ることを確認
+- 未対応: 座標を補完した大会の移動時間計算（NAVITIME API）、とくしまマラソン2027は次回 crawl で作成予定

@@ -2131,3 +2131,17 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
   - 大会要項とコースマップで累積標高等に差異があり、要項の値を採用。会場住所は飯能市の資料の番地を使用
 - `scripts/geocode-venues.js` で3大会の座標を補完、`migrations/seed-races-all.sql` を再生成
 - `validate-races.js` のエラー0件（新規3件に警告なし）
+
+## 2026-12-06 #240 の URL失効のうち3大会を対応（とかしき・姫路城・とくしま）
+
+- `src/data/races/tokashiki-marathon-2027.json`
+  - 公式サイトは HTTP のみ（HTTPS は TLS エラー）で到達可能。`race.html` に第18回の実施要綱があり、自動生成時の「公式で確認できない」状態を解消
+  - 回数（第18回）、種目（ハーフ400人・10km 125人・3kmファンラン125人、各4,500円／高校生2,500円）、制限時間、当日受付（8:30〜12:20）、参加賞（Tシャツ・記念品）、完走賞（フィニッシャータオル・web完走証）、会場、アクセスを追加
+  - `info_urls` を 2023年のPDF から トップ・大会概要・コース・FAQ（http://）に差し替え
+- `src/data/races/himeji-castle-marathon-2026.json`
+  - 2027年大会は会場施設（大手前公園地下駐車場・イーグレひめじ）の改修のため実施見送り（神戸新聞 2025-05 報道）。`_metadata` に記載
+  - HTTP 500 が続く下層ページを外し、`info_urls` をトップページのみにした（次回大会の発表を監視）
+- `src/data/races/tokushima-marathon-2026.json`
+  - 公式サイトが `https://tokushima-marathon.jp/`（wwwなし）にリニューアル。`official_url` と `info_urls`（大会要項・コース・エントリー・アクセス・FAQ）を新サイトに差し替え
+  - 新サイトは2027年大会（2027-03-14）の内容。次回 crawl で新規 URL として抽出され、年度違いとして `tokushima-marathon-2027.json` が作成される見込み
+- `migrations/seed-races-all.sql` を再生成、ローカル D1 への投入成功を確認。`validate-races.js` エラー0件

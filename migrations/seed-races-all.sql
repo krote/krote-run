@@ -1,5 +1,5 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-06T02:10:48.612Z
+-- 生成日時: 2026-12-06T05:00:23.961Z
 -- 対象ファイル数: 215 件（既存 2 件はskip）
 
 -- ==================
@@ -27681,27 +27681,29 @@ INSERT INTO races (
   '47',
   '渡嘉敷村',
   'Tokashiki Village',
-  '',
-  '',
+  '慶良間諸島・渡嘉敷島で開催される大会。「あなたの健脚はとかしき島に勝てるか！」を掲げ、風光明媚な島の起伏の激しいコースを走る。ハーフ・10km・3kmファンランの3種目。',
+  'A race on Tokashiki Island in the Kerama Islands. Under the slogan ''Can your legs beat Tokashiki Island?'', runners tackle a hilly course through the island''s scenic landscape. Three events: half marathon, 10km and a 3km fun run.',
   'http://kuzira-marathon.jp/',
   NULL,
-  0,
-  0,
+  1,
+  650,
   '2026-10-01',
   '2026-12-11',
   0,
   'race_day',
-  '',
-  '',
-  '[]',
+  '選手受付は大会当日2月6日（土）8:30〜12:20（渡嘉敷小中学校運動場）。',
+  'Runner check-in is on race day, Sat Feb 6, 8:30-12:20 (Tokashiki Elementary and Junior High School grounds).',
+  '["離島","アップダウン多い","景色が良い"]',
   NULL,
   0,
   0,
   0,
   'road',
   '[]',
-  '',
-  '',
+  '臨港道路をスタートし渡嘉敷小中学校運動場にゴール。島の自然景観の中を走る起伏の激しいコース',
+  'Starting on the port road and finishing at the Tokashiki school grounds, a hilly course through the island''s natural scenery.',
+  '雨天決行。那覇泊港からフェリー・高速船で渡嘉敷港へ渡る。競技後17:00〜18:30に渡嘉敷小中学校運動場でふれあいパーティーがある',
+  'Held rain or shine. Reach Tokashiki Port by ferry or high-speed boat from Naha Tomari Port. A get-together party is held at the school grounds 17:00-18:30 after the races.',
   NULL,
   NULL,
   NULL,
@@ -27710,15 +27712,13 @@ INSERT INTO races (
   NULL,
   NULL,
   NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
+  '渡嘉敷小中学校運動場',
+  'Tokashiki Elementary and Junior High School Grounds',
   NULL,
   NULL,
   NULL,
   '2026-11-15T09:06:29.704Z',
-  '2026-11-15T09:06:29.704Z'
+  '2026-12-06T00:00:00Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -27763,6 +27763,18 @@ INSERT INTO races (
   start_lat = excluded.start_lat,
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('tokashiki-marathon-2027', 'half', 21.0975, 180, '13:20', 400, 4500, NULL, 'ハーフの部', 'Half Marathon', '参加料は一般4,500円・高校生2,500円。約5.4km地点の第1エイドに1時間の制限あり', 'Fee: ¥4,500 (general) / ¥2,500 (high school students). A 1-hour cutoff applies at the 1st aid station (approx. 5.4km).', '高校生以上', 'High school age and older', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('tokashiki-marathon-2027', '10k', 10, 90, '14:00', 125, 4500, NULL, '10kmの部', '10km', '参加料は一般4,500円・高校生2,500円', 'Fee: ¥4,500 (general) / ¥2,500 (high school students).', '高校生以上', 'High school age and older', NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('tokashiki-marathon-2027', 'other', 3, 45, '13:40', 125, 4500, NULL, '3kmファンランの部', '3km Fun Run', '参加料は一般4,500円・高校生以下2,500円。記録の表彰なし', 'Fee: ¥4,500 (general) / ¥2,500 (high school age and under). No awards for times.', '3歳以上（小学生未満は保護者もエントリーして伴走）', 'Age 3 and older (children under elementary school age must run with a parent who also enters)', NULL, '[]', 2);
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('tokashiki-marathon-2027', '渡嘉敷港', 'Tokashiki Port', '', '那覇泊港からフェリー約70分・高速船約40分', 'About 70 min by ferry or 40 min by high-speed boat from Naha Tomari Port', 0, 0, 0, 1, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('tokashiki-marathon-2027', '["tshirt","food"]', 'Tシャツ、記念品（まぐろジャーキー・島むんゼリー等）', 'T-shirt and souvenirs (tuna jerky, island jelly, etc.)', NULL, 0);
+INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('tokashiki-marathon-2027', '["towel","certificate"]', 'フィニッシャータオル、web完走証（完走者全員）', 'Finisher towel and online finisher certificate (all finishers)', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('tokashiki-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-10-01', '2026-12-11', NULL, 0, 0);
 
@@ -27811,7 +27823,7 @@ INSERT INTO races (
   'Tokushima City',
   '吉野川沿いを走る徳島のフルマラソン。阿波踊りの街を駆け抜ける。',
   'A full marathon along the Yoshino River in Tokushima, the city of Awa Odori dance.',
-  'https://www.tokushima-marathon.jp',
+  'https://tokushima-marathon.jp/',
   11000,
   0,
   0,

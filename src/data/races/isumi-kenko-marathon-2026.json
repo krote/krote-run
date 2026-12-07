@@ -54,7 +54,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:37:17.362Z",
-  "updated_at": "2026-11-21T05:26:40.988Z",
+  "updated_at": "2026-12-05T22:45:59.541Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.isumi-marathon.info/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -64,9 +64,10 @@
       "参加費、定員、種目（距離・制限時間・スタート時刻など）は公式サイトに記載がなく、「大会詳細につきましては、後日ご案内いたします」とあるため null / 空配列とした。",
       "受付方法、路面（surface）、コースの特徴も記載がないため null / 空とした。",
       "サイト内の「12月14日（日）」の雨天予報に関するX投稿は2025年12月12日付で、前回（第18回）大会の内容のため使用していない。",
-      "2026-11-21: 自動クロールで更新"
+      "2026-11-21: 自動クロールで更新",
+      "2026-12-05: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-21",
+    "last_verified": "2026-12-05",
     "detail_level": "light"
   },
   "entry_periods": [
@@ -83,8 +84,8 @@
   "motif": null,
   "motif_color": null,
   "motif_romaji": null,
-  "tagline_ja": null,
-  "tagline_en": null,
+  "tagline_ja": "都会に近い「身近な田舎＝いすみ」を舞台に、のんびり、楽しく走りませんか!?",
+  "tagline_en": "Come run a relaxed, fun race in Isumi, the countryside close to the city!",
   "hero_image_url": null,
   "hero_caption_ja": null,
   "hero_caption_en": null,

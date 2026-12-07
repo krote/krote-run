@@ -107,7 +107,8 @@
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
       "ライト版：基本情報のみ。エイド、周辺スポット、気象データ等は未入力",
-      "2026-09-06: 自動クロールで更新"
+      "2026-09-06: 自動クロールで更新",
+      "2026-12-06: 旧 info_urls（/outline/ 等）は HTTP 500 が続き失効。2027年大会は、更衣室に使う大手前公園地下駐車場と大会本部のイーグレひめじ内ホールの改修工事のため実施を見送る（神戸新聞 2025-05 報道。2028年は工事が予定通り終われば開催方針）。次回大会が発表されるまでトップページのみを監視する"
     ],
     "last_verified": "2026-09-06",
     "detail_level": "medium"
@@ -142,24 +143,8 @@
   ],
   "info_urls": [
     {
-      "url": "https://www.himeji-marathon.jp/outline/index.html",
-      "label": "大会の特色"
-    },
-    {
-      "url": "https://www.himeji-marathon.jp/course/index.html",
-      "label": "コース情報"
-    },
-    {
-      "url": "https://www.himeji-marathon.jp/access/index.html",
-      "label": "アクセス"
-    },
-    {
-      "url": "https://www.himeji-marathon.jp/application/index.html",
-      "label": "大会要項"
-    },
-    {
-      "url": "https://www.himeji-marathon.jp/participation/index.html",
-      "label": "エントリー"
+      "url": "https://www.himeji-marathon.jp/",
+      "label": "トップ"
     }
   ],
   "completion_gifts": [

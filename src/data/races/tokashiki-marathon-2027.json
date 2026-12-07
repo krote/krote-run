@@ -2,25 +2,29 @@
   "id": "tokashiki-marathon-2027",
   "name_ja": "とかしきマラソン",
   "name_en": "Tokashiki Marathon",
-  "full_name_ja": null,
-  "full_name_en": null,
-  "edition": null,
+  "full_name_ja": "第18回とかしきマラソン",
+  "full_name_en": "18th Tokashiki Marathon",
+  "edition": 18,
   "date": "2027-02-06",
   "prefecture": "47",
   "city_ja": "渡嘉敷村",
   "city_en": "Tokashiki Village",
-  "description_ja": null,
-  "description_en": null,
+  "description_ja": "慶良間諸島・渡嘉敷島で開催される大会。「あなたの健脚はとかしき島に勝てるか！」を掲げ、風光明媚な島の起伏の激しいコースを走る。ハーフ・10km・3kmファンランの3種目。",
+  "description_en": "A race on Tokashiki Island in the Kerama Islands. Under the slogan 'Can your legs beat Tokashiki Island?', runners tackle a hilly course through the island's scenic landscape. Three events: half marathon, 10km and a 3km fun run.",
   "official_url": "http://kuzira-marathon.jp/",
   "entry_fee": null,
-  "entry_fee_by_category": false,
-  "entry_capacity": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 650,
   "entry_start_date": "2026-10-01",
   "entry_end_date": "2026-12-11",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
-  "tags": [],
+  "reception_type": "race_day",
+  "reception_note_ja": "選手受付は大会当日2月6日（土）8:30〜12:20（渡嘉敷小中学校運動場）。",
+  "reception_note_en": "Runner check-in is on race day, Sat Feb 6, 8:30-12:20 (Tokashiki Elementary and Junior High School grounds).",
+  "tags": [
+    "離島",
+    "アップダウン多い",
+    "景色が良い"
+  ],
   "course_gpx_file": null,
   "course_info": {
     "max_elevation_m": null,
@@ -28,32 +32,109 @@
     "elevation_diff_m": null,
     "surface": "road",
     "certification": [],
-    "highlights_ja": null,
-    "highlights_en": null,
-    "notes_ja": null,
-    "notes_en": null
+    "highlights_ja": "臨港道路をスタートし渡嘉敷小中学校運動場にゴール。島の自然景観の中を走る起伏の激しいコース",
+    "highlights_en": "Starting on the port road and finishing at the Tokashiki school grounds, a hilly course through the island's natural scenery.",
+    "notes_ja": "雨天決行。那覇泊港からフェリー・高速船で渡嘉敷港へ渡る。競技後17:00〜18:30に渡嘉敷小中学校運動場でふれあいパーティーがある",
+    "notes_en": "Held rain or shine. Reach Tokashiki Port by ferry or high-speed boat from Naha Tomari Port. A get-together party is held at the school grounds 17:00-18:30 after the races."
   },
-  "categories": [],
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 180,
+      "start_time": "13:20",
+      "capacity": 400,
+      "entry_fee": 4500,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフの部",
+      "name_en": "Half Marathon",
+      "description_ja": "参加料は一般4,500円・高校生2,500円。約5.4km地点の第1エイドに1時間の制限あり",
+      "description_en": "Fee: ¥4,500 (general) / ¥2,500 (high school students). A 1-hour cutoff applies at the 1st aid station (approx. 5.4km).",
+      "waves": null,
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and older",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": 90,
+      "start_time": "14:00",
+      "capacity": 125,
+      "entry_fee": 4500,
+      "entry_fee_u25": null,
+      "name_ja": "10kmの部",
+      "name_en": "10km",
+      "description_ja": "参加料は一般4,500円・高校生2,500円",
+      "description_en": "Fee: ¥4,500 (general) / ¥2,500 (high school students).",
+      "waves": null,
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and older",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 3,
+      "time_limit_minutes": 45,
+      "start_time": "13:40",
+      "capacity": 125,
+      "entry_fee": 4500,
+      "entry_fee_u25": null,
+      "name_ja": "3kmファンランの部",
+      "name_en": "3km Fun Run",
+      "description_ja": "参加料は一般4,500円・高校生以下2,500円。記録の表彰なし",
+      "description_en": "Fee: ¥4,500 (general) / ¥2,500 (high school age and under). No awards for times.",
+      "waves": null,
+      "eligibility_ja": "3歳以上（小学生未満は保護者もエントリーして伴走）",
+      "eligibility_en": "Age 3 and older (children under elementary school age must run with a parent who also enters)",
+      "course_gpx_file": null,
+      "course_highlights": []
+    }
+  ],
   "aid_stations": [],
   "checkpoints": [],
-  "access_points": [],
+  "access_points": [
+    {
+      "station_name_ja": "渡嘉敷港",
+      "station_name_en": "Tokashiki Port",
+      "station_code": "",
+      "transport_to_venue_ja": "那覇泊港からフェリー約70分・高速船約40分",
+      "transport_to_venue_en": "About 70 min by ferry or 40 min by high-speed boat from Naha Tomari Port",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 0,
+      "is_primary": true
+    }
+  ],
   "nearby_spots": [],
   "weather_history": [],
-  "participation_gifts": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "tshirt",
+        "food"
+      ],
+      "description_ja": "Tシャツ、記念品（まぐろジャーキー・島むんゼリー等）",
+      "description_en": "T-shirt and souvenirs (tuna jerky, island jelly, etc.)",
+      "image": null
+    }
+  ],
   "result": null,
   "created_at": "2026-11-15T09:06:29.704Z",
-  "updated_at": "2026-11-15T09:06:29.704Z",
+  "updated_at": "2026-12-06T00:00:00Z",
   "_metadata": {
-    "data_source": "公式サイト（http://kuzira-marathon.jp/）の公開情報から自動生成（2026-11-15）",
+    "data_source": "公式サイト（http://kuzira-marathon.jp/race.html）の第18回実施要綱から転記",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/106956）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-11-15）",
-      "公式サイト(kuzira-marathon.jp)には「第16回とかしきマラソン記録」の内容のみが掲載されており、候補の第18回（2027-02-06）の情報は記載されていない。そのため date・entry_periods・entry_fee・entry_capacity・categories は null または空としている。",
-      "候補情報（第18回、開催日2027-02-06、エントリー期間2026-10-01〜2026-12-11）は大会情報サイト由来で、公式サイトでは確認できていない。",
-      "full_name・edition は公式サイトで第18回の記載がないため null とした。",
-      "実行委員会の所在地は沖縄県渡嘉敷村字渡嘉敷183番地、問い合わせ先は098-987-2333（月〜金 9:00〜17:00、祝祭日除く）。会場住所は大会会場として明記されていないため null とした。"
+      "2026-12-06: 公式サイトの race.html に第18回の実施要綱が掲載されていることを確認し、回数・種目・定員・参加料・受付・参加賞・完走賞を更新（以前の「公式サイトで確認できない」旨の注記は解消）",
+      "公式サイトは HTTP のみで HTTPS は TLS エラーになる（2026-12-06確認）。info_urls も http:// で登録している",
+      "トップページには「第17回とかしきマラソンは中止となりました」（2026-02-04）の告知あり",
+      "会場の番地は要綱に記載がないため venue_address は未設定。実行委員会の所在地は沖縄県渡嘉敷村字渡嘉敷183番地"
     ],
-    "last_verified": "2026-11-15",
-    "detail_level": "light"
+    "last_verified": "2026-12-06",
+    "detail_level": "medium"
   },
   "entry_periods": [
     {
@@ -80,13 +161,35 @@
   "course_highlights": [],
   "info_urls": [
     {
-      "url": "http://kuzira-marathon.jp/pdf/design2023.pdf",
-      "label": "とかしきマラソン2023 Tシャツ・フィニッシャータオルデザイン募集のお知らせ"
+      "url": "http://kuzira-marathon.jp/",
+      "label": "トップ"
+    },
+    {
+      "url": "http://kuzira-marathon.jp/race.html",
+      "label": "大会概要・実施要綱"
+    },
+    {
+      "url": "http://kuzira-marathon.jp/course.html",
+      "label": "コース"
+    },
+    {
+      "url": "http://kuzira-marathon.jp/question.html",
+      "label": "よくある質問"
     }
   ],
-  "completion_gifts": [],
-  "venue_name_ja": null,
-  "venue_name_en": null,
+  "completion_gifts": [
+    {
+      "gift_categories": [
+        "towel",
+        "certificate"
+      ],
+      "description_ja": "フィニッシャータオル、web完走証（完走者全員）",
+      "description_en": "Finisher towel and online finisher certificate (all finishers)",
+      "image": null
+    }
+  ],
+  "venue_name_ja": "渡嘉敷小中学校運動場",
+  "venue_name_en": "Tokashiki Elementary and Junior High School Grounds",
   "venue_address": null,
   "start_lat": null,
   "start_lng": null

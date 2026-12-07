@@ -1,0 +1,205 @@
+{
+  "id": "sado-toki-marathon-2027",
+  "name_ja": "佐渡トキマラソン",
+  "name_en": "Sado Toki Marathon",
+  "full_name_ja": "第18回佐渡トキマラソン",
+  "full_name_en": "18th Sado Toki Marathon",
+  "edition": 18,
+  "date": "2027-04-25",
+  "prefecture": "15",
+  "city_ja": "佐渡市",
+  "city_en": "Sado City",
+  "description_ja": "佐渡島・両津のおんでこドームを発着に、金哲彦氏監修のコースを走る大会。フル・ハーフ・10kmのほか、前日にはファンラン（1.5km・3km）も行われる。",
+  "description_en": "A race starting and finishing at Ondeko Dome in Ryotsu on Sado Island, on a course supervised by Tetsuhiko Kin. In addition to the full, half and 10km, fun runs (1.5km and 3km) are held the day before.",
+  "official_url": "https://www.scsf.jp/marathon/index.html",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 0,
+  "entry_start_date": "2026-12-07",
+  "entry_end_date": "2027-03-22",
+  "reception_type": "pre_mail",
+  "reception_note_ja": "アスリートビブス（計測チップ付き）と参加賞は4月中旬に郵送され、当日の受付はない。完走証は大会後にWEBからダウンロード。",
+  "reception_note_en": "Athlete bibs (with timing chip) and participation gifts are mailed in mid-April; there is no on-site check-in. Finisher certificates are downloadable online after the race.",
+  "tags": [
+    "景色が良い",
+    "離島"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": "金哲彦氏監修のコース。佐渡島の自然の中を走る",
+    "highlights_en": "A course supervised by Tetsuhiko Kin, running through the nature of Sado Island",
+    "notes_ja": "記録はグロスタイム（完走証にネットタイムも記載）。関門は各関門ごとに閉鎖時刻を設定。マイカップ給水所が6か所あり、マイカップ・マイボトルの携帯に協力を依頼している。前日4/24（土）にファンラン1.5km（10:30スタート、2,000円）・3km（11:15スタート、小学生以上2,000円／親子ペア2,500円）を開催",
+    "notes_en": "Official times are gun times (net times are also shown on the finisher certificate). Cutoffs are set at each checkpoint. There are 6 my-cup water stations, and runners are asked to carry their own cup or bottle. Fun runs of 1.5km (10:30 start, ¥2,000) and 3km (11:15 start, ¥2,000 for elementary age and up / ¥2,500 for a parent-child pair) are held the day before on Sat, Apr 24."
+  },
+  "categories": [
+    {
+      "distance_type": "full",
+      "distance_km": 42.195,
+      "time_limit_minutes": 420,
+      "start_time": "10:00",
+      "capacity": 0,
+      "entry_fee": 7500,
+      "entry_fee_u25": null,
+      "name_ja": null,
+      "name_en": null,
+      "description_ja": null,
+      "description_en": null,
+      "waves": null,
+      "eligibility_ja": "2009年4月1日以前に生まれた者",
+      "eligibility_en": "Born on or before April 1, 2009",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 210,
+      "start_time": "11:00",
+      "capacity": 0,
+      "entry_fee": 6000,
+      "entry_fee_u25": null,
+      "name_ja": null,
+      "name_en": null,
+      "description_ja": null,
+      "description_en": null,
+      "waves": null,
+      "eligibility_ja": "2012年4月1日以前に生まれた者",
+      "eligibility_en": "Born on or before April 1, 2012",
+      "course_gpx_file": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": 100,
+      "start_time": "11:00",
+      "capacity": 0,
+      "entry_fee": 4500,
+      "entry_fee_u25": null,
+      "name_ja": null,
+      "name_en": null,
+      "description_ja": null,
+      "description_en": null,
+      "waves": null,
+      "eligibility_ja": "2012年4月1日以前に生まれた者",
+      "eligibility_en": "Born on or before April 1, 2012",
+      "course_gpx_file": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [
+    {
+      "station_name_ja": "両津港（佐渡汽船）",
+      "station_name_en": "Ryotsu Port (Sado Kisen)",
+      "station_code": "",
+      "transport_to_venue_ja": "徒歩約5分",
+      "transport_to_venue_en": "About 5 min walk",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 5,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [
+    {
+      "type": "観光地",
+      "name_ja": "佐渡金山",
+      "name_en": "Sado Kinzan Gold Mine",
+      "description_ja": "世界遺産登録された佐渡金山。江戸時代の金採掘の歴史を学べる。",
+      "description_en": "The World Heritage Sado Gold Mine. Learn about Edo-period gold mining history.",
+      "distance_from_venue": "佐渡島内",
+      "url": null,
+      "latitude": 38.0667,
+      "longitude": 138.2333
+    },
+    {
+      "type": "観光地",
+      "name_ja": "トキの森公園",
+      "name_en": "Toki no Mori Park",
+      "description_ja": "国の特別天然記念物トキを間近で観察できる施設。大会のモチーフであるトキに会える。",
+      "description_en": "A facility to observe the crested ibis, a national special natural monument, up close.",
+      "distance_from_venue": "佐渡島内",
+      "url": null,
+      "latitude": 38.0333,
+      "longitude": 138.3667
+    }
+  ],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "tshirt",
+        "coupon"
+      ],
+      "description_ja": "オリジナルTシャツ、食の彩店で使える食事券（500円）",
+      "description_en": "Original T-shirt and a ¥500 meal voucher usable at participating restaurants",
+      "image": null
+    }
+  ],
+  "result": null,
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T02:10:42.061Z",
+  "_metadata": {
+    "data_source": "公式サイト（www.scsf.jp/marathon/）の2027年大会ページから転記",
+    "data_accuracy_notes": [
+      "2026-12-06: race_info27 / entry27 / course_map27 / funrunning27 を確認して作成。回数（第18回）はページに明記がなく、2026年が第17回であることからの推定",
+      "定員・関門の位置と時刻・給水所の位置は公式ページに記載がなく未入力。コースマップPDF（toki_runcourse27.pdf）は未確認",
+      "申込はRUNNET（https://runnet.jp/cgi-bin/?id=403213）、海外からはRUN Japan"
+    ],
+    "last_verified": "2026-12-06",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "start_date": "2026-12-07",
+      "end_date": "2027-03-22",
+      "entry_fee": null,
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry"
+    }
+  ],
+  "motif": "朱鷺",
+  "motif_color": "#fb7185",
+  "motif_romaji": "Toki",
+  "tagline_ja": "朱鷺舞う離島・佐渡で走る、自然豊かな42km",
+  "tagline_en": "Run the island of Sado where the endangered crested ibis soars",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "info_urls": [
+    {
+      "url": "https://www.scsf.jp/marathon/race_info27.html",
+      "label": "大会要項"
+    },
+    {
+      "url": "https://www.scsf.jp/marathon/course_map27.html",
+      "label": "コース情報"
+    },
+    {
+      "url": "https://www.scsf.jp/marathon/entry27.html",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://www.scsf.jp/marathon/funrunning27.html",
+      "label": "ファンラン"
+    }
+  ],
+  "entry_closed": false,
+  "entry_links": [],
+  "completion_gifts": [],
+  "venue_name_ja": "おんでこドーム",
+  "venue_name_en": "Ondeko Dome",
+  "venue_address": "〒952-0014 新潟県佐渡市両津湊354",
+  "start_lat": 38.077251,
+  "start_lng": 138.442169
+}

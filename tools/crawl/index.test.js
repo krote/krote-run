@@ -632,3 +632,79 @@ describe('revertChecksums（抽出失敗時のハッシュ巻き戻し）', () =
     assert.equal(checksums['https://c.example/'].hash, 'new-c');
   });
 });
+
+describe('次年度ページの推測（年度番号入りURL）', () => {
+  const { toNextEditionUrl, buildNextEditionUrls, replaceInfoUrls } = require('./index');
+
+  describe('toNextEditionUrl', () => {
+    test('2桁の年度番号を1つ進める', () => {
+      assert.equal(
+        toNextEditionUrl('https://www.scsf.jp/marathon/race_info26.html', '2026'),
+        'https://www.scsf.jp/marathon/race_info27.html',
+      );
+    });
+
+    test('4桁の年を1つ進める', () => {
+      assert.equal(
+        toNextEditionUrl('https://example.jp/2026/entry/', '2026'),
+        'https://example.jp/2027/entry/',
+      );
+    });
+
+    test('年度と一致しない数字は変えない（ページ番号 126 や 2 桁の別数字）', () => {
+      assert.equal(toNextEditionUrl('https://example.jp/page126.html', '2026'), null);
+      assert.equal(toNextEditionUrl('https://example.jp/info25.html', '2026'), null);
+    });
+
+    test('年度番号が無いURLは null', () => {
+      assert.equal(toNextEditionUrl('https://example.jp/outline/', '2026'), null);
+    });
+
+    test('ホスト名の数字は変えない', () => {
+      assert.equal(toNextEditionUrl('https://run26.example.jp/outline/', '2026'), null);
+    });
+  });
+
+  describe('buildNextEditionUrls', () => {
+    const race = {
+      date: '2026-04-26',
+      info_urls: [
+        { url: 'https://www.scsf.jp/marathon/race_info26.html', label: '大会要項' },
+        { url: 'https://www.scsf.jp/marathon/entry26.html', label: 'エントリー' },
+        { url: 'https://www.scsf.jp/marathon/index.html', label: 'トップ' },
+      ],
+    };
+
+    test('開催済みの大会は、年度番号入りURLの次年度版を { from, to } で返す', () => {
+      assert.deepEqual(buildNextEditionUrls(race, new Date('2026-12-06')), [
+        { from: 'https://www.scsf.jp/marathon/race_info26.html', to: 'https://www.scsf.jp/marathon/race_info27.html' },
+        { from: 'https://www.scsf.jp/marathon/entry26.html', to: 'https://www.scsf.jp/marathon/entry27.html' },
+      ]);
+    });
+
+    test('開催前の大会は対象外', () => {
+      assert.deepEqual(buildNextEditionUrls(race, new Date('2026-04-01')), []);
+    });
+
+    test('info_urls が無ければ空', () => {
+      assert.deepEqual(buildNextEditionUrls({ date: '2026-04-26' }, new Date('2026-12-06')), []);
+    });
+  });
+
+  describe('replaceInfoUrls', () => {
+    test('対応表にある URL だけ置き換え、ラベルと順序は保つ', () => {
+      const infoUrls = [
+        { url: 'https://a.jp/race_info26.html', label: '大会要項' },
+        { url: 'https://a.jp/index.html', label: 'トップ' },
+      ];
+      assert.deepEqual(
+        replaceInfoUrls(infoUrls, [{ from: 'https://a.jp/race_info26.html', to: 'https://a.jp/race_info27.html' }]),
+        [
+          { url: 'https://a.jp/race_info27.html', label: '大会要項' },
+          { url: 'https://a.jp/index.html', label: 'トップ' },
+        ],
+      );
+      assert.equal(infoUrls[0].url, 'https://a.jp/race_info26.html'); // 元の配列は変更しない
+    });
+  });
+});

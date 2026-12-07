@@ -2113,6 +2113,19 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
   - `saveChecksums()` を抽出フェーズの後に移動。抽出中に異常終了したときも、未抽出の変更が確認済みとして残らない
 - テスト: `tools/crawl/index.test.js` に `revertChecksums` のケースを3件追加（`pnpm run test:tools` 572件 pass）
 
+## 2026-12-06 crawl: 年度番号入りURLから次年度ページを推測して検知する
+
+佐渡トキマラソンは `info_urls` が `race_info26.html` など年度番号入りで、2027年大会の案内は `race_info27.html` 等の別URLで公開されていた。crawl は登録済みURLしか見ないため次年度大会を検知できず、サイトリニューアルで `*26.html` が404になった後も、取得テキストが無いので LLM 抽出（＝次年度判定）に進めなかった（PR本文の「URL失効」に候補として出るだけだった）。
+
+- `tools/crawl/index.js`
+  - `toNextEditionUrl()`: パス・クエリ中の数字の並びのうち、大会年の4桁（2026）か下2桁（26）と完全一致するものを1つ進める。ホスト名は対象外
+  - `buildNextEditionUrls()`: 開催済みの大会について、`info_urls` から次年度ページの URL を推測する
+  - `probeNextEditionPages()`: 推測した URL を取得し、前回から変わったページだけを返す。取得できない（404等）のは正常扱いで、エラー・失効に数えない。取得できたページはチェックサムに記録し、内容が変わらない限り毎回の抽出対象にはしない
+  - `run()`: 次年度ページを抽出対象に加え、次年度と判定されたら新しい年度のファイルの `info_urls` を `replaceInfoUrls()` で次年度 URL に差し替えて作成する。抽出に失敗したら推測 URL のチェックサムも巻き戻す
+- 既に次年度ファイルがある大会は `getLatestFilesPerSeries()` で crawl 対象外になるため、推測リクエストは次年度ファイルが無い開催済み大会に限られる
+- テスト: `tools/crawl/index.test.js` に `toNextEditionUrl` / `buildNextEditionUrls` / `replaceInfoUrls` のケースを9件追加（`pnpm run test:tools` 581件 pass）
+- 動作確認: `node tools/crawl/index.js --dry-run --race sado-toki-marathon-2026` で `race_info27` / `course_map27` / `entry27` を取得し、開催日 2026-04-26 → 2027-04-25 を抽出できることを確認
+=======
 ## 2026-12-06 佐渡トキマラソン2027・仙台国際ハーフマラソン2027・奥武蔵ロングトレイルレース2027を追加
 
 #240（crawl/update-2026-12-06）に3大会を追加。各公式サイトの2027年大会ページから転記した。

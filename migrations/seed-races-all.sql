@@ -1,6 +1,6 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-06T05:00:23.961Z
--- 対象ファイル数: 215 件（既存 2 件はskip）
+-- 生成日時: 2026-12-11T15:12:25.062Z
+-- 対象ファイル数: 216 件（既存 2 件はskip）
 
 -- ==================
 -- オホーツク網走マラソン (abashiri-marathon-2026)
@@ -228,7 +228,7 @@ INSERT INTO races (
   35.775002,
   139.804733,
   '2026-10-24T00:00:00Z',
-  '2026-11-28T13:36:37.357Z'
+  '2026-12-11T15:05:44.960Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -290,9 +290,9 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
 INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
   ('adachi-goshiki-sakura-marathon-2027', 14, '13:30');
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
-  ('adachi-goshiki-sakura-marathon-2027', '足立小台駅（日暮里・舎人ライナー）', 'Adachi-Odai Station (Nippori-Toneri Liner)', '', '徒歩約10分。橋を渡る前の「扇大橋南」交差点で会場側に渡ってから橋を渡る', 'About 10 min on foot. Cross to the venue side at the Ogi-Ohashi-Minami intersection before crossing the bridge.', 0, 0, 10, 1, 0);
+  ('adachi-goshiki-sakura-marathon-2027', '足立小台駅（日暮里・舎人ライナー）', 'Adachi-Odai Station (Nippori-Toneri Liner)', '', '徒歩約8分。橋を渡る前の「扇大橋南」交差点で会場側に渡ってから橋を渡る', 'About 8 min on foot. Cross to the venue side at the Ogi-Ohashi-Minami intersection before crossing the bridge.', 0, 0, 8, 1, 0);
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
-  ('adachi-goshiki-sakura-marathon-2027', '扇大橋駅（日暮里・舎人ライナー）', 'Ogi-Ohashi Station (Nippori-Toneri Liner)', '', '徒歩約10分', 'About 10 min on foot', 0, 0, 10, 0, 1);
+  ('adachi-goshiki-sakura-marathon-2027', '扇大橋駅（日暮里・舎人ライナー）', 'Ogi-Ohashi Station (Nippori-Toneri Liner)', '', '徒歩約8分', 'About 8 min on foot', 0, 0, 8, 0, 1);
 INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
   ('adachi-goshiki-sakura-marathon-2027', '観光地', '西新井大師', 'Nishiarai Daishi', '関東三大師の一つに数えられる足立区の古刹', 'A historic temple in Adachi, one of the three great Daishi temples of the Kanto region', '', NULL, 0, 0);
 INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
@@ -8400,7 +8400,7 @@ INSERT INTO races (
   '岩手県花巻市で開催されるハーフマラソン大会。日居城野陸上競技場を発着し、花巻温泉方面へ向かう日本陸連公認コース。ハーフマラソン・10km・3kmの3種目を男女・年代別に実施する。アップダウンが少なく初心者でも走りやすい。ナンバーカードと計測チップは事前発送で当日受付はない。ハーフ完走者から抽選で東京マラソンなどの出場権が贈られる。',
   'A half marathon held in Hanamaki City, Iwate. The JAAF-certified course starts and finishes at Hiijirono Athletic Stadium and heads toward Hanamaki Onsen. Half marathon, 10 km and 3 km races are held by gender and age group. The course has few hills and suits beginners. Bibs and timing chips are mailed in advance, so there is no race-day check-in. Half marathon finishers can win entries to races such as the Tokyo Marathon by lottery.',
   'https://hanamaki-half.jp/',
-  NULL,
+  7000,
   1,
   3000,
   '2026-11-28',
@@ -8434,7 +8434,7 @@ INSERT INTO races (
   39.410019,
   141.097351,
   '2026-11-21T05:40:15.221Z',
-  '2026-12-05T22:45:44.727Z'
+  '2026-12-11T15:06:50.004Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -11451,7 +11451,7 @@ INSERT INTO races (
   35.011322,
   135.549881,
   '2026-08-25T00:00:00Z',
-  '2026-11-28T13:36:45.880Z'
+  '2026-12-11T15:07:19.069Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -11502,6 +11502,12 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('kameoka-half-marathon-2026', '5k', 5, 0, '', 0, 2500, 1500, '5kmロードレース', '5km Road Race', '中学生1,500円', 'Junior high school student: ¥1,500', NULL, NULL, NULL, '[]', 1);
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('kameoka-half-marathon-2026', 'other', 3, 0, '', 0, 2500, 1500, '3kmロードレース', '3km Road Race', '中学生・小学生1,500円', 'Junior high & elementary school student: ¥1,500', NULL, NULL, NULL, '[]', 2);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kameoka-half-marathon-2026', 11.7, '11:15');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kameoka-half-marathon-2026', 17.8, '12:00');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kameoka-half-marathon-2026', 21.0975, '12:25');
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
   ('kameoka-half-marathon-2026', 'JR亀岡駅', 'JR Kameoka Station', '', '無料シャトルバスを利用', 'Free shuttle bus available', 0, 0, NULL, 1, 0);
 INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
@@ -11512,6 +11518,8 @@ INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, descriptio
   ('kameoka-half-marathon-2026', '観光地', '保津川下り', 'Hozugawa River Boat Ride', '江戸時代から続く舟下り。亀岡から京都嵐山まで船頭のガイドで下る約2時間のコース。', 'A boat trip dating back to the Edo period, running from Kameoka to Arashiyama in Kyoto.', '亀岡市内', NULL, 0, 0);
 INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
   ('kameoka-half-marathon-2026', '観光地', '丹波亀山城跡と城下町', 'Tanba Kameyama Castle Ruins', '明智光秀ゆかりの城跡。築100年を超える建物が残る城下町。', 'The ruins of a castle associated with Akechi Mitsuhide, surrounded by a townscape with buildings over 100 years old.', '亀岡市内', NULL, 0, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('kameoka-half-marathon-2026', '["other"]', '参加賞引換券と交換で参加賞を配付', 'Participation gifts are handed out in exchange for the participation gift voucher', NULL, 0);
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('kameoka-half-marathon-2026', '["other"]', 'ハーフマラソン完走者に、ランナーズチップと交換で完走記念品を贈呈', 'Half marathon finishers receive a finisher gift in exchange for their runner''s chip', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
@@ -12343,7 +12351,7 @@ INSERT INTO races (
   36.080097,
   140.210587,
   '2026-09-04T14:15:06.304Z',
-  '2026-11-27T23:10:15.734Z'
+  '2026-12-11T15:07:32.616Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -12394,6 +12402,34 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('kasumigaura-marathon-2027', 'other', 16, 0, '09:20', 5000, 9000, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]', 1);
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('kasumigaura-marathon-2027', '5k', 5, 0, '10:30', 1000, 6000, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]', 2);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 5, '水・ポカリ', 'Water, sports drink', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 7.5, '水', 'Water', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 10, '水・ポカリ・バナナ', 'Water, sports drink, banana', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 15, '水・ポカリ・バナナ', 'Water, sports drink, banana', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 17.5, '水・ポカリ・バナナ', 'Water, sports drink, banana', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 20, '水・ポカリ・バナナ・チョコ', 'Water, sports drink, banana, chocolate', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 23.5, '水・ポカリ・バナナ・チョコ・かぶり水', 'Water, sports drink, banana, chocolate, splash water', 1);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 26, '水・ポカリ・バナナ・チョコ・かぶり水', 'Water, sports drink, banana, chocolate, splash water', 1);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 28.5, '水・ポカリ・バナナ・チョコ', 'Water, sports drink, banana, chocolate', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 32, '水・ポカリ・バナナ・チョコ・かぶり水', 'Water, sports drink, banana, chocolate, splash water', 1);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 33.5, '水・ポカリ・バナナ・チョコ・かぶり水', 'Water, sports drink, banana, chocolate, splash water', 1);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 35.5, '水・ポカリ・バナナ・チョコ・かぶり水', 'Water, sports drink, banana, chocolate, splash water', 1);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 38.5, '水・ポカリ・バナナ・チョコ', 'Water, sports drink, banana, chocolate', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kasumigaura-marathon-2027', 40.5, '水・ポカリ', 'Water, sports drink', 0);
 INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
   ('kasumigaura-marathon-2027', 17, '12:15');
 INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
@@ -21108,7 +21144,7 @@ INSERT INTO races (
   33.275669,
   130.291061,
   '2026-08-24T16:15:46.106Z',
-  '2026-11-28T13:36:52.266Z'
+  '2026-12-11T15:09:10.542Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -21184,7 +21220,7 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
 INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('saga-sakura-marathon-2027', '["local_product"]', '特産品：新撰佐賀のり焼きのり6枚（選択制）', 'Local specialty: Saga roasted nori seaweed, 6 sheets (selectable)', NULL, 1);
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
-  ('saga-sakura-marathon-2027', '["medal"]', '完走メダル', 'Finisher medal', NULL, 0);
+  ('saga-sakura-marathon-2027', '["medal"]', '完走メダル（佐賀の伝統工芸品「有田焼」製、桜をモチーフにしたデザイン）', 'Finisher medal (made of Arita ware, a traditional Saga craft, with a cherry blossom motif)', NULL, 0);
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('saga-sakura-marathon-2027', '["towel"]', 'フィニッシャータオル（フルマラソン：ブルー×ピンク、ファンラン：ホワイト）', 'Finisher towel (Full Marathon: blue x pink; Fun Run: white)', NULL, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
@@ -22297,11 +22333,11 @@ INSERT INTO races (
   '新緑の「杜の都」仙台を舞台にした国内屈指の都市型ハーフマラソン。弘進ゴム アスリートパーク仙台を発着に、定禅寺通・青葉通を走る。ジャパンプレミアハーフシリーズ加盟大会。',
   'One of Japan''s leading city half marathons, held in Sendai, the ''City of Trees'', in fresh early-summer green. Starting and finishing at Koshin Gomu Athlete Park Sendai, the course runs along Jozenji-dori and Aoba-dori. A member of the Japan Premier Half Series.',
   'https://www.sendaihalf.com/',
-  NULL,
+  8000,
   1,
   0,
   '2026-12-01',
-  NULL,
+  '2026-12-23',
   0,
   'pre_mail',
   '参加案内とアスリートビブス（BibTag付き）は4月中旬頃に事前発送され、当日の受付は不要。4月19日（月）までに届かない場合は大会事務局へ問い合わせる。',
@@ -22331,7 +22367,7 @@ INSERT INTO races (
   38.258293,
   140.902039,
   '2026-12-06T00:00:00Z',
-  '2026-12-06T02:10:43.122Z'
+  '2026-12-11T15:09:30.393Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -22413,11 +22449,11 @@ INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_j
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('sendai-international-half-marathon-2027', NULL, 'エリート・日本陸連登録競技者の部', 'Elite / JAAF-Registered Entry', '2026-12-01', '2026-12-07', 8000, 0, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('sendai-international-half-marathon-2027', NULL, '一般の部Ⅰ', 'General Division I Entry', '2026-12-08', NULL, 8000, 1, 0);
+  ('sendai-international-half-marathon-2027', NULL, '一般の部Ⅰ', 'General Division I Entry', '2026-12-08', '2026-12-14', 8000, 1, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('sendai-international-half-marathon-2027', NULL, '車いすの部', 'Wheelchair Division Entry', '2026-12-08', '2026-12-23', 7000, 2, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('sendai-international-half-marathon-2027', NULL, '一般の部Ⅱ', 'General Division II Entry', '2026-12-15', NULL, 8000, 3, 0);
+  ('sendai-international-half-marathon-2027', NULL, '一般の部Ⅱ', 'General Division II Entry', '2026-12-15', '2026-12-23', 8000, 3, 0);
 
 -- ==================
 -- せとだレモンマラソン (setoda-lemon-marathon-2027)
@@ -27684,7 +27720,7 @@ INSERT INTO races (
   '慶良間諸島・渡嘉敷島で開催される大会。「あなたの健脚はとかしき島に勝てるか！」を掲げ、風光明媚な島の起伏の激しいコースを走る。ハーフ・10km・3kmファンランの3種目。',
   'A race on Tokashiki Island in the Kerama Islands. Under the slogan ''Can your legs beat Tokashiki Island?'', runners tackle a hilly course through the island''s scenic landscape. Three events: half marathon, 10km and a 3km fun run.',
   'http://kuzira-marathon.jp/',
-  NULL,
+  4500,
   1,
   650,
   '2026-10-01',
@@ -27718,7 +27754,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-11-15T09:06:29.704Z',
-  '2026-12-06T00:00:00Z'
+  '2026-12-11T15:10:54.755Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -27769,6 +27805,8 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('tokashiki-marathon-2027', '10k', 10, 90, '14:00', 125, 4500, NULL, '10kmの部', '10km', '参加料は一般4,500円・高校生2,500円', 'Fee: ¥4,500 (general) / ¥2,500 (high school students).', '高校生以上', 'High school age and older', NULL, '[]', 1);
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('tokashiki-marathon-2027', 'other', 3, 45, '13:40', 125, 4500, NULL, '3kmファンランの部', '3km Fun Run', '参加料は一般4,500円・高校生以下2,500円。記録の表彰なし', 'Fee: ¥4,500 (general) / ¥2,500 (high school age and under). No awards for times.', '3歳以上（小学生未満は保護者もエントリーして伴走）', 'Age 3 and older (children under elementary school age must run with a parent who also enters)', NULL, '[]', 2);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokashiki-marathon-2027', 5.4, '14:20');
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
   ('tokashiki-marathon-2027', '渡嘉敷港', 'Tokashiki Port', '', '那覇泊港からフェリー約70分・高速船約40分', 'About 70 min by ferry or 40 min by high-speed boat from Naha Tomari Port', 0, 0, 0, 1, 0);
 INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
@@ -27919,6 +27957,170 @@ INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja
   ('tokushima-marathon-2026', NULL, NULL, '吉野川', 'Yoshino River', NULL, NULL, 0);
 
 -- ==================
+-- とくしまマラソン (tokushima-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'tokushima-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'tokushima-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'tokushima-marathon-2027',
+  'とくしまマラソン',
+  'Tokushima Marathon',
+  '2027-03-14',
+  '36',
+  '徳島市',
+  'Tokushima City',
+  '徳島県で開催されるフルマラソン。とくぎんトモニアリーナ前をスタートし、吉野川の南岸・北岸堤防道路やしらさぎ大橋を経て、鳴門・大塚スポーツパークのポカリスエットスタジアムにフィニッシュする。約2kmのチャレンジランも同日に開催される。',
+  'A full marathon held in Tokushima Prefecture. The course starts in front of Tokugin Tomonii Arena, runs along the Yoshino River embankments and over Shirasagi Bridge, and finishes at Pocari Sweat Stadium in Naruto. A roughly 2 km Challenge Run is held the same day.',
+  'https://tokushima-marathon.jp/',
+  13000,
+  0,
+  8500,
+  '2026-09-24',
+  '2026-11-30',
+  0,
+  'pre_mail',
+  '大会当日の事前受付はありません。アスリートビブス・手荷物預け袋等は2月下旬頃にエントリー時の登録住所へ発送予定です。',
+  'There is no advance reception on race day. Athlete bibs, baggage bags, etc. will be mailed to the registered address in late February.',
+  '[]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '["JAAF","AIMS","WA"]',
+  '吉野川橋南詰、南岸・北岸堤防道路、しらさぎ大橋、吉野川河口',
+  'Yoshinogawa Bridge south end, south and north bank embankment roads, Shirasagi Bridge, Yoshino River mouth',
+  '制限時間は第2ウェーブスタートから6時間30分。第1ウェーブ8:20、第2ウェーブ8:30スタート。公認予定。',
+  'Time limit is 6 hours 30 minutes from the second wave start. First wave starts at 8:20, second wave at 8:30. Course certification is pending.',
+  '阿波おどり',
+  '#ea580c',
+  'Awa-Odori',
+  '踊る阿呆に走る阿呆！阿波の国を駆け抜ける',
+  'Run the land of Awa dance — the spirit of Tokushima',
+  NULL,
+  NULL,
+  NULL,
+  'ワークスタッフ陸上競技場（徳島市陸上競技場）',
+  'Workstaff Athletics Stadium (Tokushima City Athletics Stadium)',
+  NULL,
+  NULL,
+  NULL,
+  '2026-12-11T15:11:12.191Z',
+  '2026-12-11T15:11:12.191Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('tokushima-marathon-2027', 'full', 42.195, 0, '', 0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]', 0);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 3.3, '09:13');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 5.7, '09:35');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 9.5, '10:07');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 16, '11:04');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 18, '11:21');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 20.2, '11:40');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 25.6, '12:26');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 29.7, '13:01');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 32.2, '13:23');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 35.5, '13:52');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('tokushima-marathon-2027', 39.9, '14:33');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('tokushima-marathon-2027', 'JR徳島駅', 'JR Tokushima Station', '', 'スタート会場まで徒歩約5分（約500m）', 'About 5 min walk (approx. 500 m) to the start area', 0, 0, 5, 1, 0);
+INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
+  ('tokushima-marathon-2027', '観光地', '鳴門の渦潮', 'Naruto Whirlpools', '世界三大潮流の一つ。大鳴門橋の遊歩道から渦潮を観察できる。', 'One of the world''s three great tidal currents. Observe whirlpools from the Onaruto Bridge walkway.', '徳島市から車約1時間', NULL, 34.2333, 134.6333);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('tokushima-marathon-2027', '["tshirt"]', 'とくしまマラソンオリジナルTシャツ（希望制・別途3,000円）', 'Original Tokushima Marathon T-shirt (optional, additional 3,000 yen)', NULL, 0);
+INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('tokushima-marathon-2027', '["medal","towel"]', 'オリジナル完走メダル、オリジナルフィニッシャータオル', 'Original finisher medal and original finisher towel', NULL, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('tokushima-marathon-2027', NULL, 'マラソン', 'Marathon', '2026-09-24', '2026-11-30', 13000, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('tokushima-marathon-2027', NULL, 'チャレンジラン', 'Challenge Run', '2026-10-01', '2026-11-30', 0, 1, 0);
+INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
+  ('tokushima-marathon-2027', NULL, NULL, '吉野川', 'Yoshino River', NULL, NULL, 0);
+
+-- ==================
 -- 東京都北区赤羽年の瀬マラソン (tokyo-kita-akabane-toshinose-marathon-2026)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'tokyo-kita-akabane-toshinose-marathon-2026';
@@ -27968,7 +28170,7 @@ INSERT INTO races (
   1,
   0,
   '2026-07-24',
-  NULL,
+  '2026-12-01',
   0,
   'race_day',
   '受付は当日9:30〜10:45。受付で名前とゼッケン番号を伝え、計測チップ付きゼッケンを受け取る（チップは要返却）。参加賞ありの方は受付後に別の参加賞お渡し所へ。参加者が多数の場合はゼッケン等を郵送することがあり、その際はメールとニュースで案内。ゼッケン番号は2026年12月2日に公式サイトへ掲載予定。',
@@ -27998,7 +28200,7 @@ INSERT INTO races (
   35.780739,
   139.720612,
   '2026-11-15T08:41:32.042Z',
-  '2026-12-05T22:49:22.332Z'
+  '2026-12-11T15:11:19.161Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -28056,9 +28258,9 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
 INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('tokyo-kita-akabane-toshinose-marathon-2026', '["tshirt"]', 'オリジナルドライTシャツ（グレー・オレンジの2色、5サイズ）。参加賞なしでのエントリーも選択可能。', 'Original dry T-shirt (gray or orange, 5 sizes). Entrants may also choose to enter without the participation prize.', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('tokyo-kita-akabane-toshinose-marathon-2026', NULL, 'RUNNET エントリー', 'RUNNET Entry', '2026-07-24', NULL, NULL, 0, 1);
+  ('tokyo-kita-akabane-toshinose-marathon-2026', NULL, 'RUNNET エントリー', 'RUNNET Entry', '2026-07-24', '2026-12-01', NULL, 0, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('tokyo-kita-akabane-toshinose-marathon-2026', NULL, 'スポーツエントリー', 'Sports Entry', '2026-07-31', NULL, NULL, 1, 1);
+  ('tokyo-kita-akabane-toshinose-marathon-2026', NULL, 'スポーツエントリー', 'Sports Entry', '2026-07-31', '2026-12-01', NULL, 1, 1);
 
 -- ==================
 -- 東京レガシーハーフマラソン (tokyo-legacy-half-2026)
@@ -29987,7 +30189,7 @@ INSERT INTO races (
   35.712631,
   139.779678,
   '2026-11-15T08:43:00.669Z',
-  '2026-11-15T09:30:59.185Z'
+  '2026-12-11T15:11:39.722Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -30042,6 +30244,8 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('ueno-no-mori-half-marathon-2026', 'other', 3, 0, '09:15', 30, 0, NULL, '3km 小学生の部', '3km Elementary School Students', '小学生が対象。参加費は無料。スポーツエントリーのみで申込可能。', 'For elementary school students. Free of charge. Entry is available only through Sports Entry.', NULL, NULL, NULL, '[]', 3);
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('ueno-no-mori-half-marathon-2026', 'other', 3, 0, '09:15', 70, 3000, NULL, '3km 一般の部', '3km General', '中学生以上が対象。', 'For junior high school students and older.', NULL, NULL, NULL, '[]', 4);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('ueno-no-mori-half-marathon-2026', 12.33, '09:03');
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('ueno-no-mori-half-marathon-2026', NULL, '一般エントリー', 'General Entry', '2026-09-01', '2026-11-06', NULL, 0, 0);
 
@@ -30942,8 +31146,8 @@ INSERT INTO races (
   '2026-12-06',
   0,
   'race_day',
-  '',
-  '',
+  '参加通知ハガキを12月14日(月)に投函。当日受付にて参加通知書と引き換えにゼッケン・参加賞を受け取る。西立川口受付で入園は9時30分。参加通知書が届かない方は、当日西立川口受付横のトラブルコーナーでゼッケンを受け取れる。',
+  'Participation notice postcards are mailed on December 14 (Mon). On race day, exchange the notice at reception for your bib and participation gift. Entry via the Nishi-Tachikawa Gate reception is at 9:30. If your notice has not arrived, you can pick up your bib at the trouble corner next to the Nishi-Tachikawa Gate reception on race day.',
   '[]',
   NULL,
   0,
@@ -30969,7 +31173,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-11-15T08:50:54.450Z',
-  '2026-11-15T08:50:54.450Z'
+  '2026-12-11T15:11:58.879Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -31535,7 +31739,7 @@ INSERT INTO races (
   35.948509,
   138.466583,
   '2026-11-15T09:29:46.084Z',
-  '2026-11-28T13:37:07.017Z'
+  '2026-12-11T15:12:08.579Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -31593,7 +31797,7 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('yatsugatake-nobeyama-kogen-100km-ultramarathon-2027', '["medal"]', '完走者全員に完走メダルとWEB完走証が贈られます。', 'All finishers receive a finisher''s medal and a web finisher''s certificate.', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('yatsugatake-nobeyama-kogen-100km-ultramarathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-06', '2027-03-12', NULL, 0, 1);
+  ('yatsugatake-nobeyama-kogen-100km-ultramarathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-06', '2027-03-12', NULL, 0, 0);
 
 -- ==================
 -- イヤーエンドマラソン in 国営昭和記念公園 (year-end-marathon-in-showa-kinen-park-2026)

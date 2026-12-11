@@ -110,14 +110,19 @@
     }
   ],
   "aid_stations": [],
-  "checkpoints": [],
+  "checkpoints": [
+    {
+      "distance_km": 12.33,
+      "closing_time": "09:03"
+    }
+  ],
   "access_points": [],
   "nearby_spots": [],
   "weather_history": [],
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:43:00.669Z",
-  "updated_at": "2026-11-15T09:30:59.185Z",
+  "updated_at": "2026-12-11T15:11:39.722Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.uenonomori-half.jp/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -128,9 +133,10 @@
       "全体の定員は記載がなく、3km親子の部は組単位（100組）のため、entry_capacity は null とした。",
       "3km各部門に制限時間の記載はなく、null とした。",
       "会場の詳細な住所の記載はなく、「東京都台東区」のみ。路面は公園内の周回であることから road とした（明記はなし）。",
-      "全種目とも非公認コース。"
+      "全種目とも非公認コース。",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-15",
+    "last_verified": "2026-12-11",
     "detail_level": "light"
   },
   "entry_periods": [

@@ -16,7 +16,7 @@
   "entry_fee_by_category": true,
   "entry_capacity": null,
   "entry_start_date": "2026-07-24",
-  "entry_end_date": null,
+  "entry_end_date": "2026-12-01",
   "reception_type": "race_day",
   "reception_note_ja": "受付は当日9:30〜10:45。受付で名前とゼッケン番号を伝え、計測チップ付きゼッケンを受け取る（チップは要返却）。参加賞ありの方は受付後に別の参加賞お渡し所へ。参加者が多数の場合はゼッケン等を郵送することがあり、その際はメールとニュースで案内。ゼッケン番号は2026年12月2日に公式サイトへ掲載予定。",
   "reception_note_en": "Race-day reception 9:30-10:45. Tell staff your name and bib number to receive a bib with a timing chip (chip must be returned). Entrants who chose the participation prize collect it at a separate counter after reception. If entries are numerous, bibs etc. may be mailed, with notice by email and on the News page. Bib numbers are scheduled to be posted on the official site on 2026-12-02.",
@@ -126,7 +126,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T08:41:32.042Z",
-  "updated_at": "2026-12-05T22:49:22.332Z",
+  "updated_at": "2026-12-11T15:11:19.161Z",
   "_metadata": {
     "data_source": "公式サイト（https://akabane-marathon.tokyo/yearend/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -140,9 +140,10 @@
       "制限時間は公式記載の各種目の時間。全種目共通の関門時刻は13:35。",
       "アクセスの徒歩時間は大会要項（赤羽駅徒歩約20分、赤羽岩淵駅約10分）とアクセス欄（約18分、約12分）で記載が異なる。",
       "2026-11-17: 自動クロールで更新",
-      "2026-12-05: 自動クロールで更新"
+      "2026-12-05: 自動クロールで更新",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-11",
     "detail_level": "light"
   },
   "entry_periods": [
@@ -150,7 +151,7 @@
       "label_ja": "RUNNET エントリー",
       "label_en": "RUNNET Entry",
       "start_date": "2026-07-24",
-      "end_date": null,
+      "end_date": "2026-12-01",
       "entry_fee": null,
       "category_id": null,
       "sort_order": 0,
@@ -160,7 +161,7 @@
       "label_ja": "スポーツエントリー",
       "label_en": "Sports Entry",
       "start_date": "2026-07-31",
-      "end_date": null,
+      "end_date": "2026-12-01",
       "entry_fee": null,
       "category_id": null,
       "sort_order": 1,

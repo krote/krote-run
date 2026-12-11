@@ -12,7 +12,7 @@
   "description_ja": "岩手県花巻市で開催されるハーフマラソン大会。日居城野陸上競技場を発着し、花巻温泉方面へ向かう日本陸連公認コース。ハーフマラソン・10km・3kmの3種目を男女・年代別に実施する。アップダウンが少なく初心者でも走りやすい。ナンバーカードと計測チップは事前発送で当日受付はない。ハーフ完走者から抽選で東京マラソンなどの出場権が贈られる。",
   "description_en": "A half marathon held in Hanamaki City, Iwate. The JAAF-certified course starts and finishes at Hiijirono Athletic Stadium and heads toward Hanamaki Onsen. Half marathon, 10 km and 3 km races are held by gender and age group. The course has few hills and suits beginners. Bibs and timing chips are mailed in advance, so there is no race-day check-in. Half marathon finishers can win entries to races such as the Tokyo Marathon by lottery.",
   "official_url": "https://hanamaki-half.jp/",
-  "entry_fee": null,
+  "entry_fee": 7000,
   "entry_fee_by_category": true,
   "entry_capacity": 3000,
   "entry_start_date": "2026-11-28",
@@ -107,7 +107,7 @@
   ],
   "result": null,
   "created_at": "2026-11-21T05:40:15.221Z",
-  "updated_at": "2026-12-05T22:45:44.727Z",
+  "updated_at": "2026-12-11T15:06:50.004Z",
   "_metadata": {
     "data_source": "公式サイト（https://hanamaki-half.jp/）の公開情報から作成（2026-11-21）",
     "data_accuracy_notes": [
@@ -117,9 +117,10 @@
       "entry_capacity 3,000名は第14回大会の定員（全種目合計）",
       "certification JAAF は第14回の大会概要の「日本陸上競技連盟公認コース」による",
       "2026-11-27: 自動クロールで更新",
-      "2026-12-05: 自動クロールで更新"
+      "2026-12-05: 自動クロールで更新",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-11",
     "detail_level": "light"
   },
   "entry_periods": [

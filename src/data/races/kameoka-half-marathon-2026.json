@@ -78,7 +78,20 @@
     }
   ],
   "aid_stations": [],
-  "checkpoints": [],
+  "checkpoints": [
+    {
+      "distance_km": 11.7,
+      "closing_time": "11:15"
+    },
+    {
+      "distance_km": 17.8,
+      "closing_time": "12:00"
+    },
+    {
+      "distance_km": 21.0975,
+      "closing_time": "12:25"
+    }
+  ],
   "access_points": [
     {
       "station_name_ja": "JR亀岡駅",
@@ -139,19 +152,29 @@
     }
   ],
   "weather_history": [],
-  "participation_gifts": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "other"
+      ],
+      "description_ja": "参加賞引換券と交換で参加賞を配付",
+      "description_en": "Participation gifts are handed out in exchange for the participation gift voucher",
+      "image": null
+    }
+  ],
   "result": null,
   "created_at": "2026-08-25T00:00:00Z",
-  "updated_at": "2026-11-28T13:36:45.880Z",
+  "updated_at": "2026-12-11T15:07:19.069Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
       "ライト版：基本情報のみ。1.3kmファンラン・900mファンラン（車いす）はcategoriesに未収録",
       "2026-08-25: runnet.jp紹介記事を起点に新規登録",
       "2026-08-24: 自動クロールで更新",
-      "2026-08-31: 自動クロールで更新"
+      "2026-08-31: 自動クロールで更新",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-08-31",
+    "last_verified": "2026-12-11",
     "detail_level": "medium"
   },
   "entry_periods": [

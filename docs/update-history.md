@@ -2171,3 +2171,14 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
 - 本番は #240 マージ時の GitHub Actions でデプロイ済み。stg は `pnpm run cf:deploy:stg` で main（de1251e）をデプロイ
 - stg・本番とも、追加3大会ととかしき2027のページが 200 で新しい内容（会場・種目・完走賞）を表示し、`/ja/news` に13大会更新のお知らせが出ることを確認
 - 未対応: 座標を補完した大会の移動時間計算（NAVITIME API）、とくしまマラソン2027は次回 crawl で作成予定
+
+## 2026-12-12 #243 の内容を stg・本番 D1 へ適用
+
+- `pnpm run db:seed-races:stg` → `pnpm run db:seed-races:remote` の順に適用（changes 4,925 / rows_written 10,204、両環境とも同値）
+- 適用前後の件数（両環境とも同値）
+  - `races` 217 → 218（crawl が次年度ファイルとして作成した `tokushima-marathon-2027`）
+  - `race_categories` 603 → 604
+  - `race_travel_times` 576・`weather_history` 10 は変化なし
+  - 更新対象のかすみがうらマラソン2027の `updated_at` が JSON と一致（2026-12-11T15:07:32.616Z）
+- 本番は #243 マージ時の GitHub Actions でデプロイ済み。stg は `pnpm run cf:deploy:stg` で main（f85b01b）をデプロイ
+- stg・本番とも、とくしまマラソン2027のページ（2027-03-14）が 200 で表示され、`/ja/news` に「新たに1大会を掲載・11大会の情報を更新しました」が出ることを確認

@@ -130,5 +130,16 @@
     "link_href": "/races",
     "link_label_ja": "大会一覧を見る",
     "link_label_en": "Browse all races"
+  },
+  {
+    "slug": "2026-12-12-race-data-update",
+    "date": "2026-12-12",
+    "title_ja": "新たに1大会を掲載・11大会の情報を更新しました",
+    "title_en": "1 Race Added, 11 Races Updated",
+    "body_ja": "以下の1大会を新たに掲載しました。\n・とくしまマラソン（3/14・徳島県徳島市）\nあわせて、以下の11大会の情報を各公式サイトの最新内容に更新しました。\n・東京都北区赤羽年の瀬マラソン（12/12・東京都北区）\n・京都亀岡ハーフマラソン（12/13・京都府亀岡市）\n・上野の森ハーフマラソン 東京新聞杯（12/13・東京都台東区）\n・ベジタブルマラソン in 立川（12/26・東京都立川市）\n・とかしきマラソン（2/6・沖縄県渡嘉敷村）\n・さが桜マラソン（3/21・佐賀県佐賀市）\n・あだち五色桜マラソン（4/11・東京都足立区）\n・かすみがうらマラソン（4/18・茨城県土浦市）\n・イーハトーブ花巻ハーフマラソン大会（4/25・岩手県花巻市）\n・仙台国際ハーフマラソン（5/9・宮城県仙台市）\n・星の郷八ヶ岳野辺山高原100kmウルトラマラソン（5/16・長野県南牧村）\n主な更新内容は、エントリー期間、参加費、関門、参加賞・完走賞、エイドステーション、アクセスです。",
+    "body_en": "We've added the following race:\n- Tokushima Marathon (Mar 14, Tokushima)\nWe've also updated the following 11 races with the latest information from their official websites:\n- Tokyo Kita-ku Akabane Year-End Marathon (Dec 12, Kita, Tokyo)\n- Kyoto Kameoka Half Marathon (Dec 13, Kameoka, Kyoto)\n- Ueno no Mori Half Marathon Tokyo Shimbun Cup (Dec 13, Taito, Tokyo)\n- Vegetable Marathon in Tachikawa (Dec 26, Tachikawa, Tokyo)\n- Tokashiki Marathon (Feb 6, Tokashiki, Okinawa)\n- Saga Sakura Marathon (Mar 21, Saga)\n- Adachi Goshiki Sakura Marathon (Apr 11, Adachi, Tokyo)\n- Kasumigaura Marathon (Apr 18, Tsuchiura, Ibaraki)\n- Ihatov Hanamaki Half Marathon (Apr 25, Hanamaki, Iwate)\n- Sendai International Half Marathon (May 9, Sendai, Miyagi)\n- Hoshi no Sato Yatsugatake Nobeyama Highland 100km Ultramarathon (May 16, Minamimaki, Nagano)\nUpdates mainly cover entry periods, entry fees, cutoffs, participation and finisher gifts, aid stations, and access.",
+    "link_href": "/races",
+    "link_label_ja": "大会一覧を見る",
+    "link_label_en": "Browse all races"
   }
 ]

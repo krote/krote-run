@@ -12,7 +12,7 @@
   "description_ja": "慶良間諸島・渡嘉敷島で開催される大会。「あなたの健脚はとかしき島に勝てるか！」を掲げ、風光明媚な島の起伏の激しいコースを走る。ハーフ・10km・3kmファンランの3種目。",
   "description_en": "A race on Tokashiki Island in the Kerama Islands. Under the slogan 'Can your legs beat Tokashiki Island?', runners tackle a hilly course through the island's scenic landscape. Three events: half marathon, 10km and a 3km fun run.",
   "official_url": "http://kuzira-marathon.jp/",
-  "entry_fee": null,
+  "entry_fee": 4500,
   "entry_fee_by_category": true,
   "entry_capacity": 650,
   "entry_start_date": "2026-10-01",
@@ -94,7 +94,12 @@
     }
   ],
   "aid_stations": [],
-  "checkpoints": [],
+  "checkpoints": [
+    {
+      "distance_km": 5.4,
+      "closing_time": "14:20"
+    }
+  ],
   "access_points": [
     {
       "station_name_ja": "渡嘉敷港",
@@ -123,7 +128,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T09:06:29.704Z",
-  "updated_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-11T15:10:54.755Z",
   "_metadata": {
     "data_source": "公式サイト（http://kuzira-marathon.jp/race.html）の第18回実施要綱から転記",
     "data_accuracy_notes": [
@@ -131,9 +136,10 @@
       "2026-12-06: 公式サイトの race.html に第18回の実施要綱が掲載されていることを確認し、回数・種目・定員・参加料・受付・参加賞・完走賞を更新（以前の「公式サイトで確認できない」旨の注記は解消）",
       "公式サイトは HTTP のみで HTTPS は TLS エラーになる（2026-12-06確認）。info_urls も http:// で登録している",
       "トップページには「第17回とかしきマラソンは中止となりました」（2026-02-04）の告知あり",
-      "会場の番地は要綱に記載がないため venue_address は未設定。実行委員会の所在地は沖縄県渡嘉敷村字渡嘉敷183番地"
+      "会場の番地は要綱に記載がないため venue_address は未設定。実行委員会の所在地は沖縄県渡嘉敷村字渡嘉敷183番地",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-11",
     "detail_level": "medium"
   },
   "entry_periods": [

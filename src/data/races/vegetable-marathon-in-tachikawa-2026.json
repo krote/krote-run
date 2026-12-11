@@ -17,9 +17,9 @@
   "entry_capacity": null,
   "entry_start_date": "2026-05-22",
   "entry_end_date": "2026-12-06",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "race_day",
+  "reception_note_ja": "参加通知ハガキを12月14日(月)に投函。当日受付にて参加通知書と引き換えにゼッケン・参加賞を受け取る。西立川口受付で入園は9時30分。参加通知書が届かない方は、当日西立川口受付横のトラブルコーナーでゼッケンを受け取れる。",
+  "reception_note_en": "Participation notice postcards are mailed on December 14 (Mon). On race day, exchange the notice at reception for your bib and participation gift. Entry via the Nishi-Tachikawa Gate reception is at 9:30. If your notice has not arrived, you can pick up your bib at the trouble corner next to the Nishi-Tachikawa Gate reception on race day.",
   "tags": [],
   "course_gpx_file": null,
   "course_info": {
@@ -113,7 +113,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:50:54.450Z",
-  "updated_at": "2026-11-15T08:50:54.450Z",
+  "updated_at": "2026-12-11T15:11:58.879Z",
   "_metadata": {
     "data_source": "公式サイト（https://vege-mara.com/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -121,9 +121,10 @@
       "公式サイト（https://vege-mara.com/）の「今後の大会」に第87回として令和8年12月26日(土)・立川市国営昭和記念公園の開催が掲載されており、候補情報の開催日と一致。",
       "エントリー期間（2026-05-22〜2026-12-06）は公式サイトに記載がなく、候補情報（スポーツエントリー掲載）の値を使用。公式サイトで未確認。",
       "参加費、定員、制限時間、スタート時間、受付方法、会場住所は公式サイトのテキストに記載がないため null。エントリーはRUNNETとSPORTS ENTRYで受付。",
-      "路面（surface）は公園内開催のため road としたが、公式サイトに明記はなく推定。コースの特徴も記載がないためタグは空。"
+      "路面（surface）は公園内開催のため road としたが、公式サイトに明記はなく推定。コースの特徴も記載がないためタグは空。",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-15",
+    "last_verified": "2026-12-11",
     "detail_level": "light"
   },
   "entry_periods": [

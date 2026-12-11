@@ -12,11 +12,11 @@
   "description_ja": "新緑の「杜の都」仙台を舞台にした国内屈指の都市型ハーフマラソン。弘進ゴム アスリートパーク仙台を発着に、定禅寺通・青葉通を走る。ジャパンプレミアハーフシリーズ加盟大会。",
   "description_en": "One of Japan's leading city half marathons, held in Sendai, the 'City of Trees', in fresh early-summer green. Starting and finishing at Koshin Gomu Athlete Park Sendai, the course runs along Jozenji-dori and Aoba-dori. A member of the Japan Premier Half Series.",
   "official_url": "https://www.sendaihalf.com/",
-  "entry_fee": null,
+  "entry_fee": 8000,
   "entry_fee_by_category": true,
   "entry_capacity": 0,
   "entry_start_date": "2026-12-01",
-  "entry_end_date": null,
+  "entry_end_date": "2026-12-23",
   "reception_type": "pre_mail",
   "reception_note_ja": "参加案内とアスリートビブス（BibTag付き）は4月中旬頃に事前発送され、当日の受付は不要。4月19日（月）までに届かない場合は大会事務局へ問い合わせる。",
   "reception_note_en": "Race guides and athlete bibs (with BibTag) are mailed in advance around mid-April; no on-site check-in is required. Contact the race office if they have not arrived by Monday, April 19.",
@@ -185,7 +185,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-06T00:00:00Z",
-  "updated_at": "2026-12-06T02:10:43.122Z",
+  "updated_at": "2026-12-11T15:09:30.393Z",
   "_metadata": {
     "data_source": "公式サイト（www.sendaihalf.com）の開催要項・お知らせ、仙台市の車いすの部ページから転記",
     "data_accuracy_notes": [
@@ -193,39 +193,48 @@
       "一般の部Ⅰ・Ⅱの申込締切は確認できず end_date を null にした（先着順で定員に達し次第締切）。エリートの部は定員到達で受付終了済み、日本陸連登録競技者の部は12/7まで",
       "エリート・日本陸連登録の定員1,000名が両部門の合計かどうか、エリートの制限時間は開催要項の表が読み取れず未確認。募集要項PDFで要確認",
       "関門は一般の部の閉鎖時刻（車いすの部は別時刻：8.1km 10:25 ほか）。参加記念品は制作予定で内容未定",
-      "RUNNETは12/3の不正アクセスで一時停止後、一部再開（公式サイト告知）"
+      "RUNNETは12/3の不正アクセスで一時停止後、一部再開（公式サイト告知）",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-11",
     "detail_level": "medium"
   },
   "entry_periods": [
     {
+      "label_ja": "エリート・日本陸連登録競技者の部",
+      "label_en": "Elite / JAAF-Registered Entry",
       "start_date": "2026-12-01",
       "end_date": "2026-12-07",
       "entry_fee": 8000,
-      "label_ja": "エリート・日本陸連登録競技者の部",
-      "label_en": "Elite / JAAF-Registered Entry"
+      "category_id": null,
+      "sort_order": 0
     },
     {
-      "start_date": "2026-12-08",
-      "end_date": null,
-      "entry_fee": 8000,
       "label_ja": "一般の部Ⅰ",
-      "label_en": "General Division I Entry"
+      "label_en": "General Division I Entry",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "entry_fee": 8000,
+      "category_id": null,
+      "sort_order": 1
     },
     {
+      "label_ja": "車いすの部",
+      "label_en": "Wheelchair Division Entry",
       "start_date": "2026-12-08",
       "end_date": "2026-12-23",
       "entry_fee": 7000,
-      "label_ja": "車いすの部",
-      "label_en": "Wheelchair Division Entry"
+      "category_id": null,
+      "sort_order": 2
     },
     {
-      "start_date": "2026-12-15",
-      "end_date": null,
-      "entry_fee": 8000,
       "label_ja": "一般の部Ⅱ",
-      "label_en": "General Division II Entry"
+      "label_en": "General Division II Entry",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-23",
+      "entry_fee": 8000,
+      "category_id": null,
+      "sort_order": 3
     }
   ],
   "motif": null,

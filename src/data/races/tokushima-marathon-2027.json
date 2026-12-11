@@ -1,0 +1,229 @@
+{
+  "id": "tokushima-marathon-2027",
+  "name_ja": "とくしまマラソン",
+  "name_en": "Tokushima Marathon",
+  "full_name_ja": null,
+  "full_name_en": null,
+  "edition": null,
+  "date": "2027-03-14",
+  "prefecture": "36",
+  "city_ja": "徳島市",
+  "city_en": "Tokushima City",
+  "description_ja": "徳島県で開催されるフルマラソン。とくぎんトモニアリーナ前をスタートし、吉野川の南岸・北岸堤防道路やしらさぎ大橋を経て、鳴門・大塚スポーツパークのポカリスエットスタジアムにフィニッシュする。約2kmのチャレンジランも同日に開催される。",
+  "description_en": "A full marathon held in Tokushima Prefecture. The course starts in front of Tokugin Tomonii Arena, runs along the Yoshino River embankments and over Shirasagi Bridge, and finishes at Pocari Sweat Stadium in Naruto. A roughly 2 km Challenge Run is held the same day.",
+  "official_url": "https://tokushima-marathon.jp/",
+  "entry_fee": 13000,
+  "entry_fee_by_category": false,
+  "entry_capacity": 8500,
+  "entry_start_date": "2026-09-24",
+  "entry_end_date": "2026-11-30",
+  "reception_type": "pre_mail",
+  "reception_note_ja": "大会当日の事前受付はありません。アスリートビブス・手荷物預け袋等は2月下旬頃にエントリー時の登録住所へ発送予定です。",
+  "reception_note_en": "There is no advance reception on race day. Athlete bibs, baggage bags, etc. will be mailed to the registered address in late February.",
+  "tags": [],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [
+      "JAAF",
+      "AIMS",
+      "WA"
+    ],
+    "highlights_ja": "吉野川橋南詰、南岸・北岸堤防道路、しらさぎ大橋、吉野川河口",
+    "highlights_en": "Yoshinogawa Bridge south end, south and north bank embankment roads, Shirasagi Bridge, Yoshino River mouth",
+    "notes_ja": "制限時間は第2ウェーブスタートから6時間30分。第1ウェーブ8:20、第2ウェーブ8:30スタート。公認予定。",
+    "notes_en": "Time limit is 6 hours 30 minutes from the second wave start. First wave starts at 8:20, second wave at 8:30. Course certification is pending."
+  },
+  "categories": [
+    {
+      "distance_type": "full",
+      "distance_km": 42.195,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": null,
+      "name_en": null,
+      "description_ja": null,
+      "description_en": null,
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [
+    {
+      "distance_km": 3.3,
+      "closing_time": "09:13"
+    },
+    {
+      "distance_km": 5.7,
+      "closing_time": "09:35"
+    },
+    {
+      "distance_km": 9.5,
+      "closing_time": "10:07"
+    },
+    {
+      "distance_km": 16,
+      "closing_time": "11:04"
+    },
+    {
+      "distance_km": 18,
+      "closing_time": "11:21"
+    },
+    {
+      "distance_km": 20.2,
+      "closing_time": "11:40"
+    },
+    {
+      "distance_km": 25.6,
+      "closing_time": "12:26"
+    },
+    {
+      "distance_km": 29.7,
+      "closing_time": "13:01"
+    },
+    {
+      "distance_km": 32.2,
+      "closing_time": "13:23"
+    },
+    {
+      "distance_km": 35.5,
+      "closing_time": "13:52"
+    },
+    {
+      "distance_km": 39.9,
+      "closing_time": "14:33"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR徳島駅",
+      "station_name_en": "JR Tokushima Station",
+      "station_code": "",
+      "transport_to_venue_ja": "スタート会場まで徒歩約5分（約500m）",
+      "transport_to_venue_en": "About 5 min walk (approx. 500 m) to the start area",
+      "latitude": 0,
+      "longitude": 0,
+      "walk_minutes": 5,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [
+    {
+      "type": "観光地",
+      "name_ja": "鳴門の渦潮",
+      "name_en": "Naruto Whirlpools",
+      "description_ja": "世界三大潮流の一つ。大鳴門橋の遊歩道から渦潮を観察できる。",
+      "description_en": "One of the world's three great tidal currents. Observe whirlpools from the Onaruto Bridge walkway.",
+      "distance_from_venue": "徳島市から車約1時間",
+      "url": null,
+      "latitude": 34.2333,
+      "longitude": 134.6333
+    }
+  ],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "tshirt"
+      ],
+      "description_ja": "とくしまマラソンオリジナルTシャツ（希望制・別途3,000円）",
+      "description_en": "Original Tokushima Marathon T-shirt (optional, additional 3,000 yen)",
+      "image": null
+    }
+  ],
+  "result": null,
+  "created_at": "2026-12-11T15:11:12.191Z",
+  "updated_at": "2026-12-11T15:11:12.191Z",
+  "_metadata": {
+    "data_source": "公式サイト等の公開情報から転記",
+    "data_accuracy_notes": [
+      "2026-12-11: 自動クロールで tokushima-marathon-2026 を元に2027年大会ファイルを新規作成"
+    ],
+    "last_verified": "2026-12-11",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "マラソン",
+      "label_en": "Marathon",
+      "start_date": "2026-09-24",
+      "end_date": "2026-11-30",
+      "entry_fee": 13000,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "チャレンジラン",
+      "label_en": "Challenge Run",
+      "start_date": "2026-10-01",
+      "end_date": "2026-11-30",
+      "entry_fee": 0,
+      "category_id": null,
+      "sort_order": 1
+    }
+  ],
+  "motif": "阿波おどり",
+  "motif_color": "#ea580c",
+  "motif_romaji": "Awa-Odori",
+  "tagline_ja": "踊る阿呆に走る阿呆！阿波の国を駆け抜ける",
+  "tagline_en": "Run the land of Awa dance — the spirit of Tokushima",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [
+    {
+      "name_ja": "吉野川",
+      "name_en": "Yoshino River",
+      "description_ja": null,
+      "description_en": null
+    }
+  ],
+  "info_urls": [
+    {
+      "url": "https://tokushima-marathon.jp/outline/",
+      "label": "大会要項"
+    },
+    {
+      "url": "https://tokushima-marathon.jp/outline/course/",
+      "label": "コース紹介"
+    },
+    {
+      "url": "https://tokushima-marathon.jp/entry/",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://tokushima-marathon.jp/outline/access/",
+      "label": "アクセス"
+    },
+    {
+      "url": "https://tokushima-marathon.jp/faq/",
+      "label": "よくある質問"
+    }
+  ],
+  "completion_gifts": [
+    {
+      "gift_categories": [
+        "medal",
+        "towel"
+      ],
+      "description_ja": "オリジナル完走メダル、オリジナルフィニッシャータオル",
+      "description_en": "Original finisher medal and original finisher towel",
+      "image": null
+    }
+  ],
+  "venue_name_ja": "ワークスタッフ陸上競技場（徳島市陸上競技場）",
+  "venue_name_en": "Workstaff Athletics Stadium (Tokushima City Athletics Stadium)",
+  "venue_address": null,
+  "start_lat": null,
+  "start_lng": null,
+  "entry_closed": false
+}

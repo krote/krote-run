@@ -155,7 +155,7 @@
   ],
   "result": null,
   "created_at": "2026-08-24T16:15:46.106Z",
-  "updated_at": "2026-11-28T13:36:52.266Z",
+  "updated_at": "2026-12-11T15:09:10.542Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -166,9 +166,10 @@
       "2026-08-31: info_urlsの/traffic/がHTTP 404だったため、公式サイトの現在のページ構成を確認し/access/（アクセス）に修正",
       "2026-09-18: 自動クロールで更新",
       "2026-10-05: 自動クロールで更新",
-      "2026-11-17: 自動クロールで更新"
+      "2026-11-17: 自動クロールで更新",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-17",
+    "last_verified": "2026-12-11",
     "detail_level": "medium"
   },
   "entry_periods": [
@@ -243,8 +244,8 @@
       "gift_categories": [
         "medal"
       ],
-      "description_ja": "完走メダル",
-      "description_en": "Finisher medal",
+      "description_ja": "完走メダル（佐賀の伝統工芸品「有田焼」製、桜をモチーフにしたデザイン）",
+      "description_en": "Finisher medal (made of Arita ware, a traditional Saga craft, with a cherry blossom motif)",
       "image": null
     },
     {

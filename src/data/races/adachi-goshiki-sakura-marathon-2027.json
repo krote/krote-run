@@ -149,22 +149,22 @@
       "station_name_ja": "足立小台駅（日暮里・舎人ライナー）",
       "station_name_en": "Adachi-Odai Station (Nippori-Toneri Liner)",
       "station_code": "",
-      "transport_to_venue_ja": "徒歩約10分。橋を渡る前の「扇大橋南」交差点で会場側に渡ってから橋を渡る",
-      "transport_to_venue_en": "About 10 min on foot. Cross to the venue side at the Ogi-Ohashi-Minami intersection before crossing the bridge.",
+      "transport_to_venue_ja": "徒歩約8分。橋を渡る前の「扇大橋南」交差点で会場側に渡ってから橋を渡る",
+      "transport_to_venue_en": "About 8 min on foot. Cross to the venue side at the Ogi-Ohashi-Minami intersection before crossing the bridge.",
       "latitude": 0,
       "longitude": 0,
-      "walk_minutes": 10,
+      "walk_minutes": 8,
       "is_primary": true
     },
     {
       "station_name_ja": "扇大橋駅（日暮里・舎人ライナー）",
       "station_name_en": "Ogi-Ohashi Station (Nippori-Toneri Liner)",
       "station_code": "",
-      "transport_to_venue_ja": "徒歩約10分",
-      "transport_to_venue_en": "About 10 min on foot",
+      "transport_to_venue_ja": "徒歩約8分",
+      "transport_to_venue_en": "About 8 min on foot",
       "latitude": 0,
       "longitude": 0,
-      "walk_minutes": 10,
+      "walk_minutes": 8,
       "is_primary": false
     }
   ],
@@ -205,7 +205,7 @@
   ],
   "result": null,
   "created_at": "2026-10-24T00:00:00Z",
-  "updated_at": "2026-11-28T13:36:37.357Z",
+  "updated_at": "2026-12-11T15:05:44.960Z",
   "_metadata": {
     "data_source": "公式サイト（https://shining-foundation.wixsite.com/5shikisakura）およびRUNNET大会ページ（raceId=401835）の公開情報から作成（2026-10-24）",
     "data_accuracy_notes": [
@@ -217,9 +217,10 @@
       "エイドはコース上2箇所（計算上2.5kmごと）＋会場内1箇所。位置不明のためaid_stationsは空",
       "会場住所は公式サイトに記載なし。会場に駐車場なし",
       "ゲストランナー：吉田香織さん、SUIさん、M高史さん ほか",
-      "2026-10-31: 自動クロールで更新"
+      "2026-10-31: 自動クロールで更新",
+      "2026-12-11: 自動クロールで更新"
     ],
-    "last_verified": "2026-10-31",
+    "last_verified": "2026-12-11",
     "detail_level": "light"
   },
   "entry_periods": [

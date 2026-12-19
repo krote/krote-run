@@ -118,6 +118,8 @@
     "subtitle": "件の大会を掲載中",
     "filter": {
       "title": "絞り込み",
+      "active": "適用中の条件",
+      "reset": "条件をリセット",
       "clear": "すべてクリア",
       "distance": "距離カテゴリ",
       "month": "開催月",

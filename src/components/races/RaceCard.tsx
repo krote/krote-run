@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import prefecturesData from '@/data/prefectures.json';
 import type { TravelSettings } from '@/lib/travel';
+import { getTagLabel } from '@/lib/race-tags';
 import { getRaceBandColor, getSeason, type Season } from '@/lib/race-band-color';
 import { calcDayTripStatus } from '@/lib/travel';
 import DayTripBadge from './DayTripBadge';
@@ -21,49 +22,6 @@ const PREF_MAP = new Map(
     { ja: p.name, en: p.nameEn },
   ])
 );
-
-const TAG_EN: Record<string, string> = {
-  'AIMS公認': 'AIMS Certified',
-  'SPARTATHLON基準': 'Spartathlon Qualifier',
-  'ご当地エイド': 'Local Aid',
-  'ご当地エイド充実': 'Rich Local Aid',
-  'ご当地グルメ': 'Local Food',
-  'アップダウン多い': 'Hilly',
-  'アルプス': 'Alps',
-  'ウルトラマラソン': 'Ultra Marathon',
-  'エリート大会': 'Elite Race',
-  'オリンピック施設': 'Olympic Venue',
-  'コスパが良い': 'Good Value',
-  'フラット': 'Flat Course',
-  'ワールドメジャーズ': 'World Majors',
-  '世界遺産': 'World Heritage',
-  '中止（2026年大会）': 'Cancelled (2026)',
-  '初ウルトラおすすめ': 'First Ultra',
-  '初心者おすすめ': 'Beginner Friendly',
-  '北海道': 'Hokkaido',
-  '城下町': 'Castle Town',
-  '夏マラソン': 'Summer Race',
-  '大規模': 'Large Scale',
-  '女性限定': 'Women Only',
-  '富士山': 'Mt. Fuji',
-  '日本陸連公認': 'JAAF Certified',
-  '景色が良い': 'Scenic',
-  '桜': 'Cherry Blossom',
-  '橋': 'Bridge Course',
-  '歴史': 'Historical',
-  '歴史ある大会': 'Long-running Race',
-  '沖縄': 'Okinawa',
-  '海沿い': 'Coastal',
-  '温暖': 'Warm Climate',
-  '温泉': 'Hot Spring',
-  '湖畔': 'Lakeside',
-  '火山': 'Volcanic',
-  '第1回大会': '1st Edition',
-  '紅葉': 'Autumn Foliage',
-  '観光': 'Sightseeing',
-  '記録狙い': 'Fast Course',
-  '離島': 'Island',
-};
 
 const SEASON_LABELS: Record<Season, { en: string; ja: string }> = {
   spring: { en: 'SPRING', ja: '春' },
@@ -349,7 +307,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
                     letterSpacing: '0.04em',
                   }}
                 >
-                  {locale === 'ja' ? tag : (TAG_EN[tag] ?? tag)}
+                  {getTagLabel(tag, locale)}
                 </span>
               ))}
             </div>

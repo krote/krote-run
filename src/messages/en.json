@@ -118,6 +118,8 @@
     "subtitle": "races listed across Japan",
     "filter": {
       "title": "Filter",
+      "active": "Active filters",
+      "reset": "Reset filters",
       "clear": "Clear all",
       "distance": "Distance",
       "month": "Month",

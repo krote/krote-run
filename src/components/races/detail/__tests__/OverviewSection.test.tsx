@@ -41,4 +41,10 @@ describe('OverviewSection', () => {
     expect(screen.getByText('ファミリー')).toBeInTheDocument();
     expect(screen.getByText('公認コース')).toBeInTheDocument();
   });
+
+  it('en ロケールではタグを英語で表示する', () => {
+    const race = makeRace({ tags: ['景色が良い'], date: '2026-04-19' });
+    render(<OverviewSection race={race} locale="en" />);
+    expect(screen.getByText('Scenic')).toBeInTheDocument();
+  });
 });

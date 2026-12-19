@@ -207,7 +207,8 @@ export function filterToSearchParams(filter: RaceFilter): URLSearchParams {
   if (filter.giftCategories.length > 0) params.set('gift', filter.giftCategories.join(','));
   if (filter.tags.length > 0) params.set('tags', filter.tags.join(','));
   if (filter.searchText) params.set('q', filter.searchText);
-  if (filter.statuses.length > 0) params.set('status', filter.statuses.join(','));
+  // 指定なしは初期状態（開催済みを除く）として復元されるため、全表示は明示する
+  params.set('status', filter.statuses.length > 0 ? filter.statuses.join(',') : 'all');
   if (filter.sort !== 'date_asc') params.set('sort', filter.sort);
   if (filter.view !== 'mag') params.set('view', filter.view);
   if (filter.dayTrip) params.set('daytrip', '1');
@@ -226,7 +227,9 @@ export function searchParamsToFilter(params: URLSearchParams | Record<string, st
   const tagsRaw = get('tags');
   const dist = get('dist');
 
-  const statuses = statusRaw
+  const statuses = statusRaw === 'all'
+    ? []
+    : statusRaw
     ? (statusRaw.split(',').filter((s) => VALID_STATUSES.includes(s as RaceStatus)) as RaceFilter['statuses'])
     : (['open_entry', 'entry_not_open', 'entry_closed'] as RaceFilter['statuses']);
 

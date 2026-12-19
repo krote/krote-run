@@ -1,6 +1,6 @@
 import type { GiftCategory, Locale, Prefecture, RaceFilter, RaceStatus } from './types';
 import { getTagLabel } from './race-tags';
-import { defaultFilter, getDistanceLabel } from './utils';
+import { defaultFilter, getDistanceLabel, isDefaultStatuses } from './utils';
 
 export const STATUS_OPTIONS: { value: RaceStatus; ja: string; en: string }[] = [
   { value: 'open_entry', ja: '受付中', en: 'Entry Open' },
@@ -27,11 +27,6 @@ interface Context {
   giftCategories: GiftCategory[];
   /** 日帰り条件は移動設定がないと絞り込みに効かない */
   hasTravelSettings: boolean;
-}
-
-function isDefaultStatuses(statuses: RaceStatus[]): boolean {
-  const def = defaultFilter().statuses;
-  return statuses.length === def.length && def.every((s) => statuses.includes(s));
 }
 
 /** 初期状態から変えている絞り込み条件を、絞り込み欄の並び順で返す（並び順・表示形式は含めない） */

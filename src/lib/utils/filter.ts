@@ -39,6 +39,12 @@ export function emptyFilter(): RaceFilter {
   };
 }
 
+/** ステータスの選択が初期状態（開催済み以外）か。選んだ順は問わない */
+export function isDefaultStatuses(statuses: RaceStatus[]): boolean {
+  const def = defaultFilter().statuses;
+  return statuses.length === def.length && def.every((s) => statuses.includes(s));
+}
+
 export function isDefaultFilter(filter: RaceFilter): boolean {
   const def = defaultFilter();
   return (
@@ -49,8 +55,7 @@ export function isDefaultFilter(filter: RaceFilter): boolean {
     filter.timeLimitMin === null &&
     filter.tags.length === 0 &&
     filter.searchText === '' &&
-    filter.statuses.length === def.statuses.length &&
-    def.statuses.every((s) => filter.statuses.includes(s)) &&
+    isDefaultStatuses(filter.statuses) &&
     filter.sort === def.sort &&
     filter.view === def.view &&
     filter.dayTrip === false
@@ -207,8 +212,10 @@ export function filterToSearchParams(filter: RaceFilter): URLSearchParams {
   if (filter.giftCategories.length > 0) params.set('gift', filter.giftCategories.join(','));
   if (filter.tags.length > 0) params.set('tags', filter.tags.join(','));
   if (filter.searchText) params.set('q', filter.searchText);
-  // 指定なしは初期状態（開催済みを除く）として復元されるため、全表示は明示する
-  params.set('status', filter.statuses.length > 0 ? filter.statuses.join(',') : 'all');
+  // 指定なしは初期状態（開催済みを除く）として復元されるため、初期状態は省略し、全表示は明示する
+  if (!isDefaultStatuses(filter.statuses)) {
+    params.set('status', filter.statuses.length > 0 ? filter.statuses.join(',') : 'all');
+  }
   if (filter.sort !== 'date_asc') params.set('sort', filter.sort);
   if (filter.view !== 'mag') params.set('view', filter.view);
   if (filter.dayTrip) params.set('daytrip', '1');

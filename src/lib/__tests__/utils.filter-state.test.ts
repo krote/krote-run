@@ -145,3 +145,20 @@ describe('全ステータス表示のURL復元', () => {
     expect(searchParamsToFilter(params).statuses).toEqual([]);
   });
 });
+
+describe('初期状態のURL', () => {
+  it('初期状態では params を付けない', () => {
+    expect(filterToSearchParams(defaultFilter()).toString()).toBe('');
+  });
+
+  it('ステータスの並び順が違っても初期状態とみなす', () => {
+    const params = filterToSearchParams({ ...defaultFilter(), statuses: ['entry_closed', 'open_entry', 'entry_not_open'] });
+    expect(params.has('status')).toBe(false);
+  });
+
+  it('省略したURLからも初期状態のステータスに復元される', () => {
+    const params = filterToSearchParams({ ...defaultFilter(), month: 4 });
+    expect(params.toString()).toBe('month=4');
+    expect(searchParamsToFilter(params)).toEqual({ ...defaultFilter(), month: 4 });
+  });
+});

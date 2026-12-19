@@ -25,6 +25,8 @@ export interface RaceListItem {
   tags: string[];
   official_url: string;
   hero_image_url: string | null;
+  /** カードの帯の色の元になる大会のモチーフ色 */
+  motif_color: string | null;
   entry_closed: boolean;
   entry_fee: number | null;
   entry_fee_by_category: boolean;
@@ -77,6 +79,7 @@ export function toRaceListItem(race: Race, locale: Locale): RaceListItem {
     tags: race.tags,
     official_url: race.official_url,
     hero_image_url: race.hero_image_url,
+    motif_color: race.motif_color,
     entry_closed: race.entry_closed,
     entry_fee: race.entry_fee,
     entry_fee_by_category: race.entry_fee_by_category,

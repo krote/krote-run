@@ -58,22 +58,14 @@ export default function GearStatsSection({ stats, locale, tGear, tPerf }: Props)
           : "Anonymous aggregation of gear shared by participants, grouped by finish-time bracket."}
       </p>
 
-      {buckets.length === 0 ? (
-        <p className="text-sm" style={{ color: 'var(--color-mid)' }}>
-          {locale === 'ja'
-            ? 'まだ装備データがありません。参加した方はマイページから装備を公開できます。'
-            : 'No gear data yet. If you took part in this race, you can share your gear from your My Page.'}
-        </p>
-      ) : (
-        <GearStatsTabs
-          buckets={buckets}
-          labels={{
-            userCountSuffix: locale === 'ja' ? '人' : '',
-            used: locale === 'ja' ? '使用' : 'Used',
-            packed: locale === 'ja' ? '携行' : 'Packed',
-          }}
-        />
-      )}
+      <GearStatsTabs
+        buckets={buckets}
+        labels={{
+          userCountSuffix: locale === 'ja' ? '人' : '',
+          used: locale === 'ja' ? '使用' : 'Used',
+          packed: locale === 'ja' ? '携行' : 'Packed',
+        }}
+      />
     </div>
   );
 }

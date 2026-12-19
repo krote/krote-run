@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import HoverCard from '../HoverCard';
-import { makeRaceListItem } from '../../../lib/__tests__/fixtures';
+import { makeCategory, makeRaceListItem } from '../../../lib/__tests__/fixtures';
 
 describe('HoverCard', () => {
   it('大会名が表示される', () => {
@@ -41,5 +41,11 @@ describe('HoverCard', () => {
     const race = makeRaceListItem({ city_ja: '長野市', date: '2026-04-19' });
     render(<HoverCard race={race} locale="ja" position={{ x: 0, y: 0 }} />);
     expect(screen.getByText(/長野市/)).toBeInTheDocument();
+  });
+
+  it('距離は整形して表示する', () => {
+    const race = makeRaceListItem({ date: '2026-04-19', categories: [makeCategory({ distance_type: 'half', distance_km: 21.0975 })] });
+    render(<HoverCard race={race} locale="ja" position={{ x: 0, y: 0 }} />);
+    expect(screen.getByText(/ハーフ/)).toBeInTheDocument();
   });
 });

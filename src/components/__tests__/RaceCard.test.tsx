@@ -66,7 +66,7 @@ describe('RaceCard - 基本レンダリング', () => {
       categories: [makeCategory({ distance_km: 42.195 })],
     });
     render(<RaceCard race={race} locale="ja" />);
-    expect(screen.getByText('42.195km')).toBeInTheDocument();
+    expect(screen.getByText('フル')).toBeInTheDocument();
   });
 });
 
@@ -174,6 +174,32 @@ describe('RaceCard - エントリー期間表示', () => {
     });
     render(<RaceCard race={race} locale="ja" />);
     expect(screen.getByText(/他2件/)).toBeInTheDocument();
+  });
+});
+
+describe('RaceCard - 受付中の期間と残り日数', () => {
+  const race = makeRaceListItem({
+    date: '2026-10-01',
+    entry_periods: [
+      makeEntryPeriod({ id: 1, start_date: '2026-01-01', end_date: '2026-02-01' }),
+      makeEntryPeriod({ id: 2, start_date: '2026-03-01', end_date: '2026-04-10' }),
+    ],
+  });
+
+  it('1次が終了していれば受付中の2次の期間を表示する', () => {
+    render(<RaceCard race={race} locale="ja" />);
+    expect(screen.getByText(/2026年3月1日 〜 2026年4月10日/)).toBeInTheDocument();
+    expect(screen.queryByText(/2026年1月1日/)).not.toBeInTheDocument();
+  });
+
+  it('締切までの残り日数を表示する', () => {
+    render(<RaceCard race={race} locale="ja" />);
+    expect(screen.getByText('締切まであと7日')).toBeInTheDocument();
+  });
+
+  it('entry_closed なら残り日数を表示しない', () => {
+    render(<RaceCard race={{ ...race, entry_closed: true }} locale="ja" />);
+    expect(screen.queryByText(/締切まであと/)).not.toBeInTheDocument();
   });
 });
 

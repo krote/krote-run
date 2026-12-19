@@ -6,7 +6,7 @@ import type { RaceListItem } from '@/lib/race-list-item';
 import RaceCard from '@/components/races/RaceCard';
 import { Link } from '@/i18n/navigation';
 import { linkPrefetch } from '@/lib/nav-prefetch';
-import { formatDate, getRaceName, getTodayJST, isPeriodActive } from '@/lib/utils';
+import { findNextPeriod, formatDate, formatDaysLeft, formatDistanceList, formatEntryFee, getEntryState, getRaceName, getTodayJST } from '@/lib/utils';
 
 interface Props {
   upcoming: RaceListItem[];
@@ -63,9 +63,8 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {races.slice(0, 3).map((race) => {
-            const periods = race.entry_periods ?? [];
-            const activePeriod = periods.find((p) => isPeriodActive(p, today));
-            const deadline = activePeriod ? activePeriod.end_date : (race.entry_end_date ?? null);
+            const { period, daysLeft } = getEntryState(race, today);
+            const deadline = period?.end_date ?? null;
 
             return (
               <Link key={race.id} href={`/races/${race.id}`} className="no-underline" style={{ color: 'inherit' }}>
@@ -103,6 +102,11 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
                   >
                     {getRaceName(race, locale)}
                   </h3>
+                  {daysLeft !== null && (
+                    <p className="font-semibold tabular-nums" style={{ fontSize: '0.82rem', margin: 0, color: 'var(--color-shu)' }}>
+                      {formatDaysLeft(daysLeft, locale)}
+                    </p>
+                  )}
                   <p className="font-serif font-semibold" style={{ fontSize: '0.875rem', color: 'var(--color-primary)', fontVariantNumeric: 'tabular-nums' }}>
                     {formatDate(race.date, locale)}
                   </p>
@@ -111,21 +115,10 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
                     style={{ borderTop: '1px dashed var(--color-border-soft)' }}
                   >
                     <span className="font-serif font-semibold" style={{ fontSize: '0.875rem', color: 'var(--color-ink)' }}>
-                      {race.categories.length > 0
-                        ? `${Math.max(...race.categories.map((c) => c.distance_km))}km`
-                        : '—'}
+                      {formatDistanceList(race.categories, locale)}
                     </span>
                     <span className="font-serif" style={{ fontSize: '0.82rem', color: 'var(--color-mid)' }}>
-                      {(() => {
-                        if (race.entry_fee_by_category) {
-                          const fees = race.categories.map((c) => c.entry_fee).filter((f): f is number => f != null);
-                          if (fees.length === 0) return '—';
-                          const min = Math.min(...fees);
-                          const max = Math.max(...fees);
-                          return min === max ? `¥${min.toLocaleString()}` : `¥${min.toLocaleString()}〜`;
-                        }
-                        return race.entry_fee != null ? `¥${race.entry_fee.toLocaleString()}` : '—';
-                      })()}
+                      {formatEntryFee(race)}
                     </span>
                   </div>
                 </article>
@@ -175,9 +168,7 @@ function SoonSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
 
         <div style={{ background: '#fff', border: '1px solid var(--color-border-soft)' }}>
           {races.slice(0, 5).map((race, i) => {
-            const periods = race.entry_periods ?? [];
-            const nextPeriod = periods.find((p) => p.start_date > today);
-            const openDate = nextPeriod?.start_date ?? race.entry_start_date;
+            const openDate = findNextPeriod(race.entry_periods, today)?.start_date ?? race.entry_start_date;
 
             return (
               <Link key={race.id} href={`/races/${race.id}`} className="no-underline" style={{ color: 'inherit' }}>

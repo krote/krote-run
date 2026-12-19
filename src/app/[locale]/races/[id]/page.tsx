@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { getRaceById, getGiftCategories, getRaceGearStats } from '@/lib/data';
-import { formatDate, formatCurrency, getMainCategory, getRaceName, getRaceDescription, getCategoryLabel, getTodayJST } from '@/lib/utils';
+import { formatDate, formatCurrency, formatDistanceShort, getEntryState, getMainCategory, getRaceName, getRaceDescription, getCategoryLabel, getTodayJST } from '@/lib/utils';
 import { buildRaceJsonLd } from '@/lib/structured-data';
 import { buildRaceMetadata } from '@/lib/seo';
 import { toSeriesId, getSeriesById, getSeriesRaces } from '@/lib/data';
@@ -102,14 +102,8 @@ export default async function RaceDetailPage({
   const raceName = (locale === 'ja' ? race.full_name_ja : race.full_name_en) ?? raceSeriesName;
   const raceDesc = getRaceDescription(race, locale);
   const today = getTodayJST();
-  const isPast = race.date < today;
-  const isEntryOpen =
-    !race.entry_closed &&
-    race.entry_start_date !== null &&
-    race.entry_end_date !== null &&
-    today >= race.entry_start_date &&
-    today <= race.entry_end_date;
-  const isNotYetOpen = !race.entry_closed && race.entry_start_date !== null && today < race.entry_start_date;
+  const entryState = getEntryState(race, today);
+  const isPast = entryState.status === 'past';
 
   // AnchorBar に表示するセクション
   const anchorItems = [
@@ -152,9 +146,7 @@ export default async function RaceDetailPage({
         race={race}
         locale={locale}
         raceName={raceName}
-        isEntryOpen={isEntryOpen}
-        isNotYetOpen={isNotYetOpen}
-        isPast={isPast}
+        entryState={entryState}
         t={t}
       />
 
@@ -762,7 +754,7 @@ export default async function RaceDetailPage({
                               </p>
                               <p className="text-xs" style={{ color: 'var(--color-mid)' }}>
                                 {formatDate(r.date, locale)}
-                                {rMainCat && ` · ${rMainCat.distance_km}km`}
+                                {rMainCat && ` · ${formatDistanceShort(rMainCat, locale)}`}
                               </p>
                             </div>
                           </div>

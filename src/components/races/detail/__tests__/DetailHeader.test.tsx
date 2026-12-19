@@ -76,3 +76,28 @@ describe('DetailHeader - 基本レンダリング', () => {
     expect(screen.getByText(/11TH/)).toBeInTheDocument();
   });
 });
+
+describe('DetailHeader - 受付状態', () => {
+  const race = makeRace({ date: '2026-10-01' });
+  const t = (key: string) => key;
+
+  it('受付中はバッジと残り日数を表示する', () => {
+    render(<DetailHeader race={race} locale="ja" raceName="テスト大会" entryState={{ status: 'open', period: null, daysLeft: 7 }} t={t} />);
+    expect(screen.getByText('entryOpen')).toBeInTheDocument();
+    expect(screen.getByText('締切まであと7日')).toBeInTheDocument();
+  });
+
+  it('途中終了などの closed は受付終了を表示し、受付中を出さない', () => {
+    render(<DetailHeader race={race} locale="ja" raceName="テスト大会" entryState={{ status: 'closed', period: null, daysLeft: null }} t={t} />);
+    expect(screen.getByText('entryClosed')).toBeInTheDocument();
+    expect(screen.queryByText('entryOpen')).not.toBeInTheDocument();
+  });
+
+  it('受付前は受付前バッジ、開催済みはバッジなし', () => {
+    const { unmount } = render(<DetailHeader race={race} locale="ja" raceName="テスト大会" entryState={{ status: 'soon', period: null, daysLeft: null }} t={t} />);
+    expect(screen.getByText('notYetOpen')).toBeInTheDocument();
+    unmount();
+    render(<DetailHeader race={race} locale="ja" raceName="テスト大会" entryState={{ status: 'past', period: null, daysLeft: null }} t={t} />);
+    expect(screen.queryByText(/entryOpen|entryClosed|notYetOpen/)).not.toBeInTheDocument();
+  });
+});

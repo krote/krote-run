@@ -1,4 +1,4 @@
-import type { RaceCategory, Locale, DistanceType } from '../types';
+import type { Race, RaceCategory, Locale, DistanceType } from '../types';
 
 const DISTANCE_LABELS: Record<DistanceType, { ja: string; en: string }> = {
   full: { ja: 'フルマラソン', en: 'Full Marathon' },
@@ -9,10 +9,25 @@ const DISTANCE_LABELS: Record<DistanceType, { ja: string; en: string }> = {
   other: { ja: 'その他', en: 'Other' },
 };
 
-export function formatDistanceKm(km: number): string {
-  if (km === 42.195) return 'Full (42.195km)';
-  if (km === 21.0975) return 'Half (21.0975km)';
-  return `${km}km`;
+/** カード等に出す短い距離表記。規定距離のフル・ハーフは種目名、それ以外は小数第1位までの km */
+export function formatDistanceShort(cat: Pick<RaceCategory, 'distance_type' | 'distance_km'>, locale: Locale): string {
+  if (cat.distance_type === 'full' && Math.abs(cat.distance_km - 42.195) < 0.3) return locale === 'ja' ? 'フル' : 'Full';
+  if (cat.distance_type === 'half' && Math.abs(cat.distance_km - 21.0975) < 0.15) return locale === 'ja' ? 'ハーフ' : 'Half';
+  return `${Math.round(cat.distance_km * 10) / 10}km`;
+}
+
+const DISTANCE_LIST_MAX = 3;
+
+/** 全種目の距離を長い順に列挙する。同じ表記はまとめ、多い場合は残り件数にする */
+export function formatDistanceList(categories: Pick<RaceCategory, 'distance_type' | 'distance_km'>[], locale: Locale): string {
+  const labels = [...new Set(
+    [...categories].sort((a, b) => b.distance_km - a.distance_km).map((c) => formatDistanceShort(c, locale)),
+  )];
+  if (labels.length === 0) return '—';
+  const shown = labels.slice(0, DISTANCE_LIST_MAX).join(locale === 'ja' ? '、' : ', ');
+  const rest = labels.length - DISTANCE_LIST_MAX;
+  if (rest <= 0) return shown;
+  return locale === 'ja' ? `${shown} 他${rest}` : `${shown} +${rest}`;
 }
 
 export function getDistanceLabel(key: DistanceType, locale: Locale): string {
@@ -40,6 +55,27 @@ export function formatTimeLimitMinutes(minutes: number): string {
 
 export function formatCurrency(amount: number): string {
   return `¥${amount.toLocaleString('ja-JP')}`;
+}
+
+/** 大会の参加費表記。種目別で金額が異なる場合は「最安値〜」 */
+export function formatEntryFee(
+  race: Pick<Race, 'entry_fee' | 'entry_fee_by_category'> & { categories: Pick<RaceCategory, 'entry_fee'>[] },
+): string {
+  if (race.entry_fee_by_category) {
+    const fees = race.categories.map((c) => c.entry_fee).filter((f): f is number => f !== null);
+    if (fees.length > 0) {
+      const min = Math.min(...fees);
+      return min === Math.max(...fees) ? formatCurrency(min) : `${formatCurrency(min)}〜`;
+    }
+  }
+  return race.entry_fee !== null ? formatCurrency(race.entry_fee) : '—';
+}
+
+/** 締切までの残り日数の表記 */
+export function formatDaysLeft(days: number, locale: Locale): string {
+  if (days <= 0) return locale === 'ja' ? '本日締切' : 'Closes today';
+  if (locale === 'ja') return `締切まであと${days}日`;
+  return `${days} ${days === 1 ? 'day' : 'days'} left`;
 }
 
 export function cn(...classes: (string | undefined | false | null)[]): string {

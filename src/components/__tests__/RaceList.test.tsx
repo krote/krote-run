@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import RaceList from '../races/RaceList';
+import { defaultFilter } from '../../lib/utils';
 import { makeRaceListItem as makeRace, makeCategory, makeEntryPeriod, makeRaceTravelTime } from '../../lib/__tests__/fixtures';
 import type { TravelSettings } from '../../lib/travel';
 
@@ -24,6 +25,8 @@ vi.mock('next-intl', () => ({
       'filter.month': '開催月',
       'filter.prefecture': '都道府県',
       'filter.all': 'すべて',
+      'filter.active': '適用中の条件',
+      'filter.reset': '条件をリセット',
     };
     // count は params 付きで呼ばれる
     if (key === 'count' && params) return `${params.count}件の大会`;
@@ -201,5 +204,52 @@ describe('RaceList - 日帰りフィルタ（travelSettings 連携）', () => {
 
     expect(screen.getByText('日帰り大会')).toBeInTheDocument();
     expect(screen.queryByText('前泊必須大会')).not.toBeInTheDocument();
+  });
+});
+
+describe('RaceList - 適用中の条件', () => {
+  const u = userEvent.setup({ delay: null });
+
+  it('初期状態では条件の要約を出さない', () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    expect(screen.queryByRole('group', { name: '適用中の条件' })).not.toBeInTheDocument();
+  });
+
+  it('条件を要約し、個別に外せる', async () => {
+    render(<RaceList {...baseProps} races={makeRaces()} initialFilter={{ ...defaultFilter(), month: 10, prefecture: '13' }} />);
+    const summary = screen.getByRole('group', { name: '適用中の条件' });
+    expect(within(summary).getByText('東京都')).toBeInTheDocument();
+    await u.click(within(summary).getByRole('button', { name: '10月を外す' }));
+    expect(within(summary).queryByText('10月')).not.toBeInTheDocument();
+    expect(within(summary).getByText('東京都')).toBeInTheDocument();
+  });
+
+  it('リセットで条件をすべて外し、並び順は保つ', async () => {
+    render(<RaceList {...baseProps} races={makeRaces()} initialFilter={{ ...defaultFilter(), month: 3, sort: 'entry_closing_soon' }} />);
+    expect(screen.getByText('0件の大会')).toBeInTheDocument();
+    await u.click(screen.getByRole('button', { name: '条件をリセット' }));
+    expect(screen.getByText('2件の大会')).toBeInTheDocument();
+    expect(screen.getByDisplayValue('締切が近い順')).toBeInTheDocument();
+    expect(screen.queryByRole('group', { name: '適用中の条件' })).not.toBeInTheDocument();
+  });
+
+  it('タグは表示対象のステータスの大会数が多い順に並ぶ', () => {
+    const [open, past, notOpen] = makeRaces();
+    render(<RaceList {...baseProps} races={[
+      { ...open, tags: ['少', '多'] }, { ...notOpen, tags: ['多'] }, { ...past, tags: ['過去のみ'] },
+    ]} />);
+    const names = screen.getAllByRole('button').map((b) => b.textContent);
+    expect(names.indexOf('多')).toBeLessThan(names.indexOf('少'));
+    expect(names).not.toContain('過去のみ');
+  });
+});
+
+describe('RaceList - 絞り込み欄のスクロール', () => {
+  it('PC幅では欄を画面内の高さに収め、欄の中だけでスクロールできる', () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    const scroller = screen.getByTestId('race-filter-scroll');
+    expect(scroller).toContainElement(screen.getByPlaceholderText('大会名で検索…'));
+    expect(scroller).toHaveClass('lg:sticky', 'lg:overflow-y-auto');
+    expect(scroller.className).toMatch(/lg:max-h-\[calc\(100dvh-/);
   });
 });

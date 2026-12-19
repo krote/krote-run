@@ -1,4 +1,5 @@
 import type { Race, Locale } from '@/lib/types';
+import { getTagLabel } from '@/lib/race-tags';
 
 interface OverviewSectionProps {
   race: Race;
@@ -25,7 +26,7 @@ export default function OverviewSection({ race, locale }: OverviewSectionProps) 
                 border: '1px solid var(--color-border)',
               }}
             >
-              {tag}
+              {getTagLabel(tag, locale)}
             </span>
           ))}
         </div>

@@ -4,7 +4,9 @@ import { useState, useCallback, useMemo } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Prefecture, GiftCategory, RaceFilter as RaceFilterType, Locale } from '@/lib/types';
 import type { RaceListItem } from '@/lib/race-list-item';
-import { filterRaces, sortRaces, defaultFilter, filterToSearchParams } from '@/lib/utils';
+import { filterRaces, sortRaces, defaultFilter, emptyFilter, filterToSearchParams } from '@/lib/utils';
+import { getActiveConditions, resetConditions } from '@/lib/filter-conditions';
+import { rankTags } from '@/lib/race-tags';
 import { useTravelSettings } from '@/lib/hooks/useTravelSettings';
 import RaceCard from './RaceCard';
 import RaceCardExp from './RaceCardExp';
@@ -26,11 +28,11 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
   const [filter, setFilterState] = useState<RaceFilterType>(initialFilter ?? defaultFilter());
   const view = filter.view;
 
-  const availableTags = useMemo(() => {
-    const tagSet = new Set<string>();
-    races.forEach((r) => r.tags?.forEach((tag) => tagSet.add(tag)));
-    return [...tagSet].sort();
-  }, [races]);
+  // 開催済みなど表示対象外の大会にしかないタグは、選んでも0件になるため並べない
+  const availableTags = useMemo(
+    () => rankTags(filterRaces(races, { ...emptyFilter(), statuses: filter.statuses })),
+    [races, filter.statuses],
+  );
 
   const filteredRaces = useMemo(() => {
     const filtered = filterRaces(races, filter, travelSettings);
@@ -52,6 +54,13 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
   const setView = (v: 'mag' | 'exp') => updateFilter({ ...filter, view: v });
   const setSort = (s: RaceFilterType['sort']) => updateFilter({ ...filter, sort: s });
 
+  const activeConditions = getActiveConditions(filter, {
+    locale,
+    prefectures,
+    giftCategories,
+    hasTravelSettings: !!travelSettings,
+  });
+
   const SORT_OPTIONS: { value: RaceFilterType['sort']; label: string }[] = [
     { value: 'date_asc', label: t('sort.dateAsc') },
     { value: 'entry_closing_soon', label: t('sort.entryClosingSoon') },
@@ -62,7 +71,11 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
     <div className="flex flex-col lg:flex-row gap-8">
       {/* Sidebar filter */}
       <aside className="lg:w-64 flex-shrink-0">
-        <div className="lg:sticky lg:top-20">
+        {/* 欄が画面より高いと、固定が外れる一覧の末尾まで下側に届かないため、欄の中だけでスクロールさせる */}
+        <div
+          data-testid="race-filter-scroll"
+          className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem-var(--bottom-overlay,0px))] lg:overflow-y-auto [scrollbar-width:thin]"
+        >
           <RaceFilter
             filter={filter}
             prefectures={prefectures}
@@ -126,6 +139,41 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
             </div>
           </div>
         </div>
+
+        {/* 適用中の条件 */}
+        {activeConditions.length > 0 && (
+          <div
+            role="group"
+            aria-label={t('filter.active')}
+            className="flex flex-wrap items-center gap-2 mb-5 px-3.5 py-2.5 rounded-[3px]"
+            style={{ background: 'var(--color-paper-warm)', border: '1px solid var(--color-border-soft)' }}
+          >
+            <span className="text-[0.68rem] font-bold tracking-[0.08em]" style={{ color: 'var(--color-mid)' }}>
+              {t('filter.active')}
+            </span>
+            {activeConditions.map(({ key, label, without }) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setFilter(without)}
+                aria-label={locale === 'ja' ? `${label}を外す` : `Remove ${label}`}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold rounded-[3px] bg-white"
+                style={{ border: '1px solid var(--color-border)', color: 'var(--color-ink)' }}
+              >
+                <span>{label}</span>
+                <span aria-hidden="true" style={{ color: 'var(--color-mid)' }}>×</span>
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={() => setFilter(resetConditions(filter))}
+              className="ml-auto text-xs font-semibold hover:underline"
+              style={{ color: 'var(--color-primary)' }}
+            >
+              {t('filter.reset')}
+            </button>
+          </div>
+        )}
 
         {filteredRaces.length === 0 ? (
           <div className="text-center py-24" style={{ color: 'var(--color-light)' }}>

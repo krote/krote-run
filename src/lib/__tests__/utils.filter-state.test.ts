@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { defaultFilter, emptyFilter, isDefaultFilter, isFilterEmpty, getMainCategory } from '../utils';
+import { defaultFilter, emptyFilter, isDefaultFilter, isFilterEmpty, getMainCategory, filterToSearchParams, searchParamsToFilter } from '../utils';
 import { makeCategory } from './fixtures';
 
 describe('defaultFilter', () => {
@@ -136,5 +136,29 @@ describe('getMainCategory', () => {
   it('1件のみの場合はその1件を返す', () => {
     const cats = [makeCategory({ distance_type: 'half', distance_km: 21.0975 })];
     expect(getMainCategory(cats)?.distance_type).toBe('half');
+  });
+});
+
+describe('全ステータス表示のURL復元', () => {
+  it('開催済みを含む全表示が、URLから復元しても保たれる', () => {
+    const params = filterToSearchParams({ ...defaultFilter(), statuses: [] });
+    expect(searchParamsToFilter(params).statuses).toEqual([]);
+  });
+});
+
+describe('初期状態のURL', () => {
+  it('初期状態では params を付けない', () => {
+    expect(filterToSearchParams(defaultFilter()).toString()).toBe('');
+  });
+
+  it('ステータスの並び順が違っても初期状態とみなす', () => {
+    const params = filterToSearchParams({ ...defaultFilter(), statuses: ['entry_closed', 'open_entry', 'entry_not_open'] });
+    expect(params.has('status')).toBe(false);
+  });
+
+  it('省略したURLからも初期状態のステータスに復元される', () => {
+    const params = filterToSearchParams({ ...defaultFilter(), month: 4 });
+    expect(params.toString()).toBe('month=4');
+    expect(searchParamsToFilter(params)).toEqual({ ...defaultFilter(), month: 4 });
   });
 });

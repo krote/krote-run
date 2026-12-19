@@ -264,9 +264,9 @@ describe('getRaceDescription', () => {
 });
 
 describe('filterToSearchParams', () => {
-  it('デフォルトフィルター（emptyFilter）は空の params を返す', () => {
+  it('条件なし（emptyFilter）は全ステータス表示だけを params に残す', () => {
     const params = filterToSearchParams(emptyFilter());
-    expect(params.toString()).toBe('');
+    expect(params.toString()).toBe('status=all');
   });
 
   it('month が設定されると month パラメータが付く', () => {

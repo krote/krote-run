@@ -4,6 +4,7 @@ import { formatDate, formatDistanceShort, getEntryState, getMainCategory, getRac
 import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import type { TravelSettings } from '@/lib/travel';
+import { getTagLabel } from '@/lib/race-tags';
 import { getRaceBandColor } from '@/lib/race-band-color';
 import { calcDayTripStatus } from '@/lib/travel';
 import DayTripBadge from './DayTripBadge';
@@ -48,7 +49,7 @@ export default function RaceCardExp({ race, locale, from, travelSettings }: Race
   }
 
   if (highlights.length < 2 && race.tags.length > 0) {
-    highlights.push(race.tags[0]);
+    highlights.push(getTagLabel(race.tags[0], locale));
   }
 
   const dayTripStatus = (() => {

@@ -1,41 +1,42 @@
 'use client';
 
+import { useState } from 'react';
 import { useTranslations } from 'next-intl';
-import type { Prefecture, GiftCategory, RaceFilter as RaceFilterType, RaceStatus, DistanceType } from '@/lib/types';
-import { defaultFilter, getDistanceLabel, isDefaultFilter } from '@/lib/utils';
+import type { Prefecture, GiftCategory, RaceFilter as RaceFilterType, DistanceType, Locale } from '@/lib/types';
+import { getDistanceLabel } from '@/lib/utils';
+import { getActiveConditions, MONTH_LABELS, resetConditions, STATUS_OPTIONS } from '@/lib/filter-conditions';
+import { getTagLabel, pickVisibleTags, VISIBLE_TAG_COUNT } from '@/lib/race-tags';
 import type { TravelSettings } from '@/lib/travel';
 
 interface RaceFilterProps {
   filter: RaceFilterType;
   prefectures: Prefecture[];
   giftCategories: GiftCategory[];
+  /** 大会数の多い順 */
   availableTags: string[];
-  locale: string;
+  locale: Locale;
   travelSettings: TravelSettings | null;
   onChange: (filter: RaceFilterType) => void;
 }
 
 const DISTANCE_TYPES: DistanceType[] = ['full', 'half', '10k', '5k', 'ultra'];
 
-const MONTHS_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const MONTHS_JA = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
-
-const STATUS_OPTIONS: { value: RaceStatus; labelJa: string; labelEn: string }[] = [
-  { value: 'open_entry',     labelJa: '受付中',     labelEn: 'Entry Open' },
-  { value: 'entry_not_open', labelJa: '受付前',     labelEn: 'Opening Soon' },
-  { value: 'entry_closed',   labelJa: '受付終了',   labelEn: 'Entry Closed' },
-  { value: 'past',           labelJa: '開催済み',   labelEn: 'Past' },
-];
-
 export default function RaceFilter({ filter, prefectures, giftCategories, availableTags, locale, travelSettings, onChange }: RaceFilterProps) {
   const t = useTranslations('races.filter');
-  const monthLabels = locale === 'ja' ? MONTHS_JA : MONTHS_EN;
+  const monthLabels = MONTH_LABELS[locale];
+  const [showAllTags, setShowAllTags] = useState(false);
+  const visibleTags = showAllTags
+    ? pickVisibleTags(availableTags, filter.tags, availableTags.length)
+    : pickVisibleTags(availableTags, filter.tags);
+  const hiddenTagCount = availableTags.filter((tag) => !visibleTags.includes(tag)).length;
 
   function handleClear() {
-    onChange(defaultFilter());
+    onChange(resetConditions(filter));
   }
 
-  const hasFilter = !isDefaultFilter(filter);
+  const isPastHidden = filter.statuses.length > 0 && !filter.statuses.includes('past');
+  const hasFilter =
+    getActiveConditions(filter, { locale, prefectures, giftCategories, hasTravelSettings: travelSettings !== null }).length > 0;
 
   return (
     <div
@@ -98,7 +99,7 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
             {locale === 'ja' ? 'ステータス' : 'Status'}
           </label>
           <div className="flex flex-wrap gap-1.5">
-            {STATUS_OPTIONS.map(({ value, labelJa, labelEn }) => {
+            {STATUS_OPTIONS.map(({ value, ja, en }) => {
               const isActive = filter.statuses.length === 0 || filter.statuses.includes(value);
               return (
                 <FilterPill
@@ -114,11 +115,16 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
                     onChange({ ...filter, statuses: next.length === STATUS_OPTIONS.length ? [] : next });
                   }}
                 >
-                  {locale === 'ja' ? labelJa : labelEn}
+                  {locale === 'ja' ? ja : en}
                 </FilterPill>
               );
             })}
           </div>
+          {isPastHidden && (
+            <p className="mt-2 text-[0.68rem] leading-relaxed" style={{ color: 'var(--color-mid)' }}>
+              {locale === 'ja' ? '初期状態では開催済みを除いて表示' : 'Past races are hidden by default'}
+            </p>
+          )}
         </div>
 
         {/* Search */}
@@ -160,7 +166,7 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
                   onChange({ ...filter, distanceType: filter.distanceType === d ? null : d })
                 }
               >
-                {getDistanceLabel(d, locale as 'ja' | 'en')}
+                {getDistanceLabel(d, locale)}
               </FilterPill>
             ))}
           </div>
@@ -230,8 +236,8 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
           </div>
         </div>
 
-        {/* Tags (OR multi-select) */}
-        {availableTags.length > 0 && (
+        {/* Tags (AND multi-select) */}
+        {visibleTags.length > 0 && (
           <div>
             <label
               className="block text-[0.68rem] font-bold tracking-[0.12em] uppercase mb-2"
@@ -240,7 +246,7 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
               {locale === 'ja' ? 'タグ' : 'Tags'}
             </label>
             <div className="flex flex-wrap gap-1.5">
-              {availableTags.map((tag) => {
+              {visibleTags.map((tag) => {
                 const isActive = filter.tags.includes(tag);
                 return (
                   <FilterPill
@@ -253,11 +259,24 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
                       onChange({ ...filter, tags: next });
                     }}
                   >
-                    {tag}
+                    {getTagLabel(tag, locale)}
                   </FilterPill>
                 );
               })}
             </div>
+            {(hiddenTagCount > 0 || (showAllTags && availableTags.length > VISIBLE_TAG_COUNT)) && (
+              <button
+                type="button"
+                aria-expanded={showAllTags}
+                onClick={() => setShowAllTags(!showAllTags)}
+                className="mt-2.5 text-xs font-semibold hover:underline"
+                style={{ color: 'var(--color-primary)' }}
+              >
+                {showAllTags
+                  ? (locale === 'ja' ? '閉じる' : 'Show less')
+                  : (locale === 'ja' ? `もっと見る（あと${hiddenTagCount}件）` : `Show ${hiddenTagCount} more`)}
+              </button>
+            )}
           </div>
         )}
 
@@ -282,7 +301,7 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
             <option value="">{t('all')}</option>
             {prefectures.map((pref) => (
               <option key={pref.code} value={pref.code}>
-                {pref.name}
+                {locale === 'ja' ? pref.name : pref.nameEn}
               </option>
             ))}
           </select>
@@ -303,6 +322,8 @@ function FilterPill({
 }) {
   return (
     <button
+      type="button"
+      aria-pressed={active}
       onClick={onClick}
       className="px-2.5 py-1 text-[0.7rem] font-semibold rounded-[3px] transition-colors"
       style={

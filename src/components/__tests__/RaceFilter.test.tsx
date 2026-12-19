@@ -32,7 +32,7 @@ const defaultProps = {
     { id: 'medal' as const, name_ja: 'メダル', name_en: 'Medal', icon: '🥇' },
   ],
   availableTags: ['フラット', '景色が良い'],
-  locale: 'ja',
+  locale: 'ja' as const,
   travelSettings: null,
   onChange: vi.fn(),
 };
@@ -156,5 +156,52 @@ describe('RaceFilter - 日帰りフィルタ（travelSettings 依存）', () => 
     render(<RaceFilter {...defaultProps} travelSettings={baseTravelSettings} onChange={onChange} />);
     await user.click(screen.getByText('日帰り可能のみ'));
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ dayTrip: true }));
+  });
+});
+
+describe('RaceFilter - タグの折りたたみ', () => {
+  const tags = Array.from({ length: 15 }, (_, i) => `タグ${i + 1}`);
+
+  it('上位12件だけ表示し、「もっと見る」で全件を開閉できる', async () => {
+    render(<RaceFilter {...defaultProps} availableTags={tags} />);
+    expect(screen.getByText('タグ12')).toBeInTheDocument();
+    expect(screen.queryByText('タグ13')).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'もっと見る（あと3件）' }));
+    expect(screen.getByText('タグ15')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: '閉じる' }));
+    expect(screen.queryByText('タグ15')).not.toBeInTheDocument();
+  });
+
+  it('12件以下なら「もっと見る」を出さない', () => {
+    render(<RaceFilter {...defaultProps} availableTags={tags.slice(0, 12)} />);
+    expect(screen.queryByRole('button', { name: /もっと見る/ })).not.toBeInTheDocument();
+  });
+
+  it('選択中のタグは折りたたみ中でも表示する', () => {
+    render(<RaceFilter {...defaultProps} availableTags={tags} filter={{ ...defaultFilter(), tags: ['タグ15'] }} />);
+    expect(screen.getByRole('button', { name: 'タグ15' })).toHaveAttribute('aria-pressed', 'true');
+  });
+});
+
+describe('RaceFilter - 初期状態の説明とリセット', () => {
+  it('開催済みを除いている間はその旨を表示する', () => {
+    const { rerender } = render(<RaceFilter {...defaultProps} />);
+    expect(screen.getByText('初期状態では開催済みを除いて表示')).toBeInTheDocument();
+    rerender(<RaceFilter {...defaultProps} filter={{ ...defaultFilter(), statuses: [] }} />);
+    expect(screen.queryByText('初期状態では開催済みを除いて表示')).not.toBeInTheDocument();
+  });
+
+  it('並び順だけを変えた状態では「クリア」ボタンを出さない', () => {
+    render(<RaceFilter {...defaultProps} filter={{ ...defaultFilter(), sort: 'entry_closing_soon' }} />);
+    expect(screen.queryByText('すべてクリア')).not.toBeInTheDocument();
+  });
+});
+
+describe('RaceFilter - 英語表示', () => {
+  it('都道府県とタグを英語で表示する', () => {
+    render(<RaceFilter {...defaultProps} locale="en" />);
+    expect(screen.getByRole('option', { name: 'Tokyo' })).toBeInTheDocument();
+    expect(screen.queryByText('東京都')).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Scenic' })).toBeInTheDocument();
   });
 });

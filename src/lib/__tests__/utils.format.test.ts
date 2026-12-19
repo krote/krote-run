@@ -3,7 +3,10 @@ import {
   formatDate,
   formatDateShort,
   formatDateRange,
-  formatDistanceKm,
+  formatDistanceShort,
+  formatDistanceList,
+  formatEntryFee,
+  formatDaysLeft,
   formatTimeLimitMinutes,
   formatCurrency,
   getDistanceLabel,
@@ -18,6 +21,7 @@ import {
   getContrastColor,
 } from '../utils';
 import { makeRace, makeCategory } from './fixtures';
+import type { DistanceType } from '../types';
 
 describe('formatDate', () => {
   it('ja ロケールで年月日形式を返す', () => {
@@ -75,19 +79,70 @@ describe('formatDateRange', () => {
   });
 });
 
-describe('formatDistanceKm', () => {
-  it('フルマラソンは "Full (42.195km)" を返す', () => {
-    expect(formatDistanceKm(42.195)).toBe('Full (42.195km)');
+describe('formatDistanceShort', () => {
+  it('フル・ハーフは距離でなく種目名を返す', () => {
+    expect(formatDistanceShort({ distance_type: 'full', distance_km: 42.195 }, 'ja')).toBe('フル');
+    expect(formatDistanceShort({ distance_type: 'half', distance_km: 21.0975 }, 'ja')).toBe('ハーフ');
+    expect(formatDistanceShort({ distance_type: 'half', distance_km: 21.1 }, 'en')).toBe('Half');
+    expect(formatDistanceShort({ distance_type: 'full', distance_km: 42.195 }, 'en')).toBe('Full');
   });
 
-  it('ハーフマラソンは "Half (21.0975km)" を返す', () => {
-    expect(formatDistanceKm(21.0975)).toBe('Half (21.0975km)');
+  it('ハーフ区分でも規定距離と離れていれば実距離を返す', () => {
+    expect(formatDistanceShort({ distance_type: 'half', distance_km: 20.7 }, 'ja')).toBe('20.7km');
   });
 
-  it('その他の距離は "{n}km" を返す', () => {
-    expect(formatDistanceKm(10)).toBe('10km');
-    expect(formatDistanceKm(5)).toBe('5km');
-    expect(formatDistanceKm(100)).toBe('100km');
+  it('その他は小数第1位に丸め、整数には小数を付けない', () => {
+    expect(formatDistanceShort({ distance_type: 'other', distance_km: 16.0934 }, 'ja')).toBe('16.1km');
+    expect(formatDistanceShort({ distance_type: '10k', distance_km: 10 }, 'ja')).toBe('10km');
+    expect(formatDistanceShort({ distance_type: 'other', distance_km: 42.195 }, 'ja')).toBe('42.2km');
+  });
+});
+
+describe('formatDistanceList', () => {
+  const cat = (distance_type: DistanceType, distance_km: number) => ({ distance_type, distance_km });
+
+  it('長い順に並べ、同じ表記は1つにまとめる', () => {
+    expect(formatDistanceList([cat('5k', 5), cat('full', 42.195), cat('5k', 5)], 'ja')).toBe('フル、5km');
+  });
+
+  it('4種類以上は3件と残り件数にする', () => {
+    const cats = [cat('full', 42.195), cat('half', 21.0975), cat('10k', 10), cat('5k', 5), cat('other', 3)];
+    expect(formatDistanceList(cats, 'ja')).toBe('フル、ハーフ、10km 他2');
+    expect(formatDistanceList(cats, 'en')).toBe('Full, Half, 10km +2');
+  });
+
+  it('種目がなければ — を返す', () => {
+    expect(formatDistanceList([], 'ja')).toBe('—');
+  });
+});
+
+describe('formatEntryFee', () => {
+  it('一律料金はそのまま返す', () => {
+    expect(formatEntryFee({ entry_fee: 5000, entry_fee_by_category: false, categories: [] })).toBe('¥5,000');
+  });
+
+  it('種目別は最安値に〜を付け、同額なら付けない', () => {
+    const race = (fees: (number | null)[]) => ({
+      entry_fee: null, entry_fee_by_category: true, categories: fees.map((entry_fee) => ({ entry_fee })),
+    });
+    expect(formatEntryFee(race([12000, 4000, null]))).toBe('¥4,000〜');
+    expect(formatEntryFee(race([4000, 4000]))).toBe('¥4,000');
+    expect(formatEntryFee(race([null]))).toBe('—');
+  });
+
+  it('種目別の金額が未登録なら大会の料金を使い、それもなければ — を返す', () => {
+    expect(formatEntryFee({ entry_fee: 19800, entry_fee_by_category: true, categories: [] })).toBe('¥19,800');
+    expect(formatEntryFee({ entry_fee: null, entry_fee_by_category: false, categories: [] })).toBe('—');
+  });
+});
+
+describe('formatDaysLeft', () => {
+  it('残り日数を返し、当日は本日締切とする', () => {
+    expect(formatDaysLeft(7, 'ja')).toBe('締切まであと7日');
+    expect(formatDaysLeft(0, 'ja')).toBe('本日締切');
+    expect(formatDaysLeft(7, 'en')).toBe('7 days left');
+    expect(formatDaysLeft(1, 'en')).toBe('1 day left');
+    expect(formatDaysLeft(0, 'en')).toBe('Closes today');
   });
 });
 

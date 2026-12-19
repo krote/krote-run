@@ -1,13 +1,11 @@
 import type { Race, Locale } from '@/lib/types';
-import { getMainCategory, getRaceCity, formatDate, getContrastColor } from '@/lib/utils';
+import { getMainCategory, getRaceCity, formatDate, formatDaysLeft, getContrastColor, type EntryState } from '@/lib/utils';
 
 interface DetailHeaderProps {
   race: Race;
   locale: Locale;
   raceName: string;
-  isEntryOpen?: boolean;
-  isNotYetOpen?: boolean;
-  isPast?: boolean;
+  entryState?: EntryState;
   t?: (key: string) => string;
 }
 
@@ -22,7 +20,7 @@ function ordinalSuffix(n: number): string {
   }
 }
 
-export default function DetailHeader({ race, locale, raceName, isEntryOpen, isNotYetOpen, isPast, t }: DetailHeaderProps) {
+export default function DetailHeader({ race, locale, raceName, entryState, t }: DetailHeaderProps) {
   const taglineJa = race.tagline_ja;
   const taglineEn = race.tagline_en;
   const motifBg = race.motif_color ?? 'var(--color-ink)';
@@ -181,7 +179,7 @@ export default function DetailHeader({ race, locale, raceName, isEntryOpen, isNo
           )}
 
           {/* エントリー状態バッジ */}
-          {!isPast && isEntryOpen && t && (
+          {entryState?.status === 'open' && t && (
             <span
               className="text-xs font-bold px-3 py-1.5 rounded-[3px] tracking-[0.06em] uppercase shrink-0"
               style={{ background: 'var(--color-primary)', color: 'white' }}
@@ -189,7 +187,12 @@ export default function DetailHeader({ race, locale, raceName, isEntryOpen, isNo
               {t('entryOpen')}
             </span>
           )}
-          {!isPast && isNotYetOpen && t && (
+          {entryState?.daysLeft != null && (
+            <span className="text-sm font-bold tabular-nums py-1 shrink-0" style={{ color: 'var(--color-shu)' }}>
+              {formatDaysLeft(entryState.daysLeft, locale)}
+            </span>
+          )}
+          {entryState?.status === 'soon' && t && (
             <span
               className="text-xs font-semibold px-3 py-1.5 rounded-[3px] shrink-0"
               style={{ background: 'var(--color-cream)', color: 'var(--color-mid)', border: '1px solid var(--color-border)' }}
@@ -197,7 +200,7 @@ export default function DetailHeader({ race, locale, raceName, isEntryOpen, isNo
               {t('notYetOpen')}
             </span>
           )}
-          {!isPast && race.entry_closed && t && (
+          {entryState?.status === 'closed' && t && (
             <span
               className="text-xs font-semibold px-3 py-1.5 rounded-[3px] shrink-0"
               style={{ background: 'var(--color-cream)', color: 'var(--color-mid)', border: '1px solid var(--color-border)' }}

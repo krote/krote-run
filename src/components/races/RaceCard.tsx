@@ -1,6 +1,6 @@
 import type { Locale } from '@/lib/types';
 import type { RaceListItem } from '@/lib/race-list-item';
-import { formatDate, getRaceName, getTodayJST, isPeriodActive } from '@/lib/utils';
+import { formatDate, formatDaysLeft, formatDistanceList, formatEntryFee, getEntryState, getRaceName, getTodayJST } from '@/lib/utils';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import prefecturesData from '@/data/prefectures.json';
@@ -72,70 +72,32 @@ function getSeason(dateStr: string): { en: string; ja: string } {
   return { en: 'WINTER', ja: '冬' };
 }
 
+/** 締切が近いと見なす残り日数 */
+const CLOSING_SOON_DAYS = 14;
+
 export default function RaceCard({ race, locale, from, travelSettings }: RaceCardProps) {
   const t = useTranslations('races.detail');
   const today = getTodayJST();
-  const isPast = race.date < today;
-
-  const periods = race.entry_periods ?? [];
-  // entry_periods がある大会はそれを正とし、旧フィールドへのフォールバックは期間が無い大会だけに限る
-  const hasPeriods = periods.length > 0;
-  const activePeriod = periods.find((p) => isPeriodActive(p, today))
-    ?? (!hasPeriods && race.entry_start_date && race.entry_end_date && today >= race.entry_start_date && today <= race.entry_end_date
-        ? { start_date: race.entry_start_date, end_date: race.entry_end_date } : null);
-  const futurePeriod = periods.find((p) => p.start_date > today)
-    ?? (!hasPeriods && race.entry_start_date && today < race.entry_start_date
-        ? { start_date: race.entry_start_date, end_date: race.entry_end_date ?? '' } : null);
-  const hasClosedEarly = periods.some((p) => p.closed_early);
-  const latestEndDate = periods.length > 0
-    ? periods.reduce((max, p) => (p.end_date !== null && p.end_date > max) ? p.end_date : max, '')
-    : race.entry_end_date ?? null;
-
-  const isEntryOpen = !!activePeriod && !race.entry_closed;
-  const isClosingSoon =
-    isEntryOpen &&
-    activePeriod !== null &&
-    'end_date' in activePeriod &&
-    activePeriod.end_date !== null &&
-    new Date(activePeriod.end_date).getTime() - new Date(today).getTime() <= 14 * 24 * 60 * 60 * 1000;
-  const isEntrySoon = !isEntryOpen && !isPast && !!futurePeriod;
-  const isEntryClosed =
-    !isPast &&
-    (race.entry_closed ||
-      (!isEntryOpen && !futurePeriod && (hasClosedEarly || (latestEndDate !== null && today > latestEndDate))));
+  const { status, period, daysLeft } = getEntryState(race, today);
+  const isPast = status === 'past';
+  const isEntryOpen = status === 'open';
+  const isClosingSoon = daysLeft !== null && daysLeft <= CLOSING_SOON_DAYS;
 
   const entryPeriod = (() => {
     const fmt = (d: string) => formatDate(d, locale);
-    if (periods.length > 0) {
-      const first = periods[0];
-      const base = `${fmt(first.start_date)} 〜 ${first.end_date ? fmt(first.end_date) : '—'}`;
-      return periods.length > 1
-        ? `${base} ${locale === 'ja' ? `他${periods.length - 1}件` : `+${periods.length - 1} more`}`
-        : base;
+    if (period) {
+      const base = `${fmt(period.start_date)} 〜 ${period.end_date ? fmt(period.end_date) : '—'}`;
+      const others = race.entry_periods.length - 1;
+      if (others <= 0) return base;
+      return `${base} ${locale === 'ja' ? `他${others}件` : `+${others} more`}`;
     }
-    if (!race.entry_start_date && !race.entry_end_date) return isPast ? null : t('unpublished');
-    if (race.entry_start_date && race.entry_end_date)
-      return `${fmt(race.entry_start_date)} 〜 ${fmt(race.entry_end_date)}`;
     if (race.entry_end_date)
       return locale === 'ja' ? `〜 ${fmt(race.entry_end_date)}` : `Until ${fmt(race.entry_end_date)}`;
-    return null;
+    return isPast ? null : t('unpublished');
   })();
 
-  const distances = [...race.categories]
-    .sort((a, b) => b.distance_km - a.distance_km)
-    .map((c) => `${c.distance_km}km`);
-  const distanceLabel = distances.join('、');
-
-  const entryFeeLabel = (() => {
-    if (race.entry_fee_by_category) {
-      const fees = race.categories.map((c) => c.entry_fee).filter((f): f is number => f != null);
-      if (fees.length === 0) return '—';
-      const min = Math.min(...fees);
-      const max = Math.max(...fees);
-      return min === max ? `¥${min.toLocaleString()}` : `¥${min.toLocaleString()}〜`;
-    }
-    return race.entry_fee != null ? `¥${race.entry_fee.toLocaleString()}` : '—';
-  })();
+  const distanceLabel = formatDistanceList(race.categories, locale);
+  const entryFeeLabel = formatEntryFee(race);
 
   const pref = PREF_MAP.get(race.prefecture);
   const prefLabel = locale === 'ja' ? pref?.ja ?? '' : pref?.en ?? '';
@@ -160,7 +122,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
     badgeBg = 'rgba(22,36,58,0.4)';
     badgeColor = 'rgba(255,255,255,0.65)';
     badgeBorder = 'none';
-  } else if (isEntryClosed) {
+  } else if (status === 'closed') {
     badgeText = locale === 'ja' ? '受付終了' : 'Entry Closed';
     badgeBg = 'rgba(22,36,58,0.4)';
     badgeColor = 'rgba(255,255,255,0.65)';
@@ -175,7 +137,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
     badgeBg = 'var(--color-primary)';
     badgeColor = '#fff';
     badgeBorder = 'none';
-  } else if (isEntrySoon) {
+  } else if (status === 'soon') {
     badgeText = locale === 'ja' ? 'まもなく受付' : 'Opens Soon';
     badgeBg = 'var(--color-paper-warm)';
     badgeColor = 'var(--color-primary)';
@@ -362,6 +324,15 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
             </div>
           )}
 
+          {daysLeft !== null && (
+            <p
+              className="font-semibold tabular-nums"
+              style={{ fontSize: '0.8rem', margin: 0, color: isClosingSoon ? 'var(--color-shu)' : 'var(--color-ink)' }}
+            >
+              {formatDaysLeft(daysLeft, locale)}
+            </p>
+          )}
+
           {/* Tags */}
           {race.tags.length > 0 && (
             <div className="flex flex-wrap gap-1 mt-auto pt-1">
@@ -403,9 +374,9 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
               </div>
               <div
                 className="font-serif font-semibold"
-                style={{ fontSize: '0.875rem', color: 'var(--color-ink)', fontVariantNumeric: 'tabular-nums' }}
+                style={{ fontSize: '0.875rem', color: 'var(--color-ink)', fontVariantNumeric: 'tabular-nums', wordBreak: 'keep-all' }}
               >
-                {distanceLabel || '—'}
+                {distanceLabel}
               </div>
             </div>
             <div>

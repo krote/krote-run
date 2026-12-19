@@ -58,7 +58,7 @@ describe('RaceCardExp - 基本レンダリング', () => {
       categories: [makeCategory({ distance_km: 42.195 })],
     });
     render(<RaceCardExp race={race} locale="ja" />);
-    expect(screen.getByText('42.195 km')).toBeInTheDocument();
+    expect(screen.getByText('フル')).toBeInTheDocument();
   });
 });
 

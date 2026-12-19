@@ -1,6 +1,6 @@
 import type { Locale } from '@/lib/types';
 import type { RaceListItem } from '@/lib/race-list-item';
-import { formatDate, getMainCategory, getRaceName, getTodayJST, isPeriodActive } from '@/lib/utils';
+import { formatDate, formatDistanceShort, getEntryState, getMainCategory, getRaceName, getTodayJST } from '@/lib/utils';
 import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import type { TravelSettings } from '@/lib/travel';
@@ -16,15 +16,10 @@ interface RaceCardExpProps {
 export default function RaceCardExp({ race, locale, from, travelSettings }: RaceCardExpProps) {
   const t = useTranslations('home.card');
   const mainCategory = getMainCategory(race.categories);
-  const today = getTodayJST();
-  const isPast = race.date < today;
-  const periods = race.entry_periods ?? [];
-  const isEntryOpen = !race.entry_closed && (periods.length > 0
-    ? periods.some((p) => isPeriodActive(p, today))
-    : (race.entry_start_date !== null &&
-       race.entry_end_date !== null &&
-       today >= race.entry_start_date &&
-       today <= race.entry_end_date));
+  const { status } = getEntryState(race, getTodayJST());
+  const isPast = status === 'past';
+  const isEntryOpen = status === 'open';
+  const periods = race.entry_periods;
 
   const highlights: string[] = [];
   const ci = race.course;
@@ -39,7 +34,7 @@ export default function RaceCardExp({ race, locale, from, travelSettings }: Race
     highlights.push(ci.certification.join(' & ') + (locale === 'en' ? ' certified' : ' 公認'));
   }
 
-  if (isEntryOpen && !isPast) {
+  if (isEntryOpen) {
     highlights.push(locale === 'en' ? 'Entry open now' : 'エントリー受付中');
   } else if (!isPast && periods.length === 0 && !race.entry_start_date && !race.entry_end_date) {
     highlights.push(locale === 'en' ? 'TBA' : '未発表');
@@ -129,7 +124,7 @@ export default function RaceCardExp({ race, locale, from, travelSettings }: Race
                 letterSpacing: '0.08em',
               }}
             >
-              {mainCategory.distance_km} km
+              {formatDistanceShort(mainCategory, locale)}
             </span>
           )}
         </div>
@@ -200,7 +195,7 @@ export default function RaceCardExp({ race, locale, from, travelSettings }: Race
           >
             {t('viewRace')}
           </Link>
-          {isEntryOpen && !isPast && race.official_url && (
+          {isEntryOpen && race.official_url && (
             <a
               href={race.official_url}
               target="_blank"

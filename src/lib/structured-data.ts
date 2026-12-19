@@ -1,5 +1,5 @@
 import type { Race, Locale } from './types';
-import { getCategoryLabel, getRaceName, getRaceCity } from './utils';
+import { getEntryState, getCategoryLabel, getRaceName, getRaceCity } from './utils';
 import { SITE_ORIGIN, DEFAULT_OG_IMAGE, getRaceImageUrls } from './seo';
 import { getRaceDescriptionOrFallback } from './race-description';
 import prefecturesData from '@/data/prefectures.json';
@@ -78,10 +78,15 @@ function buildEventTimes(race: Race): { startDate: string; endDate: string } {
 }
 
 function getAvailability(race: Race, today: string): Availability {
-  if (race.entry_closed || race.date < today) return 'SoldOut';
-  if (race.entry_end_date !== null && today > race.entry_end_date) return 'SoldOut';
-  if (race.entry_start_date !== null && today < race.entry_start_date) return 'PreOrder';
-  return 'InStock';
+  switch (getEntryState(race, today).status) {
+    case 'past':
+    case 'closed':
+      return 'SoldOut';
+    case 'soon':
+      return 'PreOrder';
+    default:
+      return 'InStock';
+  }
 }
 
 function buildOffers(race: Race, locale: Locale, today: string): OfferJsonLd[] {

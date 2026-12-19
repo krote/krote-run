@@ -2,7 +2,7 @@
 
 import type { Locale } from '@/lib/types';
 import type { RaceListItem } from '@/lib/race-list-item';
-import { formatDate, getMainCategory } from '@/lib/utils';
+import { formatDate, formatDistanceShort, getMainCategory } from '@/lib/utils';
 
 interface HoverCardProps {
   race: RaceListItem | null;
@@ -46,7 +46,7 @@ export default function HoverCard({ race, locale, position }: HoverCardProps) {
         </p>
         {mainCategory && (
           <p className="text-xs" style={{ color: 'var(--color-mid)' }}>
-            🏃 {mainCategory.distance_km}km
+            🏃 {formatDistanceShort(mainCategory, locale)}
           </p>
         )}
       </div>

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { buildRaceJsonLd, DEFAULT_OG_IMAGE } from '../structured-data';
-import { makeRace, makeCategory, makeEntryLink, makeGallery } from './fixtures';
+import { makeRace, makeCategory, makeEntryLink, makeGallery, makeEntryPeriod } from './fixtures';
 
 const TODAY = '2026-09-23';
 
@@ -206,6 +206,15 @@ describe('buildRaceJsonLd', () => {
     ] as const)('availability: %s', (_label, overrides, expected) => {
       const ld = buildRaceJsonLd(makeRace(overrides), 'ja', TODAY);
       expect(ld.offers[0].availability).toBe(expected);
+    });
+
+    it('締切前に受付を終えた大会は SoldOut', () => {
+      const race = makeRace({
+        entry_start_date: '2026-09-01',
+        entry_end_date: '2026-09-30',
+        entry_periods: [makeEntryPeriod({ start_date: '2026-09-01', end_date: '2026-09-30', closed_early: true })],
+      });
+      expect(buildRaceJsonLd(race, 'ja', TODAY).offers[0].availability).toBe('https://schema.org/SoldOut');
     });
   });
 });

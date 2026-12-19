@@ -15,6 +15,12 @@ export function addDaysJST(date: string, days: number): string {
   return base.toLocaleDateString('sv-SE', { timeZone: 'Asia/Tokyo' });
 }
 
+/** YYYY-MM-DD 同士の暦日数の差（to - from） */
+export function daysBetween(from: string, to: string): number {
+  const toUtc = (d: string) => Date.parse(`${d.slice(0, 10)}T00:00:00Z`);
+  return Math.round((toUtc(to) - toUtc(from)) / (24 * 60 * 60 * 1000));
+}
+
 export function formatDate(dateString: string, locale: Locale): string {
   const date = new Date(dateString);
   return date.toLocaleDateString(locale === 'ja' ? 'ja-JP' : 'en-US', {

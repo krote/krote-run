@@ -71,7 +71,11 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
     <div className="flex flex-col lg:flex-row gap-8">
       {/* Sidebar filter */}
       <aside className="lg:w-64 flex-shrink-0">
-        <div className="lg:sticky lg:top-20">
+        {/* 欄が画面より高いと、固定が外れる一覧の末尾まで下側に届かないため、欄の中だけでスクロールさせる */}
+        <div
+          data-testid="race-filter-scroll"
+          className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem-var(--bottom-overlay,0px))] lg:overflow-y-auto [scrollbar-width:thin]"
+        >
           <RaceFilter
             filter={filter}
             prefectures={prefectures}

@@ -243,3 +243,13 @@ describe('RaceList - 適用中の条件', () => {
     expect(names).not.toContain('過去のみ');
   });
 });
+
+describe('RaceList - 絞り込み欄のスクロール', () => {
+  it('PC幅では欄を画面内の高さに収め、欄の中だけでスクロールできる', () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    const scroller = screen.getByTestId('race-filter-scroll');
+    expect(scroller).toContainElement(screen.getByPlaceholderText('大会名で検索…'));
+    expect(scroller).toHaveClass('lg:sticky', 'lg:overflow-y-auto');
+    expect(scroller.className).toMatch(/lg:max-h-\[calc\(100dvh-/);
+  });
+});

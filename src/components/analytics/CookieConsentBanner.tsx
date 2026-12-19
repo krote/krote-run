@@ -57,6 +57,7 @@ export default function CookieConsentBanner() {
 
   return (
     <div
+      data-cookie-banner=""
       className="fixed bottom-0 left-0 right-0 z-50 border-t px-4 py-4 sm:px-6"
       style={{
         background: 'var(--color-cream)',

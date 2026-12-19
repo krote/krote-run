@@ -30,3 +30,8 @@ body {
   background: var(--background);
   color: var(--foreground);
 }
+
+/* Cookieバナーの表示中、画面下に重なる高さ。画面の高さに合わせる要素が差し引く */
+body:has([data-cookie-banner]) {
+  --bottom-overlay: 4.75rem;
+}

@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import prefecturesData from '@/data/prefectures.json';
 import type { TravelSettings } from '@/lib/travel';
+import { getRaceBandColor, getSeason, type Season } from '@/lib/race-band-color';
 import { calcDayTripStatus } from '@/lib/travel';
 import DayTripBadge from './DayTripBadge';
 interface RaceCardProps {
@@ -64,13 +65,12 @@ const TAG_EN: Record<string, string> = {
   '離島': 'Island',
 };
 
-function getSeason(dateStr: string): { en: string; ja: string } {
-  const month = parseInt(dateStr.split('-')[1], 10);
-  if (month >= 3 && month <= 5)  return { en: 'SPRING', ja: '春' };
-  if (month >= 6 && month <= 8)  return { en: 'SUMMER', ja: '夏' };
-  if (month >= 9 && month <= 11) return { en: 'AUTUMN', ja: '秋' };
-  return { en: 'WINTER', ja: '冬' };
-}
+const SEASON_LABELS: Record<Season, { en: string; ja: string }> = {
+  spring: { en: 'SPRING', ja: '春' },
+  summer: { en: 'SUMMER', ja: '夏' },
+  autumn: { en: 'AUTUMN', ja: '秋' },
+  winter: { en: 'WINTER', ja: '冬' },
+};
 
 /** 締切が近いと見なす残り日数 */
 const CLOSING_SOON_DAYS = 14;
@@ -102,7 +102,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
   const pref = PREF_MAP.get(race.prefecture);
   const prefLabel = locale === 'ja' ? pref?.ja ?? '' : pref?.en ?? '';
 
-  const season = getSeason(race.date);
+  const season = SEASON_LABELS[getSeason(race.date)];
 
   // Day-trip status
   const dayTripStatus = (() => {
@@ -136,7 +136,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
     badgeText = locale === 'ja' ? 'エントリー受付中' : 'Entry Open';
     badgeBg = 'var(--color-primary)';
     badgeColor = '#fff';
-    badgeBorder = 'none';
+    badgeBorder = '1px solid rgba(255,255,255,0.45)';
   } else if (status === 'soon') {
     badgeText = locale === 'ja' ? 'まもなく受付' : 'Opens Soon';
     badgeBg = 'var(--color-paper-warm)';
@@ -150,11 +150,11 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
       // 一覧に並ぶカードを先読みすると、表示中の大会の詳細ページが全件
       // サーバーでレンダリングされる（D1に複数クエリ）。クリック時に読めば十分。
       prefetch={false}
-      className="group block no-underline"
+      className="group block h-full no-underline"
       style={{ color: 'inherit' }}
     >
       <article
-        className="flex flex-col overflow-hidden transition-all duration-200 group-hover:-translate-y-0.5"
+        className="flex flex-col h-full overflow-hidden transition-all duration-200 group-hover:-translate-y-0.5"
         style={{
           background: '#fff',
           border: '1px solid var(--color-border-soft)',
@@ -166,9 +166,10 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
         <div className="relative overflow-hidden flex-shrink-0" style={{ height: 160 }}>
           {/* Diagonal stripe fallback */}
           <div
+            data-testid="race-band"
             className="absolute inset-0"
             style={{
-              background: 'var(--color-primary)',
+              backgroundColor: getRaceBandColor(race),
               backgroundImage: 'repeating-linear-gradient(-45deg, transparent 0, transparent 10px, rgba(255,255,255,0.03) 10px, rgba(255,255,255,0.03) 20px)',
             }}
           />
@@ -248,7 +249,7 @@ export default function RaceCard({ race, locale, from, travelSettings }: RaceCar
               fontFamily: 'var(--font-mono)',
               fontSize: '0.58rem',
               letterSpacing: '0.1em',
-              color: 'rgba(255,255,255,0.75)',
+              color: 'rgba(255,255,255,0.9)',
             }}
           >
             {prefLabel}

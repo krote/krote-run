@@ -53,3 +53,19 @@ describe('HomeSections - まもなく受付', () => {
     expect(screen.getByText('2026年4月20日')).toBeInTheDocument();
   });
 });
+
+describe('HomeSections - カード様式', () => {
+  it('受付中と近日開催で同じ大会カードを使う', () => {
+    const race = makeRaceListItem({
+      date: '2026-10-01',
+      tags: ['桜'],
+      entry_periods: [makeEntryPeriod({ start_date: '2026-03-01', end_date: '2026-04-10' })],
+    });
+    const open = render(<HomeSections upcoming={[]} openEntry={[race]} soonOpening={[]} locale="ja" />);
+    const openCard = open.container.querySelector('article')?.outerHTML;
+    open.unmount();
+    const upcoming = render(<HomeSections upcoming={[race]} openEntry={[]} soonOpening={[]} locale="ja" />);
+    expect(openCard).toBeTruthy();
+    expect(openCard).toBe(upcoming.container.querySelector('article')?.outerHTML);
+  });
+});

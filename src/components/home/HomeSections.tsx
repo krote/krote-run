@@ -6,7 +6,7 @@ import type { RaceListItem } from '@/lib/race-list-item';
 import RaceCard from '@/components/races/RaceCard';
 import { Link } from '@/i18n/navigation';
 import { linkPrefetch } from '@/lib/nav-prefetch';
-import { findNextPeriod, formatDate, formatDaysLeft, formatDistanceList, formatEntryFee, getEntryState, getRaceName, getTodayJST } from '@/lib/utils';
+import { findNextPeriod, formatDate, getRaceName, getTodayJST } from '@/lib/utils';
 
 interface Props {
   upcoming: RaceListItem[];
@@ -18,7 +18,6 @@ interface Props {
 // ─── 受付中セクション ──────────────────────────────
 function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale }) {
   const t = useTranslations('home.sections');
-  const today = getTodayJST();
 
   if (races.length === 0) return null;
 
@@ -61,70 +60,10 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {races.slice(0, 3).map((race) => {
-            const { period, daysLeft } = getEntryState(race, today);
-            const deadline = period?.end_date ?? null;
-
-            return (
-              <Link key={race.id} href={`/races/${race.id}`} className="no-underline" style={{ color: 'inherit' }}>
-                <article
-                  className="flex flex-col gap-2.5 cursor-pointer rounded-[2px]"
-                  style={{ background: '#fff', border: '1px solid var(--color-border-soft)', padding: 22 }}
-                >
-                  <div
-                    className="flex items-baseline gap-2 pb-2.5"
-                    style={{ borderBottom: '1px solid var(--color-border-soft)' }}
-                  >
-                    <span
-                      className="font-sans font-semibold"
-                      style={{
-                        background: 'var(--color-primary)',
-                        color: '#fff',
-                        padding: '3px 8px',
-                        fontSize: '0.62rem',
-                        letterSpacing: '0.08em',
-                      }}
-                    >
-                      {t('entryOpen')}
-                    </span>
-                    {deadline && (
-                      <span className="font-serif" style={{ fontSize: '0.82rem', color: 'var(--color-mid)' }}>
-                        {t('deadline')} <strong style={{ color: 'var(--color-primary)', fontVariantNumeric: 'tabular-nums' }}>
-                          {formatDate(deadline, locale)}
-                        </strong>
-                      </span>
-                    )}
-                  </div>
-                  <h3
-                    className="font-serif font-bold"
-                    style={{ fontSize: '1.375rem', margin: 0, color: 'var(--color-ink)', lineHeight: 1.2 }}
-                  >
-                    {getRaceName(race, locale)}
-                  </h3>
-                  {daysLeft !== null && (
-                    <p className="font-semibold tabular-nums" style={{ fontSize: '0.82rem', margin: 0, color: 'var(--color-shu)' }}>
-                      {formatDaysLeft(daysLeft, locale)}
-                    </p>
-                  )}
-                  <p className="font-serif font-semibold" style={{ fontSize: '0.875rem', color: 'var(--color-primary)', fontVariantNumeric: 'tabular-nums' }}>
-                    {formatDate(race.date, locale)}
-                  </p>
-                  <div
-                    className="flex justify-between mt-1.5 pt-2.5"
-                    style={{ borderTop: '1px dashed var(--color-border-soft)' }}
-                  >
-                    <span className="font-serif font-semibold" style={{ fontSize: '0.875rem', color: 'var(--color-ink)' }}>
-                      {formatDistanceList(race.categories, locale)}
-                    </span>
-                    <span className="font-serif" style={{ fontSize: '0.82rem', color: 'var(--color-mid)' }}>
-                      {formatEntryFee(race)}
-                    </span>
-                  </div>
-                </article>
-              </Link>
-            );
-          })}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {races.slice(0, 3).map((race) => (
+            <RaceCard key={race.id} race={race} locale={locale} />
+          ))}
         </div>
       </div>
     </section>

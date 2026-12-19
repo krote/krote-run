@@ -13,7 +13,7 @@ function ClosedEarlyBadge({ locale }: { locale: Locale }) {
     <span
       data-testid="entry-period-closed-early"
       className="inline-block ml-2 px-1.5 py-[1px] text-xs font-semibold rounded-[2px] whitespace-nowrap align-middle"
-      style={{ background: '#fff8f0', border: '1px solid #f0d9c0', color: '#7a4f1a' }}
+      style={{ background: 'var(--color-paper-warm)', border: '1px solid var(--color-border)', color: 'var(--color-shu-deep)' }}
     >
       {locale === 'ja' ? '受付終了（締切前に終了）' : 'Closed early'}
     </span>
@@ -41,7 +41,7 @@ export default function EntrySection({ race, locale, today }: EntrySectionProps)
         <p
           data-testid="entry-closed-msg"
           className="text-sm mb-4 px-3 py-2.5 rounded-[3px] leading-relaxed"
-          style={{ background: '#fff8f0', border: '1px solid #f0d9c0', color: '#7a4f1a' }}
+          style={{ background: 'var(--color-paper-warm)', border: '1px solid var(--color-border)', color: 'var(--color-shu-deep)' }}
         >
           {locale === 'ja'
             ? '定員に達したため受付を終了しました。最新情報は公式サイトをご確認ください。'

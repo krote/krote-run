@@ -130,3 +130,9 @@ describe('toRaceListItem', () => {
     expect(after).toBeLessThan(before / 2);
   });
 });
+
+describe('toRaceListItem - 帯の色', () => {
+  it('カードの帯に使う motif_color を残す', () => {
+    expect(toRaceListItem(makeRace({ motif_color: '#dc2626' }), 'ja').motif_color).toBe('#dc2626');
+  });
+});

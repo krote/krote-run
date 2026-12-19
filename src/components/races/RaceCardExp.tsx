@@ -4,6 +4,7 @@ import { formatDate, formatDistanceShort, getEntryState, getMainCategory, getRac
 import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import type { TravelSettings } from '@/lib/travel';
+import { getRaceBandColor } from '@/lib/race-band-color';
 import { calcDayTripStatus } from '@/lib/travel';
 import DayTripBadge from './DayTripBadge';
 interface RaceCardExpProps {
@@ -73,10 +74,11 @@ export default function RaceCardExp({ race, locale, from, travelSettings }: Race
     >
       {/* Image area */}
       <div
+        data-testid="race-band"
         className="relative overflow-hidden"
         style={{
           height: 140,
-          background: 'var(--color-primary)',
+          backgroundColor: getRaceBandColor(race),
           backgroundImage: 'repeating-linear-gradient(-45deg, transparent 0, transparent 10px, rgba(255,255,255,0.03) 10px, rgba(255,255,255,0.03) 20px)',
         }}
       >

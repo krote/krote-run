@@ -293,3 +293,17 @@ describe('RaceCard - 途中終了（closed_early）', () => {
     expect(screen.queryByText('エントリー受付中')).not.toBeInTheDocument();
   });
 });
+
+describe('RaceCard - 帯の色', () => {
+  it('大会のモチーフ色を帯に使う', () => {
+    const band = (motif_color: string | null) => {
+      const { getByTestId, unmount } = render(<RaceCard race={makeRaceListItem({ date: '2026-10-01', motif_color })} locale="ja" />);
+      const color = getByTestId('race-band').style.backgroundColor;
+      unmount();
+      return color;
+    };
+    expect(band('#dc2626')).not.toBe('');
+    expect(band('#dc2626')).not.toBe(band('#0284c7'));
+    expect(band('#dc2626')).not.toBe(band(null));
+  });
+});

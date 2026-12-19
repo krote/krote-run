@@ -26,7 +26,7 @@ export default function DayTripBadge({ status, locale, className }: DayTripBadge
     return (
       <span
         className={base}
-        style={{ background: '#fef3c7', color: '#92400e' }}
+        style={{ background: 'var(--color-shu-deep)', color: '#fff' }}
         title={locale === 'ja' ? reason.ja : reason.en}
       >
         {locale === 'ja' ? '前泊必須' : 'Overnight Required'}
@@ -39,7 +39,7 @@ export default function DayTripBadge({ status, locale, className }: DayTripBadge
     return (
       <span
         className={base}
-        style={{ background: '#fef9c3', color: '#713f12' }}
+        style={{ background: 'var(--color-paper-warm)', border: '1px solid var(--color-shu-deep)', color: 'var(--color-shu-deep)' }}
         title={locale === 'ja' ? reason.ja : reason.en}
       >
         {locale === 'ja'

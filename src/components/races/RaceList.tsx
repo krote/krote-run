@@ -96,12 +96,12 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
             {t('count', { count: filteredRaces.length })}
           </p>
 
-          <div className="flex items-center gap-2 ml-auto">
+          <div className="flex items-center gap-2 ml-auto min-w-0">
             {/* Sort selector */}
             <select
               value={filter.sort}
               onChange={(e) => setSort(e.target.value as RaceFilterType['sort'])}
-              className="text-xs px-2.5 py-1.5 rounded-[3px] bg-white"
+              className="min-w-0 text-xs px-2.5 py-1.5 rounded-[3px] bg-white"
               style={{ border: '1px solid var(--color-border)', color: 'var(--color-ink)' }}
             >
               {SORT_OPTIONS.map((o) => (
@@ -111,12 +111,12 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
 
             {/* View toggle */}
             <div
-              className="flex rounded-[3px] overflow-hidden"
+              className="flex shrink-0 rounded-[3px] overflow-hidden"
               style={{ border: '1px solid var(--color-border)' }}
             >
               <button
                 onClick={() => setView('mag')}
-                className="px-3.5 py-1.5 text-xs font-semibold transition-colors"
+                className="px-3 sm:px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors"
                 style={
                   view === 'mag'
                     ? { background: 'var(--color-ink)', color: 'white' }
@@ -127,7 +127,7 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
               </button>
               <button
                 onClick={() => setView('exp')}
-                className="px-3.5 py-1.5 text-xs font-semibold transition-colors"
+                className="px-3 sm:px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors"
                 style={
                   view === 'exp'
                     ? { background: 'var(--color-ink)', color: 'white' }

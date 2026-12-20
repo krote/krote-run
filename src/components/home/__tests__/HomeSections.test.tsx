@@ -69,3 +69,28 @@ describe('HomeSections - カード様式', () => {
     expect(openCard).toBe(upcoming.container.querySelector('article')?.outerHTML);
   });
 });
+
+describe('HomeSections - まもなく受付', () => {
+  const races = Array.from({ length: 6 }, (_, i) =>
+    makeRaceListItem({
+      id: `soon-${i}`,
+      name_ja: `受付前大会${i}`,
+      date: '2026-11-01',
+      entry_periods: [makeEntryPeriod({ start_date: '2026-07-01', end_date: '2026-09-30' })],
+    }));
+
+  it('列幅を固定せず、狭い幅では1列にする', () => {
+    render(<HomeSections upcoming={[]} openEntry={[]} soonOpening={races} locale="ja" />);
+    const row = screen.getByText('受付前大会0').closest('a')!.firstElementChild as HTMLElement;
+    expect(row.style.gridTemplateColumns).toBe('');
+    expect(row).toHaveClass('grid-cols-1');
+  });
+
+  it('5件まで表示し、最後の行には区切り線を付けない', () => {
+    render(<HomeSections upcoming={[]} openEntry={[]} soonOpening={races} locale="ja" />);
+    expect(screen.queryByText('受付前大会5')).not.toBeInTheDocument();
+    const row = (n: number) => screen.getByText(`受付前大会${n}`).closest('a')!.firstElementChild as HTMLElement;
+    expect(row(3).style.borderBottom).not.toBe('');
+    expect(row(4).style.borderBottom).toBe('');
+  });
+});

@@ -69,7 +69,7 @@ export default function TravelStatusSection({ race, locale }: TravelStatusSectio
       <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--color-mid)' }}>
         {locale === 'ja' ? '前泊判定' : 'Overnight Stay Check'}
       </p>
-      <DayTripBadge status={status} locale={locale} />
+      <DayTripBadge status={status} locale={locale} className="self-start" />
       {mapsUrl && (
         <a
           href={mapsUrl}

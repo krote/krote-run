@@ -68,10 +68,10 @@ export default async function RacesPage({
     <>
       {/* Page header */}
       <div
+        className="px-5 sm:px-10 pt-9 sm:pt-12 pb-7 sm:pb-9"
         style={{
           background: 'var(--color-cream)',
           borderBottom: '1px solid var(--color-border-soft)',
-          padding: '48px 40px 36px',
         }}
       >
         <div className="max-w-[1120px] mx-auto">
@@ -110,7 +110,7 @@ export default async function RacesPage({
         </div>
       </div>
 
-      <div className="max-w-[1120px] mx-auto px-10 py-8">
+      <div className="max-w-[1120px] mx-auto px-5 sm:px-10 py-6 sm:py-8">
         <RaceList
           races={raceItems}
           prefectures={prefectures}

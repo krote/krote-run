@@ -23,9 +23,9 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
 
   return (
     <section
+      className="px-5 sm:px-10 py-10 sm:py-14"
       style={{
         background: 'var(--color-cream)',
-        padding: '56px 40px',
         borderTop: '1px solid var(--color-border-soft)',
       }}
     >
@@ -74,14 +74,15 @@ function OpenSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
 function SoonSection({ races, locale }: { races: RaceListItem[]; locale: Locale }) {
   const t = useTranslations('home.sections');
   const today = getTodayJST();
+  const visibleRaces = races.slice(0, 5);
 
   if (races.length === 0) return null;
 
   return (
     <section
+      className="px-5 sm:px-10 py-10 sm:py-14"
       style={{
         background: 'var(--color-paper-warm)',
-        padding: '56px 40px',
         borderTop: '1px solid var(--color-border-soft)',
       }}
     >
@@ -106,17 +107,15 @@ function SoonSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
         </div>
 
         <div style={{ background: '#fff', border: '1px solid var(--color-border-soft)' }}>
-          {races.slice(0, 5).map((race, i) => {
+          {visibleRaces.map((race, i) => {
             const openDate = findNextPeriod(race.entry_periods, today)?.start_date ?? race.entry_start_date;
 
             return (
               <Link key={race.id} href={`/races/${race.id}`} className="no-underline" style={{ color: 'inherit' }}>
                 <div
-                  className="grid items-center gap-4 cursor-pointer"
+                  className="grid grid-cols-1 sm:grid-cols-[180px_1fr_auto] sm:items-center gap-2 sm:gap-4 px-4 sm:px-[22px] py-[18px] cursor-pointer"
                   style={{
-                    gridTemplateColumns: '120px 1fr 160px',
-                    padding: '18px 22px',
-                    borderBottom: i < races.length - 1 ? '1px solid var(--color-border-soft)' : 'none',
+                    borderBottom: i < visibleRaces.length - 1 ? '1px solid var(--color-border-soft)' : undefined,
                   }}
                 >
                   <div className="flex flex-col gap-1">
@@ -160,12 +159,9 @@ function SoonSection({ races, locale }: { races: RaceListItem[]; locale: Locale 
                     >
                       {getRaceName(race, locale)}
                     </h3>
-                    <p className="font-serif" style={{ fontSize: '0.75rem', fontStyle: 'italic', color: 'var(--color-mid)', marginTop: 2 }}>
-                      {formatDate(race.date, locale)}
-                    </p>
                   </div>
 
-                  <div className="text-right">
+                  <div className="flex items-baseline gap-2 sm:block sm:text-right">
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.6rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-light)' }}>
                       Race Day
                     </div>
@@ -199,9 +195,9 @@ function VisitorBand() {
   const t = useTranslations('home.sections');
   return (
     <section
+      className="px-5 sm:px-10 py-10"
       style={{
         background: 'var(--color-paper-warm)',
-        padding: '40px 40px',
         borderTop: '1px solid var(--color-border-soft)',
         borderBottom: '1px solid var(--color-border-soft)',
       }}
@@ -265,9 +261,9 @@ function UpcomingSection({ races, locale }: { races: RaceListItem[]; locale: Loc
 
   return (
     <section
+      className="px-5 sm:px-10 py-10 sm:py-14"
       style={{
         background: 'var(--color-cream)',
-        padding: '56px 40px',
         borderTop: '1px solid var(--color-border-soft)',
       }}
     >
@@ -318,7 +314,7 @@ export default function HomeSections({ upcoming, openEntry, soonOpening, locale 
 
   if (!hasAny) {
     return (
-      <div className="max-w-[1120px] mx-auto px-10 py-14 text-center" style={{ color: 'var(--color-mid)' }}>
+      <div className="max-w-[1120px] mx-auto px-5 sm:px-10 py-14 text-center" style={{ color: 'var(--color-mid)' }}>
         {locale === 'en' ? 'No races found.' : '大会情報が見つかりません。'}
       </div>
     );

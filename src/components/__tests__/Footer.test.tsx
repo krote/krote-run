@@ -12,6 +12,7 @@ vi.mock('next-intl', () => ({
       byDistance: '距離から',
       bySeason: '季節から',
       info: '情報',
+      policy: '規約・その他',
       news: 'お知らせ',
       guide: 'ガイド',
       about: 'このサイトについて',
@@ -80,5 +81,15 @@ describe('Footer - リンクの先読み制御', () => {
     for (const link of light) {
       expect(link).toHaveAttribute('data-prefetch', 'auto');
     }
+  });
+});
+
+describe('Footer - リンクの分類', () => {
+  it('規約類をサイト情報とは別の列に分ける', () => {
+    render(<Footer />);
+    const hrefs = (heading: string) =>
+      [...screen.getByRole('heading', { name: heading }).parentElement!.querySelectorAll('a')].map((a) => a.getAttribute('href'));
+    expect(hrefs('情報')).toEqual(['/news', '/guide', '/about', '/mypage', '/contact']);
+    expect(hrefs('規約・その他')).toEqual(['/privacy', '/terms', '/cookie-policy', '/sitemap']);
   });
 });

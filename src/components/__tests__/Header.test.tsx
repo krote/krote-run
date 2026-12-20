@@ -32,10 +32,11 @@ vi.mock('@/i18n/navigation', () => ({
   Link: ({ href, children, prefetch, ...props }: { href: string; children: React.ReactNode; prefetch?: boolean; [key: string]: unknown }) => (
     <a href={href} data-prefetch={prefetch === false ? 'false' : 'auto'} {...props}>{children}</a>
   ),
-  usePathname: () => '/races',
+  usePathname: () => mockPathname.current,
 }));
 
 // vi.mock はホイストされるため、vi.hoisted() で変数を事前定義する
+const mockPathname = vi.hoisted(() => ({ current: '/races' }));
 const { mockSignIn, mockSignOut, mockUseSession } = vi.hoisted(() => ({
   mockSignIn: { social: vi.fn() },
   mockSignOut: vi.fn(),
@@ -205,5 +206,26 @@ describe('Header - リンクの先読み制御', () => {
     for (const link of light) {
       expect(link).toHaveAttribute('data-prefetch', 'auto');
     }
+  });
+});
+
+describe('Header - 現在ページの表示', () => {
+  beforeEach(() => {
+    mockUseSession.mockReturnValue({ data: null, isPending: false });
+  });
+
+  const current = () => screen.getAllByRole('link').filter((a) => a.getAttribute('aria-current') === 'page').map((a) => a.getAttribute('href'));
+
+  it.each([
+    ['/races', ['/races']],
+    ['/races/nagano-marathon-2026', ['/races']],
+    ['/news', ['/news']],
+    ['/', []],
+    ['/races-archive', []],
+  ])('%s では該当するメニューだけを現在ページとして示す', (path, expected) => {
+    mockPathname.current = path;
+    render(<Header />);
+    expect(current()).toEqual(expected);
+    mockPathname.current = '/races';
   });
 });

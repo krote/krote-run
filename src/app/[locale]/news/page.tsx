@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { Link } from '@/i18n/navigation';
+import NewsList from '@/components/news/NewsList';
 import { getAnnouncements } from '@/lib/announcements';
 import { OG_IMAGE } from '@/lib/seo';
 import type { Locale } from '@/lib/types';
-import { formatDate } from './format-date';
 
 export async function generateMetadata({
   params,
@@ -51,8 +50,8 @@ export default async function NewsPage({
   const announcements = getAnnouncements();
 
   return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12 md:py-16">
-      <div className="mb-10">
+    <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+      <div className="mb-7">
         <p
           className="text-xs font-semibold tracking-[0.2em] uppercase mb-3"
           style={{ color: 'var(--color-primary)' }}
@@ -69,38 +68,7 @@ export default async function NewsPage({
           {t('empty')}
         </p>
       ) : (
-        <ol className="space-y-10">
-          {announcements.map((a) => (
-            <li
-              key={a.slug}
-              className="pb-10 border-b last:border-0 last:pb-0"
-              style={{ borderColor: 'var(--color-border)' }}
-            >
-              <time
-                dateTime={a.date}
-                className="block text-xs font-mono tracking-wider mb-2"
-                style={{ color: 'var(--color-mid)' }}
-              >
-                {formatDate(a.date, locale)}
-              </time>
-              <h2 className="font-serif text-xl font-bold mb-3" style={{ color: 'var(--color-ink)' }}>
-                {locale === 'ja' ? a.title_ja : a.title_en}
-              </h2>
-              <p className="text-sm leading-8 whitespace-pre-line" style={{ color: 'var(--color-ink2)' }}>
-                {locale === 'ja' ? a.body_ja : a.body_en}
-              </p>
-              {a.link_href && (
-                <Link
-                  href={a.link_href}
-                  className="inline-flex items-center gap-1 mt-4 text-sm font-semibold hover:underline"
-                  style={{ color: 'var(--color-primary)' }}
-                >
-                  {(locale === 'ja' ? a.link_label_ja : a.link_label_en) ?? a.link_href} →
-                </Link>
-              )}
-            </li>
-          ))}
-        </ol>
+        <NewsList announcements={announcements} locale={locale} />
       )}
     </div>
   );

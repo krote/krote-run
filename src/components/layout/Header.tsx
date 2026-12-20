@@ -13,6 +13,11 @@ const NAV_LINKS = [
   { href: '/mypage',   labelKey: 'mypage',   en: 'My Page'  },
 ] as const;
 
+/** 詳細ページなど配下のページでも、親のメニューを現在ページとして扱う */
+function isCurrent(pathname: string, href: string): boolean {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
 function AuthButton() {
   const t = useTranslations('nav');
   const tAuth = useTranslations('auth');
@@ -134,7 +139,7 @@ export default function Header() {
       className="sticky top-0 z-50 bg-white"
       style={{ borderBottom: '1px solid var(--color-border-soft)' }}
     >
-      <div className="max-w-[1120px] mx-auto px-10 h-[56px] flex items-center justify-between">
+      <div className="max-w-[1120px] mx-auto px-5 sm:px-10 h-[56px] flex items-center justify-between">
 
         {/* Logo */}
         <Link href="/" className="flex items-baseline gap-2 no-underline">
@@ -155,19 +160,21 @@ export default function Header() {
         {/* Desktop nav */}
         <nav className="hidden md:flex gap-6">
           {NAV_LINKS.map(({ href, labelKey, en }) => {
-            const isActive = pathname === href;
+            const isActive = isCurrent(pathname, href);
             return (
               <Link
                 key={href}
                 href={href}
                 prefetch={linkPrefetch(href)}
-                className="flex flex-col items-center no-underline pb-[2px] transition-colors"
+                aria-current={isActive ? 'page' : undefined}
+                className="flex flex-col items-center justify-center h-[56px] px-1 no-underline transition-colors"
                 style={{
-                  borderBottom: isActive ? '2px solid var(--color-primary)' : '2px solid transparent',
-                  color: isActive ? 'var(--color-ink)' : 'var(--color-mid)',
+                  borderTop: '3px solid transparent',
+                  borderBottom: isActive ? '3px solid var(--color-primary)' : '3px solid transparent',
+                  color: isActive ? 'var(--color-primary)' : 'var(--color-mid)',
                 }}
               >
-                <span style={{ fontFamily: 'var(--font-serif)', fontSize: '0.82rem', fontWeight: 600 }}>
+                <span style={{ fontFamily: 'var(--font-serif)', fontSize: '0.82rem', fontWeight: isActive ? 700 : 600 }}>
                   {t(labelKey)}
                 </span>
                 <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', letterSpacing: '0.18em', opacity: 0.6 }}>
@@ -225,14 +232,17 @@ export default function Header() {
 
       {/* Mobile nav */}
       {menuOpen && (
-        <div className="md:hidden bg-white py-3 px-10" style={{ borderTop: '1px solid var(--color-border-soft)' }}>
+        <div className="md:hidden bg-white py-3 px-5 sm:px-10" style={{ borderTop: '1px solid var(--color-border-soft)' }}>
           {NAV_LINKS.map(({ href, labelKey }) => (
             <Link
               key={href}
               href={href}
               prefetch={linkPrefetch(href)}
-              className="block py-2.5 text-sm font-medium no-underline"
-              style={{ color: pathname === href ? 'var(--color-primary)' : 'var(--color-ink)' }}
+              aria-current={isCurrent(pathname, href) ? 'page' : undefined}
+              className="block py-2.5 pl-3 text-sm no-underline"
+              style={isCurrent(pathname, href)
+                ? { color: 'var(--color-primary)', fontWeight: 700, borderLeft: '3px solid var(--color-primary)' }
+                : { color: 'var(--color-ink)', fontWeight: 500, borderLeft: '3px solid transparent' }}
               onClick={() => setMenuOpen(false)}
             >
               {t(labelKey)}

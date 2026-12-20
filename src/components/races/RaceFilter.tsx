@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Prefecture, GiftCategory, RaceFilter as RaceFilterType, DistanceType, Locale } from '@/lib/types';
 import { getDistanceLabel } from '@/lib/utils';
@@ -24,6 +24,9 @@ const DISTANCE_TYPES: DistanceType[] = ['full', 'half', '10k', '5k', 'ultra'];
 export default function RaceFilter({ filter, prefectures, giftCategories, availableTags, locale, travelSettings, onChange }: RaceFilterProps) {
   const t = useTranslations('races.filter');
   const monthLabels = MONTH_LABELS[locale];
+  const [open, setOpen] = useState(false);
+  const bodyId = useId();
+  const toggleLabel = locale === 'ja' ? (open ? '閉じる' : '開く') : (open ? 'Close' : 'Open');
   const [showAllTags, setShowAllTags] = useState(false);
   const visibleTags = showAllTags
     ? pickVisibleTags(availableTags, filter.tags, availableTags.length)
@@ -44,8 +47,8 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
       style={{ background: 'var(--color-cream)', border: '1px solid var(--color-border)' }}
     >
       {/* Header */}
-      <div className="flex items-center justify-between mb-5">
-        <h2 className="font-serif text-base font-bold" style={{ color: 'var(--color-ink)' }}>
+      <div className={`flex items-center gap-4 lg:mb-5 ${open ? 'mb-5' : ''}`}>
+        <h2 className="mr-auto font-serif text-base font-bold" style={{ color: 'var(--color-ink)' }}>
           {t('title')}
         </h2>
         {hasFilter && (
@@ -57,9 +60,21 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
             {t('clear')}
           </button>
         )}
+        {/* 狭い幅では欄が一覧を押し下げるため、折りたたんでおく */}
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={bodyId}
+          aria-label={locale === 'ja' ? `絞り込みを${toggleLabel}` : `${toggleLabel} filters`}
+          onClick={() => setOpen(!open)}
+          className="lg:hidden -my-1 px-3 py-1.5 text-xs font-semibold rounded-[3px] bg-white"
+          style={{ border: '1px solid var(--color-border)', color: 'var(--color-ink)' }}
+        >
+          {toggleLabel}
+        </button>
       </div>
 
-      <div className="space-y-5">
+      <div id={bodyId} className={`space-y-5 lg:block ${open ? '' : 'hidden'}`}>
         {/* Day-trip filter (shown only when travel settings are configured) */}
         {travelSettings && (
           <div>

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useLocale } from 'next-intl';
 import type { CourseProfile } from '@/lib/types';
 
 // NOTE: Import as dynamic with ssr:false to avoid SSR issues with Leaflet
@@ -15,6 +16,8 @@ export default function CourseMap({ courseProfile, className = '' }: CourseMapPr
   const mapRef = useRef<HTMLDivElement>(null);
   const leafletMapRef = useRef<ReturnType<typeof import('leaflet')['map']> | null>(null);
   const [expanded, setExpanded] = useState(false);
+  const isJa = useLocale() === 'ja';
+  const toggleLabel = expanded ? (isJa ? '縮小' : 'Collapse') : (isJa ? '拡大' : 'Expand');
 
   useEffect(() => {
     if (!mapRef.current || leafletMapRef.current) return;
@@ -88,8 +91,8 @@ export default function CourseMap({ courseProfile, className = '' }: CourseMapPr
         />
         <button
           onClick={() => setExpanded((e) => !e)}
-          title={expanded ? '縮小' : '拡大'}
-          aria-label={expanded ? '縮小' : '拡大'}
+          title={toggleLabel}
+          aria-label={toggleLabel}
           style={{
             position: 'absolute',
             top: 8,
@@ -106,7 +109,7 @@ export default function CourseMap({ courseProfile, className = '' }: CourseMapPr
             boxShadow: '0 1px 3px rgba(0,0,0,0.15)',
           }}
         >
-          {expanded ? '縮小' : '拡大'}
+          {toggleLabel}
         </button>
       </div>
     </>

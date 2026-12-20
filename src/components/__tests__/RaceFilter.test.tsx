@@ -205,3 +205,18 @@ describe('RaceFilter - 英語表示', () => {
     expect(screen.getByRole('button', { name: 'Scenic' })).toBeInTheDocument();
   });
 });
+
+describe('RaceFilter - 狭い幅での折りたたみ', () => {
+  it('初期状態では閉じ、ボタンで開閉できる（PC幅では常に表示）', async () => {
+    render(<RaceFilter {...defaultProps} />);
+    const toggle = screen.getByRole('button', { name: '絞り込みを開く' });
+    const body = document.getElementById(toggle.getAttribute('aria-controls')!)!;
+    expect(body).toContainElement(screen.getByPlaceholderText('大会名で検索…'));
+    expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    expect(toggle).toHaveClass('lg:hidden');
+    expect(body).toHaveClass('hidden', 'lg:block');
+    await user.click(toggle);
+    expect(screen.getByRole('button', { name: '絞り込みを閉じる' })).toHaveAttribute('aria-expanded', 'true');
+    expect(body).not.toHaveClass('hidden');
+  });
+});

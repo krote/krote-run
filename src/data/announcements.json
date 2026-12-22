@@ -141,5 +141,16 @@
     "link_href": "/races",
     "link_label_ja": "大会一覧を見る",
     "link_label_en": "Browse all races"
+  },
+  {
+    "slug": "2026-12-22-race-data-update",
+    "date": "2026-12-22",
+    "title_ja": "新たに2大会を掲載・4大会の情報を更新しました",
+    "title_en": "2 Races Added, 4 Races Updated",
+    "body_ja": "以下の2大会を新たに掲載しました。\n・洞爺湖マラソン（5/16・北海道洞爺湖町）\n・八尾シティマラソン（12/19・大阪府八尾市）\nあわせて、以下の4大会の情報を各公式サイトの最新内容に更新しました。\n・富士マラソンフェスタ（1/31・静岡県小山町）\n・さいたまマラソン（2/14・埼玉県さいたま市）\n・ふくい桜マラソン（3/28・福井県福井市）\n・あおもり桜マラソン（4/18・青森県青森市）\n主な更新内容は、エントリー期間、アクセスです。",
+    "body_en": "We've added the following 2 races:\n- Lake Toya Marathon (May 16, Toyako, Hokkaido)\n- Yao City Marathon (Dec 19, Yao, Osaka)\nWe've also updated the following 4 races with the latest information from their official websites:\n- Fuji Marathon Festa (Jan 31, Oyama, Shizuoka)\n- Saitama Marathon (Feb 14, Saitama)\n- Fukui Sakura Marathon (Mar 28, Fukui)\n- Aomori Sakura Marathon (Apr 18, Aomori)\nUpdates mainly cover entry periods and access.",
+    "link_href": "/races",
+    "link_label_ja": "大会一覧を見る",
+    "link_label_en": "Browse all races"
   }
 ]

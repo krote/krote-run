@@ -172,7 +172,8 @@
   "_metadata": {
     "data_source": "公式サイト（https://yaocitymarathon.jimdofree.com/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
-      "2026-12-22: 自動クロールで yao-city-marathon-2026 を元に2027年大会ファイルを新規作成"
+      "2026-12-22: 自動クロールで yao-city-marathon-2026 を元に2027年大会ファイルを新規作成",
+      "2026-12-22: 2027年の公式発表は未確認。開催日・締切・種目・参加費は2026年大会からの推定・持ち越し（要確認）"
     ],
     "last_verified": "2026-12-22",
     "detail_level": "light"

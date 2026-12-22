@@ -41,13 +41,41 @@
     {
       "distance_type": "full",
       "distance_km": 42.195,
-      "time_limit_minutes": 0,
-      "start_time": "",
-      "capacity": 0,
-      "entry_fee": null,
+      "time_limit_minutes": 330,
+      "start_time": null,
+      "capacity": 4500,
+      "entry_fee": 11500,
       "entry_fee_u25": null,
-      "name_ja": null,
-      "name_en": null,
+      "name_ja": "マラソン",
+      "name_en": "Marathon",
+      "description_ja": null,
+      "description_en": null,
+      "waves": null
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": 5000,
+      "entry_fee_u25": null,
+      "name_ja": "10km",
+      "name_en": "10km",
+      "description_ja": null,
+      "description_en": null,
+      "waves": null
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": 5000,
+      "entry_fee_u25": null,
+      "name_ja": "5km",
+      "name_en": "5km",
       "description_ja": null,
       "description_en": null,
       "waves": null
@@ -118,7 +146,8 @@
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
-      "2026-12-22: 自動クロールで toyako-marathon-2026 を元に2027年大会ファイルを新規作成"
+      "2026-12-22: 自動クロールで toyako-marathon-2026 を元に2027年大会ファイルを新規作成",
+      "2026-12-22: 種目は2026年大会の構成（フル/10km/5km）を補完。2027年の参加費・制限時間・定員は公式未発表のため2026年の値を持ち越し（要確認）"
     ],
     "last_verified": "2026-12-22",
     "detail_level": "medium"

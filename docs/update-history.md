@@ -2249,3 +2249,14 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
   - お知らせは最新の1件だけ本文を開き、残りは日付と見出しの一覧にした（`NewsList.tsx`）
   - ヘッダーの現在ページを色・太字・下線で強調。大会詳細でも「大会一覧」を現在ページとして示す
   - 前泊判定のバッジが横に伸びる表示を修正。地図の「拡大／縮小」「読み込み中」を英語版で英語表示
+
+## 2026-12-23 Workers の CPU 制限超過対策（pages.dev の転送・脆弱性スキャンの即404）
+
+Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて調査。直近8日の超過は本番で約1,640件。SSR 1回で無料プランの上限10msを超えており（実測で `/ja/races` 188〜630ms、404ページ 32〜56ms）、アクセスが集中すると打ち切られる。集中した時間帯（12/17 17〜24時・12/21 17〜23時 JST）は Worker の実行回数が `hashiru.run` へのアクセス数を1万件以上上回り、ボット対策を通らない `krote-run.pages.dev` 側への流入が主因と判断した（アクセス元は未特定）。
+
+- `scripts/worker-entry-guard.js`（新規）: Next.js のハンドラを読み込む前に返す処理。`cf-prepare.js` が `_worker.js` に埋め込む
+  - `krote-run.pages.dev` へのアクセスを `hashiru.run` へ転送（GET/HEAD は301、それ以外は308。パスとクエリは保つ）。stg とデプロイ別URLは対象外
+  - `.env`・`.git`・`*.php`・`wp-admin`・`*.sql`・`*.zip` など、サイトに存在しないスキャン用パスは描画せず404を返す（`/.well-known/` は除く）
+- `scripts/cf-prepare.js`: `worker.js` への注入処理を上記ファイルへ移動
+- テスト: `scripts/worker-entry-guard.test.js`（`pnpm run test:tools` に追加）
+- 未対応: 固定ページの静的化、大会一覧・カレンダーの軽量化（1回あたりのCPU時間そのものの削減）

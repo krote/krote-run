@@ -2260,3 +2260,18 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 - `scripts/cf-prepare.js`: `worker.js` への注入処理を上記ファイルへ移動
 - テスト: `scripts/worker-entry-guard.test.js`（`pnpm run test:tools` に追加）
 - 未対応: 固定ページの静的化、大会一覧・カレンダーの軽量化（1回あたりのCPU時間そのものの削減）
+
+## 2026-12-23 Workers の CPU 制限超過対策（描画済みHTMLのキャッシュ）
+
+最も軽い部類の `/ja/about` でも SSR 1回に 20〜48ms かかり、ページの軽量化だけでは無料プランの上限10msに収まらない。描画済みHTMLを Cache API に保存し、2回目以降は Next.js を動かさず返す。
+
+- `scripts/worker-html-cache.js`（新規）: `cf-prepare.js` が `_worker.js` に埋め込む
+  - 対象: `/ja`・`/en` 配下の GET で、200 の HTML。マイページ・API・画面遷移用の RSC 通信・絞り込み条件など想定外のクエリ付き URL は対象外
+  - キー: ホスト＋ビルドID＋日本時間の日付＋ボット種別（metadata の出力位置が変わるため）＋パス＋クエリ。デプロイと日付変更で自動的に切り替わる
+  - 保存期間は1時間。「みんなの装備」の集計など、デプロイを伴わない更新は最大1時間遅れて反映される
+  - 言語 Cookie（`NEXT_LOCALE`）は保存せず、返すときに訪問者ごとに付ける。末尾まで届いていない HTML は保存しない
+  - 応答ヘッダー `x-html-cache: HIT / MISS` で動作を確認できる（対象外なら付かない）
+- `scripts/worker-entry-guard.js` / `cf-prepare.js`: `worker.js` の途中に差し込む方式から、全体を包む方式へ変更
+- **注意**: サーバー側で Cookie やログイン状態を読むページを追加する場合は、`htmlCacheKey` の対象から外すこと
+- キャッシュは Cloudflare の拠点ごとに別。初回・期限切れ・対象外の描画は従来どおり上限を超えうる
+- テスト: `scripts/worker-html-cache.test.js`（`pnpm run test:tools` に追加）

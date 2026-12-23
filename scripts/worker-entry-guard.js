@@ -4,6 +4,7 @@
  * SSR 1回で無料プランの CPU 上限（10ms）を超えるため、描画が不要なリクエストは
  * Next.js のハンドラを読み込む前に返す（2026-12 調査）。
  */
+const { HTML_CACHE_FUNCTIONS } = require('./worker-html-cache');
 
 /**
  * 描画せずに返せるリクエストなら Response を、通常処理に回すなら null を返す。
@@ -61,25 +62,36 @@ const ASSETS_CHECK = `
         }
 `;
 
-const INSERTION_POINT = '        return runWithCloudflareRequestContext(request, env, ctx, async () => {';
+const INSERTION_POINT = 'export default {';
 
-/** OpenNext が生成した worker.js に、入口の前処理と静的アセット配信を注入する */
-function patchWorkerCode(workerCode) {
+/**
+ * OpenNext が生成した worker.js を、入口の前処理・静的アセット配信・HTMLキャッシュで包む。
+ * options: { buildId, botPattern }
+ */
+function patchWorkerCode(workerCode, { buildId, botPattern }) {
   if (!workerCode.includes(INSERTION_POINT)) {
     throw new Error('Could not find injection point in worker.js');
   }
-  const guardCall = `
+  // デプロイごとに変わる値が無いと、デプロイ後も古いHTMLを返し続ける
+  if (!buildId) {
+    throw new Error('build ID is required for the HTML cache key');
+  }
+  // 置換文字列中の `$` が特殊扱いされないよう、関数で渡す
+  const inner = workerCode.replace(INSERTION_POINT, () => 'const _openNextWorker = {');
+  return `${inner}
+const _htmlCacheOptions = { buildId: ${JSON.stringify(buildId)}, botPattern: ${botPattern} };
+export default {
+    async fetch(request, env, ctx) {
         const _guarded = guardRequest(request);
         if (_guarded) {
             return _guarded;
         }
+${ASSETS_CHECK}
+        return withHtmlCache(request, ctx, _htmlCacheOptions, () => _openNextWorker.fetch(request, env, ctx));
+    },
+};
+${[guardRequest, ...HTML_CACHE_FUNCTIONS].join('\n')}
 `;
-  // 置換文字列中の `$` が特殊扱いされないよう、関数で渡す
-  const patched = workerCode.replace(
-    INSERTION_POINT,
-    () => `${guardCall}${ASSETS_CHECK}\n${INSERTION_POINT}`,
-  );
-  return `${patched}\n${guardRequest.toString()}\n`;
 }
 
-module.exports = { guardRequest, patchWorkerCode, INSERTION_POINT };
+module.exports = { guardRequest, patchWorkerCode };

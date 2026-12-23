@@ -5,12 +5,14 @@
  * OpenNext は Windows でworker.jsをassets/_worker.jsに配置しないため手動で行う。
  * また Cloudflare Pages の advanced mode (_worker.js) では全リクエストが Worker 経由になるため、
  * /_next/static/ などの静的アセットを env.ASSETS 経由で配信するよう worker.js を修正する。
- * 描画が不要なリクエスト（pages.dev の転送・脆弱性スキャン）の処理も合わせて注入する。
+ * 描画が不要なリクエスト（pages.dev の転送・脆弱性スキャン）の処理と、
+ * 描画済みHTMLのキャッシュも合わせて注入する。
  */
 
 const fs = require('fs');
 const path = require('path');
 const { patchWorkerCode } = require('./worker-entry-guard');
+const { HTML_LIMITED_BOT_UA_RE } = require('./worker-html-cache');
 
 const openNextDir = path.join(__dirname, '..', '.open-next');
 const assetsDir = path.join(openNextDir, 'assets');
@@ -34,7 +36,12 @@ function copyDir(src, dst) {
 console.log('Copying assets to .open-next root...');
 copyDir(assetsDir, openNextDir);
 
-// worker.js に入口の前処理と静的アセット配信を注入して _worker.js に保存
+// worker.js に入口の前処理・静的アセット配信・HTMLキャッシュを注入して _worker.js に保存
 console.log('Patching worker.js...');
-fs.writeFileSync(workerDst, patchWorkerCode(fs.readFileSync(workerSrc, 'utf-8')), 'utf-8');
+const buildId = fs.readFileSync(path.join(assetsDir, 'BUILD_ID'), 'utf-8').trim();
+const workerCode = patchWorkerCode(fs.readFileSync(workerSrc, 'utf-8'), {
+  buildId,
+  botPattern: HTML_LIMITED_BOT_UA_RE,
+});
+fs.writeFileSync(workerDst, workerCode, 'utf-8');
 console.log('Done.');

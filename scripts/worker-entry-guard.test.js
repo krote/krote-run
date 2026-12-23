@@ -1,6 +1,6 @@
 const { test, describe } = require('node:test');
 const assert = require('node:assert/strict');
-const { guardRequest, patchWorkerCode, INSERTION_POINT } = require('./worker-entry-guard');
+const { guardRequest, patchWorkerCode } = require('./worker-entry-guard');
 
 const run = (url, init) => guardRequest(new Request(url, init));
 
@@ -66,30 +66,59 @@ describe('guardRequest: 脆弱性スキャン用パスの即404', () => {
 describe('patchWorkerCode', () => {
   const worker = `export default {
     async fetch(request, env, ctx) {
-${INSERTION_POINT}
-            return new Response("ssr");
+        return runWithCloudflareRequestContext(request, env, ctx, async () => {
+            env.renders += 1;
+            return new Response("<html>ssr</html>", { headers: { "content-type": "text/html" } });
         });
     },
 };
 function runWithCloudflareRequestContext(request, env, ctx, fn) { return fn(); }
 `;
+  const OPTIONS = { buildId: 'build1', botPattern: /Twitterbot/i };
   const load = async (code) =>
     (await import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`)).default;
 
   test('生成したWorkerで転送・404・アセット配信・SSRがこの順に働く', async () => {
-    const mod = await load(patchWorkerCode(worker));
+    const mod = await load(patchWorkerCode(worker, OPTIONS));
     const calls = [];
-    const env = { ASSETS: { fetch: async (r) => { calls.push(new URL(r.url).pathname); return new Response('asset'); } } };
-    const get = (url) => mod.fetch(new Request(url), env, {});
+    const env = {
+      renders: 0,
+      ASSETS: { fetch: async (r) => { calls.push(new URL(r.url).pathname); return new Response('asset'); } },
+    };
+    const get = (url) => mod.fetch(new Request(url), env, { waitUntil() {} });
 
     assert.equal((await get('https://krote-run.pages.dev/og-default.png')).status, 301);
     assert.equal((await get('https://hashiru.run/.env')).status, 404);
     assert.deepEqual(calls, []);
     assert.equal(await (await get('https://hashiru.run/og-default.png')).text(), 'asset');
-    assert.equal(await (await get('https://hashiru.run/ja')).text(), 'ssr');
+    assert.equal(await (await get('https://hashiru.run/ja/mypage')).text(), '<html>ssr</html>');
+  });
+
+  test('生成したWorkerで2回目のHTMLはキャッシュから返る', async (t) => {
+    const store = new Map();
+    const original = globalThis.caches;
+    t.after(() => { globalThis.caches = original; });
+    globalThis.caches = { default: {
+      match: async (k) => store.get(k)?.clone(),
+      put: async (k, r) => { store.set(k, new Response(await r.arrayBuffer(), r)); },
+    } };
+    const mod = await load(patchWorkerCode(worker, OPTIONS));
+    const env = { renders: 0 };
+    const pending = [];
+    for (let i = 0; i < 2; i += 1) {
+      const res = await mod.fetch(new Request('https://hashiru.run/ja'), env, { waitUntil: (p) => pending.push(p) });
+      assert.equal(await res.text(), '<html>ssr</html>');
+      await Promise.all(pending);
+    }
+    assert.equal(env.renders, 1);
+    assert.ok([...store.keys()][0].includes('build1'));
   });
 
   test('注入箇所が見つからなければ例外を投げる', () => {
-    assert.throws(() => patchWorkerCode('export default {}'), /injection point/);
+    assert.throws(() => patchWorkerCode('const x = {}', OPTIONS), /injection point/);
+  });
+
+  test('ビルドIDが無ければ例外を投げる（デプロイ後も古いHTMLを返し続けるため）', () => {
+    assert.throws(() => patchWorkerCode(worker, { ...OPTIONS, buildId: '' }), /build ID/);
   });
 });

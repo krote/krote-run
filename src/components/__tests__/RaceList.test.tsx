@@ -120,7 +120,7 @@ describe('RaceList - フィルタ操作', () => {
     render(<RaceList {...baseProps} races={makeRaces()} />);
     const input = screen.getByPlaceholderText('大会名で検索…');
     await user.type(input, '受付中');
-    expect(screen.getByText('1件の大会')).toBeInTheDocument();
+    expect(await screen.findByText('1件の大会')).toBeInTheDocument();
     expect(screen.getByText('受付中大会')).toBeInTheDocument();
     expect(screen.queryByText('受付前大会')).not.toBeInTheDocument();
   });
@@ -129,7 +129,7 @@ describe('RaceList - フィルタ操作', () => {
     render(<RaceList {...baseProps} races={makeRaces()} />);
     const input = screen.getByPlaceholderText('大会名で検索…');
     await user.type(input, 'xxxxxnotfound');
-    expect(screen.getByText('条件に合う大会が見つかりませんでした')).toBeInTheDocument();
+    expect(await screen.findByText('条件に合う大会が見つかりませんでした')).toBeInTheDocument();
   });
 });
 
@@ -251,5 +251,54 @@ describe('RaceList - 絞り込み欄のスクロール', () => {
     expect(scroller).toContainElement(screen.getByPlaceholderText('大会名で検索…'));
     expect(scroller).toHaveClass('lg:sticky', 'lg:overflow-y-auto');
     expect(scroller.className).toMatch(/lg:max-h-\[calc\(100dvh-/);
+  });
+});
+
+describe('RaceList - 検索中にカードを動かさない', () => {
+  it('検索語だけのときは、PC幅で「適用中の条件」を出さない', () => {
+    render(<RaceList {...baseProps} races={makeRaces()} initialFilter={{ ...defaultFilter(), searchText: '受付中' }} />);
+    // 狭い幅では検索欄が折りたたまれて検索語が見えないため、要素は残す
+    expect(screen.getByRole('group', { name: '適用中の条件' })).toHaveClass('lg:hidden');
+    expect(screen.getByRole('button', { name: 'clear' })).toBeInTheDocument();
+  });
+
+  it('ほかの条件があれば、PC幅では検索語だけを除いて出す', () => {
+    render(<RaceList {...baseProps} races={makeRaces()} initialFilter={{ ...defaultFilter(), searchText: '受付中', month: 10 }} />);
+    expect(screen.getByRole('group', { name: '適用中の条件' })).not.toHaveClass('lg:hidden');
+    expect(screen.getByRole('button', { name: '「受付中」を外す' })).toHaveClass('lg:hidden');
+    expect(screen.getByRole('button', { name: '10月を外す' })).not.toHaveClass('lg:hidden');
+  });
+});
+
+describe('RaceList - 絞り込み後のスクロール位置', () => {
+  const scrollIntoView = vi.fn();
+  const placeResultsAt = (top: number) =>
+    vi.spyOn(screen.getByTestId('race-results'), 'getBoundingClientRect').mockReturnValue({ top } as DOMRect);
+
+  beforeEach(() => {
+    scrollIntoView.mockClear();
+    vi.spyOn(Element.prototype, 'scrollIntoView').mockImplementation(scrollIntoView);
+  });
+  afterEach(() => { vi.restoreAllMocks(); });
+
+  it('一覧の先頭より下にいれば先頭へ戻す', async () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    placeResultsAt(-1500);
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '受付中{Enter}');
+    expect(scrollIntoView).toHaveBeenCalledTimes(1);
+  });
+
+  it('一覧の先頭が見えていれば動かさない', async () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    placeResultsAt(243);
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '受付中{Enter}');
+    expect(scrollIntoView).not.toHaveBeenCalled();
+  });
+
+  it('開いた直後と表示形式の切り替えでは動かさない', async () => {
+    render(<RaceList {...baseProps} races={makeRaces()} />);
+    placeResultsAt(-1500);
+    await user.click(screen.getByText('体験で探す'));
+    expect(scrollIntoView).not.toHaveBeenCalled();
   });
 });

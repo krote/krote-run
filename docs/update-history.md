@@ -2275,3 +2275,10 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 - **注意**: サーバー側で Cookie やログイン状態を読むページを追加する場合は、`htmlCacheKey` の対象から外すこと
 - キャッシュは Cloudflare の拠点ごとに別。初回・期限切れ・対象外の描画は従来どおり上限を超えうる
 - テスト: `scripts/worker-html-cache.test.js`（`pnpm run test:tools` に追加）
+
+## 2026-12-27 Workers の CPU 制限超過対策の効果測定と、ボットの拒否（robots.txt）
+
+- 効果測定（#252・#253）: 本番の CPU 超過は1日あたり約219件（12/17〜12/23）から約67件（12/24〜12/27、3.5日分）に減少。主要ページは2回目以降 `x-html-cache: HIT`
+- 残った超過は 12/24・12/26 の早朝に集中し、503 の約97%が SERankingBacklinksBot と ShapBot 宛て。大会詳細を1ページずつ巡回するため、キャッシュが効かず毎回描画になる
+- `src/app/robots.ts`: 上の2つのボットにサイト全体の巡回を禁止。Google・Bing は対象外
+- robots.txt に従わない場合は、`scripts/worker-entry-guard.js` で描画前に 403 を返す対応を検討する

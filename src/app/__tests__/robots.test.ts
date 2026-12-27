@@ -25,6 +25,11 @@ describe('robots()', () => {
     expect(disallow).not.toContain('/ja/calendar');
   });
 
+  it('CPU超過の主因になったボットはサイト全体を禁止する', () => {
+    const blocked = rules.filter((r) => [r.disallow].flat().includes('/')).flatMap((r) => r.userAgent);
+    expect(blocked).toEqual(['SERankingBacklinksBot', 'ShapBot']);
+  });
+
   it('本番ドメインのサイトマップを示す', () => {
     expect(result.sitemap).toBe('https://hashiru.run/sitemap.xml');
   });

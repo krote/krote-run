@@ -1,0 +1,245 @@
+{
+  "id": "yaizu-minato-marathon-2027",
+  "name_ja": "焼津みなとマラソン",
+  "name_en": "Yaizu Minato Marathon",
+  "full_name_ja": "第42回焼津みなとマラソン",
+  "full_name_en": "42nd Yaizu Minato Marathon",
+  "edition": 42,
+  "date": "2027-04-04",
+  "prefecture": "22",
+  "city_ja": "焼津市",
+  "city_en": "Yaizu City",
+  "description_ja": "全国有数の水揚げ量を誇る焼津漁港新港を発着会場とし、市街地や海岸周辺に設定されたフラットなコースを走るハーフマラソン（陸連公認コース）。ラスト380mの直線は、遠くに富士山を眺めながらフィニッシュラインを目指す。参加賞に地元特産品があるほか、焼津の水産を代表するカツオが飛び賞で10人に3人当たる抽選あり。郷土食「黒はんぺん」の無料試食サービスあり。記念に持ち帰れる、アスリートビブス（計測チップ一体型）、オリジナルランナップ（ゼッケン留）を使用。",
+  "description_en": "A JAAF-certified half marathon starting and finishing at Yaizu's new fishing port, one of Japan's top catch-volume ports. The final 380m straight offers a distant view of Mt. Fuji. Local specialties are given as participation gifts, with a lottery awarding bonito (katsuo) to 3 in 10 finishers.",
+  "official_url": "https://www.yaizuminato-marathon.jp/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 7000,
+  "entry_start_date": "2026-11-01",
+  "entry_end_date": "2027-01-19",
+  "entry_closed": false,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "アスリートビブス（計測チップ一体型）とオリジナルランナップ（ゼッケン留）は3月中旬に郵送。当日は種目別の時間帯に会場で参加賞を引換え（ハーフは9:10〜9:45）。",
+  "reception_note_en": "Bibs (with integrated timing chip) and original bib clips are mailed in mid-March. Participation gifts are handed out at the venue on race day by category (half marathon: 9:10-9:45).",
+  "tags": [
+    "日本陸連公認",
+    "海沿い",
+    "景色が良い"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [
+      "JAAF"
+    ],
+    "highlights_ja": "焼津漁港新港、けやき通り、臨港道路（オーシャンロード）、富士山の眺望",
+    "highlights_en": "Yaizu new fishing port, Keyaki-dori, Oceanroad coastal road, views of Mt. Fuji",
+    "notes_ja": "コースは焼津漁港新港→けやき通り→県道上青島焼津線→市立豊田小学校（折返し）を経て、航空自衛隊静浜基地や藤守地区を通り、臨港道路（オーシャンロード）で帰着する。8.6kmの部の関門は5.7km（9:45）と6.9km（9:52）。",
+    "notes_en": "The course runs from Yaizu New Fishing Port along Keyaki-dori to a turnaround at Toyoda Elementary School, then passes JASDF Shizuhama Air Base and the Fujimori area before returning along the Ocean Road. 8.6km cutoffs: 5.7km (9:45) and 6.9km (9:52)."
+  },
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 130,
+      "start_time": "10:25",
+      "capacity": 2700,
+      "entry_fee": 7000,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "一般7,000円、高校生4,000円",
+      "description_en": "General ¥7,000; ¥4,000 for high school students",
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 8.6,
+      "time_limit_minutes": 60,
+      "start_time": "09:05",
+      "capacity": 2650,
+      "entry_fee": 7000,
+      "entry_fee_u25": null,
+      "name_ja": "8.6kmの部",
+      "name_en": "8.6km",
+      "description_ja": "一般7,000円、高校生4,000円",
+      "description_en": "General ¥7,000; ¥4,000 for high school students",
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 3.2,
+      "time_limit_minutes": 30,
+      "start_time": "09:30",
+      "capacity": 1150,
+      "entry_fee": 5500,
+      "entry_fee_u25": null,
+      "name_ja": "3.2kmの部",
+      "name_en": "3.2km",
+      "description_ja": "一般5,500円、高校生4,000円、中学生3,000円",
+      "description_en": "General ¥5,500; ¥4,000 for high school students; ¥3,000 for middle school students",
+      "eligibility_ja": "中学生以上",
+      "eligibility_en": "Middle school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1.9,
+      "time_limit_minutes": 16,
+      "start_time": "08:55",
+      "capacity": 500,
+      "entry_fee": 3000,
+      "entry_fee_u25": null,
+      "name_ja": "1.9kmの部",
+      "name_en": "1.9km",
+      "description_ja": "小学生3,000円",
+      "description_en": "¥3,000 for elementary school students",
+      "eligibility_ja": "小学生",
+      "eligibility_en": "Elementary school students",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [
+    {
+      "distance_km": 4.1,
+      "closing_time": "10:51"
+    },
+    {
+      "distance_km": 7.8,
+      "closing_time": "11:14"
+    },
+    {
+      "distance_km": 11.1,
+      "closing_time": "11:34"
+    },
+    {
+      "distance_km": 16.1,
+      "closing_time": "12:05"
+    },
+    {
+      "distance_km": 19.2,
+      "closing_time": "12:24"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR 焼津駅",
+      "station_name_en": "Yaizu Station (JR)",
+      "station_code": "",
+      "transport_to_venue_ja": "徒歩約15分",
+      "transport_to_venue_en": "About 15 min walk",
+      "latitude": 34.872206,
+      "longitude": 138.318247,
+      "walk_minutes": 15,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "local_product",
+        "towel"
+      ],
+      "description_ja": "焼津の特産品とスポーツタオル",
+      "description_en": "Yaizu local specialties and a sports towel",
+      "image": null
+    },
+    {
+      "gift_categories": [
+        "food"
+      ],
+      "description_ja": "参加者の10人に3人、飛び賞でカツオが当たる抽選あり",
+      "description_en": "A lottery awards bonito (katsuo) to 3 in 10 participants",
+      "image": null
+    }
+  ],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（yaizuminato-marathon.jp）の第42回大会ページとRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "ふるさと納税エントリー（2026-11-01〜12-25）は終了済み",
+      "会場座標はWikipediaの焼津漁港の座標。駐車券は11/4に受付終了"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "ふるさと納税エントリー",
+      "label_en": "Hometown Tax Entry",
+      "start_date": "2026-11-01",
+      "end_date": "2026-12-25",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-04",
+      "end_date": "2027-01-19",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 1
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "焼津漁港を駆け、富士を望むフィニッシュへ",
+  "tagline_en": "Run through Yaizu's fishing port toward a Fuji-view finish",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://yaizuminato-marathon.jp/outline/",
+      "label": "開催要項"
+    },
+    {
+      "url": "https://yaizuminato-marathon.jp/feature/",
+      "label": "大会の特徴"
+    },
+    {
+      "url": "https://yaizuminato-marathon.jp/course/",
+      "label": "コース＆アクセス"
+    },
+    {
+      "url": "https://yaizuminato-marathon.jp/entry/",
+      "label": "エントリー"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "焼津漁港新港",
+  "venue_name_en": "Yaizu New Fishing Port",
+  "venue_address": "静岡県焼津市 焼津漁港新港",
+  "start_lat": 34.863056,
+  "start_lng": 138.326194
+}

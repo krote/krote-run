@@ -1,0 +1,202 @@
+{
+  "id": "gifu-seiryu-half-marathon-2027",
+  "name_ja": "ぎふ清流ハーフマラソン",
+  "name_en": "Gifu Seiryu Half Marathon",
+  "full_name_ja": "高橋尚子杯 ぎふ清流ハーフマラソン2027",
+  "full_name_en": "Naoko Takahashi Cup Gifu Seiryu Half Marathon 2027",
+  "edition": 16,
+  "date": "2027-04-25",
+  "prefecture": "21",
+  "city_ja": "岐阜市",
+  "city_en": "Gifu City",
+  "description_ja": "岐阜市出身でシドニー五輪金メダリストの高橋尚子さんが監修した、長良川沿いなど風光明媚なコースを走る日本最大級のハーフマラソン大会。コースは岐阜市の中心街から長良川沿いを走る、フラット基調のWA/AIMSおよび日本陸連の公認コース。発着会場は岐阜メモリアルセンター。マラソンゲートから出発し、ヒマラヤスタジアム岐阜（長良川競技場）にてフィニッシュする。国内外のエリートランナーも出場予定。大会前日には高橋尚子ランナーミーティング、当日には高橋尚子さんのトークショー、チャリティーオークション、無料ライブなどを予定。会場ではマラソンEXPO、楽市楽座（飲食ブース）なども開催。",
+  "description_en": "One of Japan's largest half marathons, with a course along the scenic Nagara River supervised by Sydney Olympics gold medalist Naoko Takahashi (a Gifu native). The flat course is WA/AIMS and JAAF certified, starting and finishing at Gifu Memorial Center. Elite runners from Japan and abroad are expected to compete.",
+  "official_url": "https://www.gifu-marathon.jp/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 11000,
+  "entry_start_date": "2026-10-16",
+  "entry_end_date": "2027-01-17",
+  "entry_closed": false,
+  "reception_type": "pre_day",
+  "reception_note_ja": "前日4/24（土）10:00〜20:00に岐阜メモリアルセンター・ふれ愛ドームで受付。有料（1,500円）の「アスリートビブス事前送付サービス」を選ぶと前日受付は不要。",
+  "reception_note_en": "Check-in is on the day before, Sat 4/24 10:00-20:00, at Gifu Memorial Center (Fureai Dome). It can be skipped with the paid (¥1,500) advance bib mailing service.",
+  "tags": [
+    "AIMS公認",
+    "日本陸連公認",
+    "フラットコース",
+    "大規模"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [
+      "WA",
+      "AIMS",
+      "JAAF"
+    ],
+    "highlights_ja": "長良川競技場、岐阜駅、川原町、長良川左岸・右岸堤防道路、千鳥橋、金華橋",
+    "highlights_en": "Nagara River Stadium, Gifu Station, Kawaramachi, Nagara River levee roads, Chidori Bridge, Kinka Bridge",
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 185,
+      "start_time": "09:00",
+      "capacity": 10000,
+      "entry_fee": 11000,
+      "entry_fee_u25": 6000,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "一般11,000円。WA/AIMS/日本陸連公認コース。9:00と9:10の2ウエーブでスタート。一般枠は定員に達し受付終了",
+      "description_en": "General ¥11,000. WA/AIMS/JAAF-certified course. Two wave starts (9:00 and 9:10). General entries are full and closed",
+      "eligibility_ja": "大会当日満18歳以上",
+      "eligibility_en": "18 or older on race day",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 3,
+      "time_limit_minutes": 25,
+      "start_time": "09:25",
+      "capacity": 1000,
+      "entry_fee": 3500,
+      "entry_fee_u25": null,
+      "name_ja": "3km",
+      "name_en": "3km",
+      "description_ja": "一般3,500円、中高生2,000円",
+      "description_en": "General ¥3,500; ¥2,000 for middle/high school students",
+      "eligibility_ja": "中学生以上",
+      "eligibility_en": "Middle school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [
+    {
+      "distance_km": 5.8,
+      "closing_time": "10:10"
+    },
+    {
+      "distance_km": 10.1,
+      "closing_time": "10:40"
+    },
+    {
+      "distance_km": 13.2,
+      "closing_time": "11:00"
+    },
+    {
+      "distance_km": 17.3,
+      "closing_time": "11:32"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR 岐阜駅",
+      "station_name_en": "Gifu Station (JR)",
+      "station_code": "",
+      "transport_to_venue_ja": "JR岐阜駅前バスターミナル11番乗り場から岐阜バスで約20分。大会当日はシャトルバスを運行予定",
+      "transport_to_venue_en": "About 20 min by Gifu Bus from stop 11 at the JR Gifu Station bus terminal. Shuttle buses are planned on race day",
+      "latitude": 35.409514,
+      "longitude": 136.756521,
+      "walk_minutes": null,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（gifu-marathon.jp）の2027年大会要項・エントリー・アクセス・新着情報とRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "ハーフの一般・宿泊付きプランは12/4、ハートサポートランナーと岐阜市ふるさと納税は12/21に定員到達で終了。公式は「第2期エントリーは実施しません」と告知",
+      "ハーフで残る岐阜県ふるさと納税枠（〜12/31、県外在住者）と海外枠（〜2027-02-28）は対象者が限られるため entry_periods に含めない",
+      "回数は公式の「過去の大会」が第15回（2026年）までのため第16回と推定",
+      "参加賞は公式の要項に記載なし"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "先行エントリー（ハーフ）",
+      "label_en": "Advance Entry (Half)",
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-30",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "一般エントリー（ハーフ）",
+      "label_en": "General Entry (Half)",
+      "start_date": "2026-11-06",
+      "end_date": "2027-01-17",
+      "entry_fee": 11000,
+      "category_id": null,
+      "sort_order": 1,
+      "closed_early": true
+    },
+    {
+      "label_ja": "3km エントリー",
+      "label_en": "3km Entry",
+      "start_date": "2026-11-06",
+      "end_date": "2027-01-17",
+      "entry_fee": 3500,
+      "category_id": null,
+      "sort_order": 2
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "高橋尚子さん監修、長良川を駆ける日本最大級のハーフマラソン",
+  "tagline_en": "Japan's largest half marathon along the Nagara River, supervised by Naoko Takahashi",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://www.gifu-marathon.jp/race/outline/",
+      "label": "開催概要"
+    },
+    {
+      "url": "https://www.gifu-marathon.jp/race/course/",
+      "label": "コース紹介"
+    },
+    {
+      "url": "https://www.gifu-marathon.jp/runner/entry/",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://www.gifu-marathon.jp/access/access/",
+      "label": "会場アクセス"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "岐阜メモリアルセンター（長良川競技場）",
+  "venue_name_en": "Gifu Memorial Center (Nagara River Stadium)",
+  "venue_address": "岐阜県岐阜市長良福光大野2675-28",
+  "start_lat": 35.450603,
+  "start_lng": 136.775177
+}

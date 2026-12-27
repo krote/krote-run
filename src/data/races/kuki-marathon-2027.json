@@ -1,0 +1,295 @@
+{
+  "id": "kuki-marathon-2027",
+  "name_ja": "よろこびのまち久喜マラソン",
+  "name_en": "Kuki Marathon",
+  "full_name_ja": "第12回よろこびのまち久喜マラソン大会",
+  "full_name_en": "12th Kuki Marathon",
+  "edition": 12,
+  "date": "2027-03-21",
+  "prefecture": "11",
+  "city_ja": "久喜市",
+  "city_en": "Kuki City",
+  "description_ja": "久喜市総合運動公園を発着会場とするハーフマラソン。久喜市の街並みが楽しめるJR久喜駅周辺を走り、関東最古の大社とされている「鷲宮神社」をはじめとする計4カ所で折り返す、フラット基調のコースを駆け抜ける。2人1組でタスキをつないで走る「ハーフペアリレーの部」あり。ゲストランナーは川内優輝さんなど。JR久喜駅西口と会場の間には無料シャトルバスの運行あり。",
+  "description_en": "A half marathon starting and finishing at Kuki City General Sports Park. The flat course passes JR Kuki Station and turns back at four points including Washinomiya Shrine, one of the oldest shrines in the Kanto region. A half marathon pair relay category is also offered. Guest runner Yuki Kawauchi.",
+  "official_url": "https://www.kuki-marathon.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 3700,
+  "entry_start_date": "2026-11-02",
+  "entry_end_date": "2027-01-11",
+  "entry_closed": false,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "選手受付なし。アスリートビブスと計測タグは3月上旬に郵送。",
+  "reception_note_en": "No on-site check-in. Bibs and timing tags are mailed in early March.",
+  "tags": [
+    "フラットコース",
+    "初心者おすすめ"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": "鷲宮神社、JR久喜駅周辺",
+    "highlights_en": "Washinomiya Shrine, area around JR Kuki Station",
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 180,
+      "start_time": "09:10",
+      "capacity": 2600,
+      "entry_fee": 6500,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "一般6,500円、高校生2,000円",
+      "description_en": "General ¥6,500; ¥2,000 for high school students",
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 180,
+      "start_time": "09:10",
+      "capacity": 100,
+      "entry_fee": 10000,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフペアリレー",
+      "name_en": "Half Marathon Pair Relay",
+      "description_ja": "2人1組でタスキをつないで走る。50組100人、1組10,000円。定員に達し受付終了",
+      "description_en": "Two-person relay teams. 50 teams / 100 people, ¥10,000 per team. Full; entries closed",
+      "eligibility_ja": "高校生以上、2人1組",
+      "eligibility_en": "High school age and above, teams of two",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 3,
+      "time_limit_minutes": 30,
+      "start_time": "09:30",
+      "capacity": 400,
+      "entry_fee": 3500,
+      "entry_fee_u25": null,
+      "name_ja": "3kmの部",
+      "name_en": "3km",
+      "description_ja": "一般3,500円、中学生500円",
+      "description_en": "General ¥3,500; ¥500 for middle school students",
+      "eligibility_ja": "中学生・一般（高校生と小学生以下は参加不可）",
+      "eligibility_en": "Middle school students and adults (high school and elementary students not eligible)",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1.5,
+      "time_limit_minutes": 15,
+      "start_time": "08:25",
+      "capacity": 300,
+      "entry_fee": 500,
+      "entry_fee_u25": null,
+      "name_ja": "1.5km 小学生の部",
+      "name_en": "1.5km Elementary School",
+      "description_ja": "小学3〜6年生、500円",
+      "description_en": "Grades 3-6, ¥500",
+      "eligibility_ja": "小学3〜6年生",
+      "eligibility_en": "Elementary school grades 3-6",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1.5,
+      "time_limit_minutes": 15,
+      "start_time": "08:45",
+      "capacity": 300,
+      "entry_fee": 3500,
+      "entry_fee_u25": null,
+      "name_ja": "1.5km ファミリーの部",
+      "name_en": "1.5km Family",
+      "description_ja": "2〜3名1組で3,500円、100組。定員に達し受付終了",
+      "description_en": "¥3,500 per group of 2-3, 100 groups. Full; entries closed",
+      "eligibility_ja": "未就学児（自力で走れる方）〜小学2年生とその保護者",
+      "eligibility_en": "Preschoolers (able to run on their own) to grade 2, with a guardian",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [
+    {
+      "distance_km": 4,
+      "offerings_ja": "給水",
+      "offerings_en": "Water station",
+      "is_featured": false
+    },
+    {
+      "distance_km": 8,
+      "offerings_ja": "給水",
+      "offerings_en": "Water station",
+      "is_featured": false
+    },
+    {
+      "distance_km": 13.8,
+      "offerings_ja": "給水",
+      "offerings_en": "Water station",
+      "is_featured": false
+    },
+    {
+      "distance_km": 18.3,
+      "offerings_ja": "給水",
+      "offerings_en": "Water station",
+      "is_featured": false
+    }
+  ],
+  "checkpoints": [
+    {
+      "distance_km": 9.1,
+      "closing_time": "10:23"
+    },
+    {
+      "distance_km": 13.8,
+      "closing_time": "11:03"
+    },
+    {
+      "distance_km": 18.3,
+      "closing_time": "11:43"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR・東武 久喜駅",
+      "station_name_en": "Kuki Station (JR / Tobu)",
+      "station_code": "",
+      "transport_to_venue_ja": "西口から無料シャトルバスで約10分（駅発6:20〜12:00）、または徒歩約30分",
+      "transport_to_venue_en": "About 10 min by free shuttle bus from the west exit (departures 6:20-12:00), or about 30 min on foot",
+      "latitude": 36.065747,
+      "longitude": 139.677317,
+      "walk_minutes": 30,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [
+    {
+      "type": "観光地",
+      "name_ja": "鷲宮神社",
+      "name_en": "Washinomiya Shrine",
+      "description_ja": "関東最古の大社とされる神社。コース上の折り返し地点の一つ。",
+      "description_en": "A shrine said to be one of the oldest in the Kanto region, one of the course's turnaround points.",
+      "distance_from_venue": "コース上",
+      "url": null,
+      "latitude": 36.1,
+      "longitude": 139.655
+    }
+  ],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "towel"
+      ],
+      "description_ja": "オリジナルタオル（一般：フェイスタオル、小・中学生：マフラータオル）",
+      "description_en": "Original towel (face towel for adults, scarf towel for elementary/middle school students)",
+      "image": null
+    }
+  ],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（kuki-marathon.com）の第12回大会ページとRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "ハーフペアリレー（12/1）と1.5kmファミリー（12/11）は定員到達で受付終了。ハーフは12/23時点で「定員まであと少し」",
+      "ふるさと納税エントリー（2026-11-02〜12-31）は、一般の締切より先に終わり残り日数の表示を誤らせるため entry_periods に含めない"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-02",
+      "end_date": "2027-01-11",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "ハーフペアリレー",
+      "label_en": "Half Marathon Pair Relay",
+      "start_date": "2026-11-02",
+      "end_date": "2027-01-11",
+      "entry_fee": 10000,
+      "category_id": null,
+      "sort_order": 1,
+      "closed_early": true
+    },
+    {
+      "label_ja": "1.5km ファミリーの部",
+      "label_en": "1.5km Family",
+      "start_date": "2026-11-02",
+      "end_date": "2027-01-11",
+      "entry_fee": 3500,
+      "category_id": null,
+      "sort_order": 2,
+      "closed_early": true
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "鷲宮神社を巡る、よろこびのまちのハーフマラソン",
+  "tagline_en": "A half marathon through the town of joy, past Washinomiya Shrine",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://www.kuki-marathon.com/summary/",
+      "label": "開催要項"
+    },
+    {
+      "url": "https://www.kuki-marathon.com/entry/",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://www.kuki-marathon.com/course-access/",
+      "label": "コース＆アクセス"
+    },
+    {
+      "url": "https://www.kuki-marathon.com/feature/",
+      "label": "大会の特徴"
+    },
+    {
+      "url": "https://www.kuki-marathon.com/qa-contact_/",
+      "label": "Q&A"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "久喜市総合運動公園",
+  "venue_name_en": "Kuki City General Sports Park",
+  "venue_address": "埼玉県久喜市江面1616",
+  "start_lat": 36.055683,
+  "start_lng": 139.659042
+}

@@ -1,6 +1,6 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-27T05:40:59.359Z
--- 対象ファイル数: 218 件（既存 2 件はskip）
+-- 生成日時: 2026-12-27T06:18:31.037Z
+-- 対象ファイル数: 224 件（既存 2 件はskip）
 
 -- ==================
 -- オホーツク網走マラソン (abashiri-marathon-2026)
@@ -4163,6 +4163,158 @@ INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label
   ('chiba-ichigo-marathon-2027', NULL, 'メディカルアシストランナー（医師・看護師・救急救命士対象）', 'Medical Assist Runner', '2026-10-01', '2027-02-01', 0, 1, 0);
 
 -- ==================
+-- ECHIGO COUNTRY TRAIL (echigo-country-trail-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_categories WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM aid_stations WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM checkpoints WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM access_points WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM nearby_spots WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM weather_history WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM participation_gifts WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM completion_gifts WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_entry_links WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM reception_sessions WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_results WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_gallery WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_voices WHERE race_id = 'echigo-country-trail-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'echigo-country-trail-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'echigo-country-trail-2027',
+  'ECHIGO COUNTRY TRAIL',
+  'ECHIGO COUNTRY TRAIL',
+  '2027-06-13',
+  '15',
+  '長岡市',
+  'Nagaoka City',
+  '記念すべき10回目の開催を迎える通称「エチカン」。長岡市小国町〜小千谷市を巡りながら地元の人たちと出会い、その生活や味覚に親しむ、旅のような経験のできるトレイルレース。小国町の「おぐに森林公園」を発着会場に、63kmの部では小国峠・城山を越え、小千谷市の時水・白山運動公園へ、かつて先人が歩いていた各集落をつなぐ古山道を走る。獲得標高は2,350m（63kmの部）、700m（22kmの部）。',
+  'A trail race marking its 10th anniversary, known as "Echikan." Starting and finishing at Oguni Forest Park in Nagaoka''s Oguni area, the 63km category crosses Oguni Pass and Shiroyama before reaching Ojiya City, following old mountain paths that connect settlements along the way. Cumulative elevation gain: 2,350m (63km), 700m (22km).',
+  'https://echigo-country-trail.net/',
+  NULL,
+  1,
+  1200,
+  '2026-11-01',
+  '2027-05-23',
+  0,
+  'both',
+  '63km・22kmは前日6/12（土）13:00〜16:00に受付可。当日受付は63kmが5:00〜5:45、22km・2.5kmが8:00〜10:00。',
+  'Day-before check-in for 63km and 22km: Sat 6/12, 13:00-16:00. Race-day check-in: 5:00-5:45 for 63km, 8:00-10:00 for 22km and 2.5km.',
+  '["トレイル","アップダウン多い"]',
+  NULL,
+  0,
+  0,
+  0,
+  'trail',
+  '[]',
+  '小国峠、城山、時水・白山運動公園、古山道',
+  'Oguni Pass, Shiroyama, Tokimizu/Hakusan Sports Park, old mountain paths',
+  '累積標高は63kmの部が約2,350m、22kmの部が約700m。関門は63kmの部のもの。エイドは63kmが6か所、22kmが2か所（ほかに給水所各1か所）。紙コップの用意はなく、マイカップなどの必携品あり。',
+  'Elevation gain is about 2,350m (63km) and 700m (22km). Checkpoints shown are for the 63km. There are 6 aid stations on the 63km and 2 on the 22km, plus one water station each. No paper cups are provided; a personal cup and other gear are mandatory.',
+  NULL,
+  NULL,
+  NULL,
+  '小国町から小千谷市へ、古山道をつないで走る旅',
+  'A journey along old mountain paths from Oguni to Ojiya',
+  NULL,
+  NULL,
+  NULL,
+  'おぐに森林公園',
+  'Oguni Forest Park',
+  '新潟県長岡市小国町上岩田208',
+  37.281389,
+  138.717222,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('echigo-country-trail-2027', 'ultra', 63, 690, '06:00', 500, 15000, NULL, '63kmの部', '63km', '累積標高約2,350m。当日参加は不可', 'About 2,350m elevation gain. No race-day entry', '高校生以上', 'High school age and above', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('echigo-country-trail-2027', 'other', 22, 300, '10:30', 500, 9000, NULL, '22kmの部', '22km', '累積標高約700m。当日参加は1,000円増し', 'About 700m elevation gain. Race-day entry available for an extra ¥1,000', '中学生以上', 'Middle school age and above', NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('echigo-country-trail-2027', 'other', 2.5, 0, '11:00', 200, 4000, NULL, '2.5kmの部', '2.5km', '中学生以上4,000円（11:00スタート）、小学生以下2,000円（11:02スタート）。制限時間なし。当日参加は1,000円増し', '¥4,000 for middle school age and above (11:00 start), ¥2,000 for elementary school age and under (11:02 start). No time limit. Race-day entry available for an extra ¥1,000', '3歳以上（未就学児は保護者の伴走必須）', 'Ages 3 and up (preschoolers must be accompanied by a guardian)', NULL, '[]', 2);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 11.9, '08:30');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 19.3, '09:45');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 28.8, '11:30');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 37.4, '13:00');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 49.2, '14:45');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('echigo-country-trail-2027', 54.7, '16:30');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('echigo-country-trail-2027', 'JR 小千谷駅', 'Ojiya Station (JR)', '', '大会当日の有料シャトルバス（片道4,000円、6/4締切）が5:00発、会場5:30着。路線バスは「小国車庫」下車、徒歩約20分', 'Paid race-day shuttle (¥4,000 one way, book by June 4) departs 5:00 and arrives 5:30. By local bus, get off at Oguni Shako and walk about 20 min', 37.309822, 138.813233, NULL, 1, 0);
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('echigo-country-trail-2027', 'JR 長岡駅', 'Nagaoka Station (JR)', '', '大会当日の有料シャトルバス（片道4,000円、6/4締切）が4:00発、会場5:30着。路線バスは大手口3番乗り場から「小国車庫」下車、徒歩約20分', 'Paid race-day shuttle (¥4,000 one way, book by June 4) departs 4:00 and arrives 5:30. By local bus from stop 3 at the Ote exit, get off at Oguni Shako and walk about 20 min', 37.447321, 138.854195, NULL, 0, 1);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('echigo-country-trail-2027', '["local_product"]', '地元特産品など', 'Local specialties and more', NULL, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('echigo-country-trail-2027', NULL, '一般エントリー', 'General Entry', '2026-11-01', '2027-05-23', NULL, 0, 0);
+
+-- ==================
 -- 愛媛マラソン (ehime-marathon-2026)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'ehime-marathon-2026';
@@ -5849,6 +6001,156 @@ INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label
   ('fukuoka-marathon-2026', NULL, '一般エントリー', 'General Entry', '2026-04-20', '2026-07-24', 16000, 0, 0);
 
 -- ==================
+-- 福岡小郡ハーフマラソン (fukuoka-ogori-half-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'fukuoka-ogori-half-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'fukuoka-ogori-half-marathon-2027',
+  '福岡小郡ハーフマラソン',
+  'Fukuoka Ogori Half Marathon',
+  '2027-03-14',
+  '40',
+  '小郡市',
+  'Ogori City',
+  '小郡市陸上競技場をスタート・フィニッシュする、フラットなコースを走る大会。コースの一部は篤姫や吉田松陰が歩き、西郷隆盛や坂本龍馬も通ったかもしれない「旧薩摩街道」。ハーフマラソンは日本陸連公認コースで、トラックを半周してゴールする。一般男子の表彰区分に「70歳以上の部」が新設された。今回より10kmの部を、中学生以上が参加できる5kmの部に変更。ゲストランナーはエリック・ワイナイナさん、大会アドバイザーは小鴨由水さん。会場にはおもてなしブースあり。',
+  'A flat course starting and finishing at Ogori City Athletic Stadium. Part of the course follows the old Satsuma Highway. The half marathon is a JAAF-certified course finishing with a half lap of the track. New this year: the 10km category is replaced by a 5km category open to middle schoolers and above. Guest runner Eric Wainaina.',
+  'https://fukuoka-ogori-half.com/',
+  NULL,
+  1,
+  4000,
+  '2026-11-01',
+  '2026-12-31',
+  0,
+  'none',
+  '選手受付なし。参加賞の引換えは大会当日7:30〜9:00に会場で実施。スタートブロックはビブス順ではなく、係員が表示する目標タイム順に整列。',
+  'No check-in. Participation gifts are handed out at the venue on race day (7:30-9:00). Start blocks are organized by target time, not bib number.',
+  '["日本陸連公認","フラットコース"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '["JAAF"]',
+  '旧薩摩街道、小郡市陸上競技場',
+  'Old Satsuma Highway, Ogori City Athletic Stadium',
+  '関門・制限時間はハーフのみで、いずれもスタートの号砲が基準。',
+  'Checkpoints and the time limit apply to the half marathon only and are measured from the starting gun.',
+  NULL,
+  NULL,
+  NULL,
+  '旧薩摩街道を駆ける、フラットなハーフマラソン',
+  'A flat half marathon along the old Satsuma Highway',
+  NULL,
+  NULL,
+  NULL,
+  '小郡市陸上競技場',
+  'Ogori City Athletic Stadium',
+  '福岡県小郡市大保444番地',
+  33.411121,
+  130.568878,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 'half', 21.0975, 150, '09:30', 4000, 6000, NULL, 'ハーフマラソン', 'Half Marathon', '日本陸連公認コース', 'JAAF-certified course', '18歳以上（高校生除く）', '18 or older (excluding high school students)', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', '5k', 5, 0, '10:00', 0, 3500, NULL, '5kmの部', '5km', '中学生以上が参加可能（中高生2,000円、一般3,500円）。定員なし', 'Open to middle school age and above (¥2,000 students / ¥3,500 general). No capacity limit', '中学生以上', 'Middle school age and above', NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 'other', 1.5, 0, '09:40', 0, 1000, NULL, '1.5kmの部', '1.5km', '小学生1,000円、ファミリー500円×人数。定員なし', '¥1,000 for elementary students; ¥500 per person for family entries. No capacity limit', '小学生・ファミリー', 'Elementary students / Family', NULL, '[]', 2);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 6.7, '10:25');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 11.6, '10:53');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 15.1, '11:25');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('fukuoka-ogori-half-marathon-2027', 18, '11:43');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', '西鉄 大保駅', 'Oho Station (Nishitetsu)', '', '東へ徒歩約15分', 'About 15 min walk east', 33.411839, 130.558164, 15, 1, 0);
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', '甘木鉄道 大板井駅', 'Oitai Station (Amagi Railway)', '', '北へ徒歩約25分', 'About 25 min walk north', 33.398525, 130.561014, 25, 0, 1);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', '["local_product"]', '特産品（小郡かもめんべい：明太子おせんべいと小郡の鴨のコラボ）※ハーフの部', 'Local specialty (Ogori Kamo-menbei: mentaiko rice crackers collaborated with Ogori duck) — Half marathon only', NULL, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('fukuoka-ogori-half-marathon-2027', '["towel"]', 'ハンドタオル（5km・1.5kmの部）', 'Hand towel (5km / 1.5km categories)', NULL, 1);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('fukuoka-ogori-half-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-01', '2026-12-31', NULL, 0, 0);
+
+-- ==================
 -- がまごおりベイサイドトレイル (gamagori-bayside-trail-2027)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'gamagori-bayside-trail-2027';
@@ -5997,6 +6299,152 @@ INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label
   ('gamagori-bayside-trail-2027', NULL, '一般エントリー', 'General Entry', '2026-10-25', '2027-01-04', NULL, 0, 0);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
   ('gamagori-bayside-trail-2027', NULL, NULL, '五井山からのパノラマ', 'Panorama from Mt. Goi', NULL, NULL, 0);
+
+-- ==================
+-- ぎふ清流ハーフマラソン (gifu-seiryu-half-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'gifu-seiryu-half-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'gifu-seiryu-half-marathon-2027',
+  'ぎふ清流ハーフマラソン',
+  'Gifu Seiryu Half Marathon',
+  '2027-04-25',
+  '21',
+  '岐阜市',
+  'Gifu City',
+  '岐阜市出身でシドニー五輪金メダリストの高橋尚子さんが監修した、長良川沿いなど風光明媚なコースを走る日本最大級のハーフマラソン大会。コースは岐阜市の中心街から長良川沿いを走る、フラット基調のWA/AIMSおよび日本陸連の公認コース。発着会場は岐阜メモリアルセンター。マラソンゲートから出発し、ヒマラヤスタジアム岐阜（長良川競技場）にてフィニッシュする。国内外のエリートランナーも出場予定。大会前日には高橋尚子ランナーミーティング、当日には高橋尚子さんのトークショー、チャリティーオークション、無料ライブなどを予定。会場ではマラソンEXPO、楽市楽座（飲食ブース）なども開催。',
+  'One of Japan''s largest half marathons, with a course along the scenic Nagara River supervised by Sydney Olympics gold medalist Naoko Takahashi (a Gifu native). The flat course is WA/AIMS and JAAF certified, starting and finishing at Gifu Memorial Center. Elite runners from Japan and abroad are expected to compete.',
+  'https://www.gifu-marathon.jp/',
+  NULL,
+  1,
+  11000,
+  '2026-10-16',
+  '2027-01-17',
+  0,
+  'pre_day',
+  '前日4/24（土）10:00〜20:00に岐阜メモリアルセンター・ふれ愛ドームで受付。有料（1,500円）の「アスリートビブス事前送付サービス」を選ぶと前日受付は不要。',
+  'Check-in is on the day before, Sat 4/24 10:00-20:00, at Gifu Memorial Center (Fureai Dome). It can be skipped with the paid (¥1,500) advance bib mailing service.',
+  '["AIMS公認","日本陸連公認","フラットコース","大規模"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '["WA","AIMS","JAAF"]',
+  '長良川競技場、岐阜駅、川原町、長良川左岸・右岸堤防道路、千鳥橋、金華橋',
+  'Nagara River Stadium, Gifu Station, Kawaramachi, Nagara River levee roads, Chidori Bridge, Kinka Bridge',
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  '高橋尚子さん監修、長良川を駆ける日本最大級のハーフマラソン',
+  'Japan''s largest half marathon along the Nagara River, supervised by Naoko Takahashi',
+  NULL,
+  NULL,
+  NULL,
+  '岐阜メモリアルセンター（長良川競技場）',
+  'Gifu Memorial Center (Nagara River Stadium)',
+  '岐阜県岐阜市長良福光大野2675-28',
+  35.450603,
+  136.775177,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('gifu-seiryu-half-marathon-2027', 'half', 21.0975, 185, '09:00', 10000, 11000, 6000, 'ハーフマラソン', 'Half Marathon', '一般11,000円。WA/AIMS/日本陸連公認コース。9:00と9:10の2ウエーブでスタート。一般枠は定員に達し受付終了', 'General ¥11,000. WA/AIMS/JAAF-certified course. Two wave starts (9:00 and 9:10). General entries are full and closed', '大会当日満18歳以上', '18 or older on race day', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('gifu-seiryu-half-marathon-2027', 'other', 3, 25, '09:25', 1000, 3500, NULL, '3km', '3km', '一般3,500円、中高生2,000円', 'General ¥3,500; ¥2,000 for middle/high school students', '中学生以上', 'Middle school age and above', NULL, '[]', 1);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('gifu-seiryu-half-marathon-2027', 5.8, '10:10');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('gifu-seiryu-half-marathon-2027', 10.1, '10:40');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('gifu-seiryu-half-marathon-2027', 13.2, '11:00');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('gifu-seiryu-half-marathon-2027', 17.3, '11:32');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('gifu-seiryu-half-marathon-2027', 'JR 岐阜駅', 'Gifu Station (JR)', '', 'JR岐阜駅前バスターミナル11番乗り場から岐阜バスで約20分。大会当日はシャトルバスを運行予定', 'About 20 min by Gifu Bus from stop 11 at the JR Gifu Station bus terminal. Shuttle buses are planned on race day', 35.409514, 136.756521, NULL, 1, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('gifu-seiryu-half-marathon-2027', NULL, '先行エントリー（ハーフ）', 'Advance Entry (Half)', '2026-10-16', '2026-10-30', NULL, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('gifu-seiryu-half-marathon-2027', NULL, '一般エントリー（ハーフ）', 'General Entry (Half)', '2026-11-06', '2027-01-17', 11000, 1, 1);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('gifu-seiryu-half-marathon-2027', NULL, '3km エントリー', '3km Entry', '2026-11-06', '2027-01-17', 3500, 2, 0);
 
 -- ==================
 -- ぐんまマラソン (gunma-marathon-2026)
@@ -14688,6 +15136,168 @@ INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label
   ('koto-seaside-marathon-2026', NULL, '一般エントリー', 'General Entry', '2026-08-14', '2026-08-31', NULL, 0, 0);
 
 -- ==================
+-- よろこびのまち久喜マラソン (kuki-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'kuki-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'kuki-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'kuki-marathon-2027',
+  'よろこびのまち久喜マラソン',
+  'Kuki Marathon',
+  '2027-03-21',
+  '11',
+  '久喜市',
+  'Kuki City',
+  '久喜市総合運動公園を発着会場とするハーフマラソン。久喜市の街並みが楽しめるJR久喜駅周辺を走り、関東最古の大社とされている「鷲宮神社」をはじめとする計4カ所で折り返す、フラット基調のコースを駆け抜ける。2人1組でタスキをつないで走る「ハーフペアリレーの部」あり。ゲストランナーは川内優輝さんなど。JR久喜駅西口と会場の間には無料シャトルバスの運行あり。',
+  'A half marathon starting and finishing at Kuki City General Sports Park. The flat course passes JR Kuki Station and turns back at four points including Washinomiya Shrine, one of the oldest shrines in the Kanto region. A half marathon pair relay category is also offered. Guest runner Yuki Kawauchi.',
+  'https://www.kuki-marathon.com/',
+  NULL,
+  1,
+  3700,
+  '2026-11-02',
+  '2027-01-11',
+  0,
+  'pre_mail',
+  '選手受付なし。アスリートビブスと計測タグは3月上旬に郵送。',
+  'No on-site check-in. Bibs and timing tags are mailed in early March.',
+  '["フラットコース","初心者おすすめ"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '[]',
+  '鷲宮神社、JR久喜駅周辺',
+  'Washinomiya Shrine, area around JR Kuki Station',
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  '鷲宮神社を巡る、よろこびのまちのハーフマラソン',
+  'A half marathon through the town of joy, past Washinomiya Shrine',
+  NULL,
+  NULL,
+  NULL,
+  '久喜市総合運動公園',
+  'Kuki City General Sports Park',
+  '埼玉県久喜市江面1616',
+  36.055683,
+  139.659042,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('kuki-marathon-2027', 'half', 21.0975, 180, '09:10', 2600, 6500, NULL, 'ハーフマラソン', 'Half Marathon', '一般6,500円、高校生2,000円', 'General ¥6,500; ¥2,000 for high school students', '高校生以上', 'High school age and above', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('kuki-marathon-2027', 'other', 21.0975, 180, '09:10', 100, 10000, NULL, 'ハーフペアリレー', 'Half Marathon Pair Relay', '2人1組でタスキをつないで走る。50組100人、1組10,000円。定員に達し受付終了', 'Two-person relay teams. 50 teams / 100 people, ¥10,000 per team. Full; entries closed', '高校生以上、2人1組', 'High school age and above, teams of two', NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('kuki-marathon-2027', 'other', 3, 30, '09:30', 400, 3500, NULL, '3kmの部', '3km', '一般3,500円、中学生500円', 'General ¥3,500; ¥500 for middle school students', '中学生・一般（高校生と小学生以下は参加不可）', 'Middle school students and adults (high school and elementary students not eligible)', NULL, '[]', 2);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('kuki-marathon-2027', 'other', 1.5, 15, '08:25', 300, 500, NULL, '1.5km 小学生の部', '1.5km Elementary School', '小学3〜6年生、500円', 'Grades 3-6, ¥500', '小学3〜6年生', 'Elementary school grades 3-6', NULL, '[]', 3);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('kuki-marathon-2027', 'other', 1.5, 15, '08:45', 300, 3500, NULL, '1.5km ファミリーの部', '1.5km Family', '2〜3名1組で3,500円、100組。定員に達し受付終了', '¥3,500 per group of 2-3, 100 groups. Full; entries closed', '未就学児（自力で走れる方）〜小学2年生とその保護者', 'Preschoolers (able to run on their own) to grade 2, with a guardian', NULL, '[]', 4);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kuki-marathon-2027', 4, '給水', 'Water station', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kuki-marathon-2027', 8, '給水', 'Water station', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kuki-marathon-2027', 13.8, '給水', 'Water station', 0);
+INSERT OR REPLACE INTO aid_stations (race_id, distance_km, offerings_ja, offerings_en, is_featured) VALUES
+  ('kuki-marathon-2027', 18.3, '給水', 'Water station', 0);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kuki-marathon-2027', 9.1, '10:23');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kuki-marathon-2027', 13.8, '11:03');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('kuki-marathon-2027', 18.3, '11:43');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('kuki-marathon-2027', 'JR・東武 久喜駅', 'Kuki Station (JR / Tobu)', '', '西口から無料シャトルバスで約10分（駅発6:20〜12:00）、または徒歩約30分', 'About 10 min by free shuttle bus from the west exit (departures 6:20-12:00), or about 30 min on foot', 36.065747, 139.677317, 30, 1, 0);
+INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
+  ('kuki-marathon-2027', '観光地', '鷲宮神社', 'Washinomiya Shrine', '関東最古の大社とされる神社。コース上の折り返し地点の一つ。', 'A shrine said to be one of the oldest in the Kanto region, one of the course''s turnaround points.', 'コース上', NULL, 36.1, 139.655);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('kuki-marathon-2027', '["towel"]', 'オリジナルタオル（一般：フェイスタオル、小・中学生：マフラータオル）', 'Original towel (face towel for adults, scarf towel for elementary/middle school students)', NULL, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('kuki-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-02', '2027-01-11', NULL, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('kuki-marathon-2027', NULL, 'ハーフペアリレー', 'Half Marathon Pair Relay', '2026-11-02', '2027-01-11', 10000, 1, 1);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('kuki-marathon-2027', NULL, '1.5km ファミリーの部', '1.5km Family', '2026-11-02', '2027-01-11', 3500, 2, 1);
+
+-- ==================
 -- 熊本城マラソン (kumamoto-castle-marathon-2026)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'kumamoto-castle-marathon-2026';
@@ -16358,6 +16968,150 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
   ('mtfuji-climb-run-2026', '["goods"]', 'オリジナルソフトカップ', 'Original Soft Cup', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('mtfuji-climb-run-2026', NULL, '一般エントリー', 'General Entry', '2026-04-24', '2026-07-31', 15000, 0, 0);
+
+-- ==================
+-- Mt.FUJI100 (mtfuji100-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_categories WHERE race_id = 'mtfuji100-2027';
+DELETE FROM aid_stations WHERE race_id = 'mtfuji100-2027';
+DELETE FROM checkpoints WHERE race_id = 'mtfuji100-2027';
+DELETE FROM access_points WHERE race_id = 'mtfuji100-2027';
+DELETE FROM nearby_spots WHERE race_id = 'mtfuji100-2027';
+DELETE FROM weather_history WHERE race_id = 'mtfuji100-2027';
+DELETE FROM participation_gifts WHERE race_id = 'mtfuji100-2027';
+DELETE FROM completion_gifts WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_entry_links WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'mtfuji100-2027';
+DELETE FROM reception_sessions WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_results WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_gallery WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_voices WHERE race_id = 'mtfuji100-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'mtfuji100-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'mtfuji100-2027',
+  'Mt.FUJI100',
+  'Mt.FUJI100',
+  '2027-04-23',
+  '19',
+  '富士吉田市',
+  'Fuji-Yoshida City',
+  '国内外のトップ選手も参加する日本最大の100マイルトレイルレース。FUJI100miの部は富士山こどもの国をスタートし、富士山の山麓・登山道・歩道・林道など総距離100マイルに及ぶコースを経て、富士北麓公園 富士山GXスタジアムにフィニッシュする。KAI70k、ASUMI40kの部は富士北麓公園をスタートして同地点にフィニッシュする、山梨県内を走るコース。参加賞はTHE NORTH FACE Tシャツ。フィニッシュ会場ではEXPOやおもてなしブースが楽しめる。累積標高は＋6,463m（FUJI100mi）、+2,917m（KAI70k）、+1,481m（ASUMI40k）。',
+  'Japan''s largest 100-mile trail race, attracting top domestic and international runners. FUJI100mi starts at Fuji-san Children''s Land and finishes at Fuji Hokuroku Park''s Fuji-san GX Stadium via roughly 100 miles of mountain trails, paths and forest roads around Mt. Fuji. KAI70k and ASUMI40k start and finish at Fuji Hokuroku Park within Yamanashi Prefecture. Participation gift: THE NORTH FACE t-shirt.',
+  'https://mtfuji100.com/',
+  NULL,
+  1,
+  4300,
+  '2026-10-19',
+  '2027-02-28',
+  0,
+  'both',
+  '富士北麓公園で受付。FUJI100miは4/23（金）8:00〜14:00、KAI70kは4/23 8:00〜18:00と4/24 8:00〜13:30、ASUMI40kは4/23 8:00〜18:00と4/24 8:00〜11:30、SAKUYAは4/25（日）8:00〜8:45。',
+  'Check-in at Fuji Hokuroku Park. FUJI100mi: Fri 4/23 8:00-14:00. KAI70k: 4/23 8:00-18:00 and 4/24 8:00-13:30. ASUMI40k: 4/23 8:00-18:00 and 4/24 8:00-11:30. SAKUYA: Sun 4/25 8:00-8:45.',
+  '["トレイル","ウルトラマラソン","富士山","景色が良い"]',
+  NULL,
+  0,
+  0,
+  0,
+  'trail',
+  '[]',
+  '富士山こどもの国、富士山麓の登山道・歩道・林道、富士北麓公園',
+  'Fuji-san Children''s Land, mountain trails and forest roads around Mt. Fuji, Fuji Hokuroku Park',
+  '累積標高（上り）：FUJI100mi +6,463m、KAI70k +2,917m、ASUMI40k +1,481m。今大会からFUJI100miでポールの使用を試験的に認める（F5以降、一部区間は禁止）',
+  'Cumulative elevation gain: FUJI100mi +6,463m, KAI70k +2,917m, ASUMI40k +1,481m. Poles are allowed on a trial basis in FUJI100mi from F5 onward, with some restricted sections',
+  NULL,
+  NULL,
+  NULL,
+  '富士山麓を駆ける、日本最大の100マイルトレイルレース',
+  'Japan''s largest 100-mile trail race around the foot of Mt. Fuji',
+  NULL,
+  NULL,
+  NULL,
+  '富士北麓公園 富士山GXスタジアム',
+  'Fuji Hokuroku Park Fuji-san GX Stadium',
+  '山梨県富士吉田市上吉田立石5000',
+  35.454114,
+  138.768019,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('mtfuji100-2027', 'ultra', 165.3, 2730, '17:00', 2000, 50000, NULL, 'FUJI100mi', 'FUJI100mi', '4/23（金）17:00・17:15・17:30の3ウェーブでスタート、4/25（日）14:30最終関門。累積標高+6,463m。寄付エントリー105,000円。一般・寄付エントリーは終了', 'Three wave starts on Fri 4/23 (17:00, 17:15, 17:30), final cutoff Sun 4/25 14:30. Elevation gain +6,463m. Donation entry ¥105,000. General and donation entries are closed', NULL, NULL, NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('mtfuji100-2027', 'ultra', 67.9, 1260, '14:00', 1000, 30000, NULL, 'KAI70k', 'KAI70k', '4/24（土）14:00スタート、4/25（日）11:00最終関門。累積標高+2,917m。寄付エントリー81,000円。エントリーは終了', 'Starts Sat 4/24 14:00, final cutoff Sun 4/25 11:00. Elevation gain +2,917m. Donation entry ¥81,000. Entries are closed', NULL, NULL, NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('mtfuji100-2027', 'other', 38.5, 570, '12:00', 1000, 22000, NULL, 'ASUMI40k', 'ASUMI40k', '4/24（土）12:00スタート、21:30最終関門。累積標高+1,481m。寄付エントリー60,000円。エントリーは終了', 'Starts Sat 4/24 12:00, final cutoff 21:30. Elevation gain +1,481m. Donation entry ¥60,000. Entries are closed', NULL, NULL, NULL, '[]', 2);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('mtfuji100-2027', 'other', 8.6, 180, '09:00', 300, 5500, NULL, 'SAKUYA（8.6km / U-20 5.7km）', 'SAKUYA (8.6km / U-20 5.7km)', '4/25（日）開催。8.6kmは9:00スタート・5,500円、U-20 5.7kmは9:15スタート・3,300円。2種目合計300名の先着順', 'Held Sun 4/25. 8.6km starts 9:00 (¥5,500); U-20 5.7km starts 9:15 (¥3,300). First come, first served, 300 places in total', '中学生以上（U-20は20歳未満）', 'Middle school age and above (U-20: under 20)', NULL, '[]', 3);
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('mtfuji100-2027', '富士急行線 富士山駅', 'Fujisan Station (Fujikyu Railway)', '', '大会循環バス（1日券2,200円〜、1/29販売開始予定）で富士北麓公園へ', 'Race loop bus to Fuji Hokuroku Park (1-day pass from ¥2,200; sales planned from Jan 29)', 35.483536, 138.7957, NULL, 1, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('mtfuji100-2027', '["tshirt"]', 'THE NORTH FACE Tシャツ', 'THE NORTH FACE t-shirt', NULL, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('mtfuji100-2027', NULL, '優先エントリー', 'Priority Entry', '2026-10-19', '2026-11-15', NULL, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('mtfuji100-2027', NULL, '一般・寄付エントリー', 'General / Donation Entry', '2026-11-02', '2026-11-15', NULL, 1, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('mtfuji100-2027', NULL, 'SAKUYAエントリー', 'SAKUYA Entry', '2026-11-02', '2027-02-28', NULL, 2, 0);
 
 -- ==================
 -- 妙高トレイル (myoko-trail-2026)
@@ -31674,6 +32428,160 @@ INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja
   ('wakkanai-peace-marathon-2026', NULL, NULL, '日本海', 'Sea of Japan', NULL, NULL, 1);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
   ('wakkanai-peace-marathon-2026', NULL, NULL, '宗谷岬方面の眺望', 'views toward Cape Soya', NULL, NULL, 2);
+
+-- ==================
+-- 焼津みなとマラソン (yaizu-minato-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'yaizu-minato-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'yaizu-minato-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'yaizu-minato-marathon-2027',
+  '焼津みなとマラソン',
+  'Yaizu Minato Marathon',
+  '2027-04-04',
+  '22',
+  '焼津市',
+  'Yaizu City',
+  '全国有数の水揚げ量を誇る焼津漁港新港を発着会場とし、市街地や海岸周辺に設定されたフラットなコースを走るハーフマラソン（陸連公認コース）。ラスト380mの直線は、遠くに富士山を眺めながらフィニッシュラインを目指す。参加賞に地元特産品があるほか、焼津の水産を代表するカツオが飛び賞で10人に3人当たる抽選あり。郷土食「黒はんぺん」の無料試食サービスあり。記念に持ち帰れる、アスリートビブス（計測チップ一体型）、オリジナルランナップ（ゼッケン留）を使用。',
+  'A JAAF-certified half marathon starting and finishing at Yaizu''s new fishing port, one of Japan''s top catch-volume ports. The final 380m straight offers a distant view of Mt. Fuji. Local specialties are given as participation gifts, with a lottery awarding bonito (katsuo) to 3 in 10 finishers.',
+  'https://www.yaizuminato-marathon.jp/',
+  NULL,
+  1,
+  7000,
+  '2026-11-01',
+  '2027-01-19',
+  0,
+  'pre_mail',
+  'アスリートビブス（計測チップ一体型）とオリジナルランナップ（ゼッケン留）は3月中旬に郵送。当日は種目別の時間帯に会場で参加賞を引換え（ハーフは9:10〜9:45）。',
+  'Bibs (with integrated timing chip) and original bib clips are mailed in mid-March. Participation gifts are handed out at the venue on race day by category (half marathon: 9:10-9:45).',
+  '["日本陸連公認","海沿い","景色が良い"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '["JAAF"]',
+  '焼津漁港新港、けやき通り、臨港道路（オーシャンロード）、富士山の眺望',
+  'Yaizu new fishing port, Keyaki-dori, Oceanroad coastal road, views of Mt. Fuji',
+  'コースは焼津漁港新港→けやき通り→県道上青島焼津線→市立豊田小学校（折返し）を経て、航空自衛隊静浜基地や藤守地区を通り、臨港道路（オーシャンロード）で帰着する。8.6kmの部の関門は5.7km（9:45）と6.9km（9:52）。',
+  'The course runs from Yaizu New Fishing Port along Keyaki-dori to a turnaround at Toyoda Elementary School, then passes JASDF Shizuhama Air Base and the Fujimori area before returning along the Ocean Road. 8.6km cutoffs: 5.7km (9:45) and 6.9km (9:52).',
+  NULL,
+  NULL,
+  NULL,
+  '焼津漁港を駆け、富士を望むフィニッシュへ',
+  'Run through Yaizu''s fishing port toward a Fuji-view finish',
+  NULL,
+  NULL,
+  NULL,
+  '焼津漁港新港',
+  'Yaizu New Fishing Port',
+  '静岡県焼津市 焼津漁港新港',
+  34.863056,
+  138.326194,
+  '2026-11-01T00:00:00.000Z',
+  '2026-12-27T06:16:03.788Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', 'half', 21.0975, 130, '10:25', 2700, 7000, NULL, 'ハーフマラソン', 'Half Marathon', '一般7,000円、高校生4,000円', 'General ¥7,000; ¥4,000 for high school students', '高校生以上', 'High school age and above', NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', 'other', 8.6, 60, '09:05', 2650, 7000, NULL, '8.6kmの部', '8.6km', '一般7,000円、高校生4,000円', 'General ¥7,000; ¥4,000 for high school students', '高校生以上', 'High school age and above', NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', 'other', 3.2, 30, '09:30', 1150, 5500, NULL, '3.2kmの部', '3.2km', '一般5,500円、高校生4,000円、中学生3,000円', 'General ¥5,500; ¥4,000 for high school students; ¥3,000 for middle school students', '中学生以上', 'Middle school age and above', NULL, '[]', 2);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', 'other', 1.9, 16, '08:55', 500, 3000, NULL, '1.9kmの部', '1.9km', '小学生3,000円', '¥3,000 for elementary school students', '小学生', 'Elementary school students', NULL, '[]', 3);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('yaizu-minato-marathon-2027', 4.1, '10:51');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('yaizu-minato-marathon-2027', 7.8, '11:14');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('yaizu-minato-marathon-2027', 11.1, '11:34');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('yaizu-minato-marathon-2027', 16.1, '12:05');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('yaizu-minato-marathon-2027', 19.2, '12:24');
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', 'JR 焼津駅', 'Yaizu Station (JR)', '', '徒歩約15分', 'About 15 min walk', 34.872206, 138.318247, 15, 1, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', '["local_product","towel"]', '焼津の特産品とスポーツタオル', 'Yaizu local specialties and a sports towel', NULL, 0);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('yaizu-minato-marathon-2027', '["food"]', '参加者の10人に3人、飛び賞でカツオが当たる抽選あり', 'A lottery awards bonito (katsuo) to 3 in 10 participants', NULL, 1);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('yaizu-minato-marathon-2027', NULL, 'ふるさと納税エントリー', 'Hometown Tax Entry', '2026-11-01', '2026-12-25', NULL, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('yaizu-minato-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-04', '2027-01-19', NULL, 1, 0);
 
 -- ==================
 -- 八尾シティマラソン (yao-city-marathon-2026)

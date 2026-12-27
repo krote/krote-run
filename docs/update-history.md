@@ -2261,3 +2261,29 @@ Cloudflare から「無料プランの CPU 時間制限に 100 回以上到達�
   - Android は英語の入力も変換中の扱いになるため、英字だけなら確定を待たない
 - PC幅では検索語を「適用中の条件」に出さない（1文字目でカードが68px下がっていた）。絞り込み欄を折りたたむ狭い幅では従来どおり表示
 - 絞り込み条件を変えたとき、一覧の先頭より下にいれば先頭へ戻す（件数が減るとページが縮み、入力欄まで画面外に出ていた）
+
+## 2026-12-23 Workers の CPU 制限超過対策（pages.dev の転送・脆弱性スキャンの即404）
+
+Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて調査。直近8日の超過は本番で約1,640件。SSR 1回で無料プランの上限10msを超えており（実測で `/ja/races` 188〜630ms、404ページ 32〜56ms）、アクセスが集中すると打ち切られる。集中した時間帯（12/17 17〜24時・12/21 17〜23時 JST）は Worker の実行回数が `hashiru.run` へのアクセス数を1万件以上上回り、ボット対策を通らない `krote-run.pages.dev` 側への流入が主因と判断した（アクセス元は未特定）。
+
+- `scripts/worker-entry-guard.js`（新規）: Next.js のハンドラを読み込む前に返す処理。`cf-prepare.js` が `_worker.js` に埋め込む
+  - `krote-run.pages.dev` へのアクセスを `hashiru.run` へ転送（GET/HEAD は301、それ以外は308。パスとクエリは保つ）。stg とデプロイ別URLは対象外
+  - `.env`・`.git`・`*.php`・`wp-admin`・`*.sql`・`*.zip` など、サイトに存在しないスキャン用パスは描画せず404を返す（`/.well-known/` は除く）
+- `scripts/cf-prepare.js`: `worker.js` への注入処理を上記ファイルへ移動
+- テスト: `scripts/worker-entry-guard.test.js`（`pnpm run test:tools` に追加）
+- 未対応: 固定ページの静的化、大会一覧・カレンダーの軽量化（1回あたりのCPU時間そのものの削減）
+
+## 2026-12-23 Workers の CPU 制限超過対策（描画済みHTMLのキャッシュ）
+
+最も軽い部類の `/ja/about` でも SSR 1回に 20〜48ms かかり、ページの軽量化だけでは無料プランの上限10msに収まらない。描画済みHTMLを Cache API に保存し、2回目以降は Next.js を動かさず返す。
+
+- `scripts/worker-html-cache.js`（新規）: `cf-prepare.js` が `_worker.js` に埋め込む
+  - 対象: `/ja`・`/en` 配下の GET で、200 の HTML。マイページ・API・画面遷移用の RSC 通信・絞り込み条件など想定外のクエリ付き URL は対象外
+  - キー: ホスト＋ビルドID＋日本時間の日付＋ボット種別（metadata の出力位置が変わるため）＋パス＋クエリ。デプロイと日付変更で自動的に切り替わる
+  - 保存期間は1時間。「みんなの装備」の集計など、デプロイを伴わない更新は最大1時間遅れて反映される
+  - 言語 Cookie（`NEXT_LOCALE`）は保存せず、返すときに訪問者ごとに付ける。末尾まで届いていない HTML は保存しない
+  - 応答ヘッダー `x-html-cache: HIT / MISS` で動作を確認できる（対象外なら付かない）
+- `scripts/worker-entry-guard.js` / `cf-prepare.js`: `worker.js` の途中に差し込む方式から、全体を包む方式へ変更
+- **注意**: サーバー側で Cookie やログイン状態を読むページを追加する場合は、`htmlCacheKey` の対象から外すこと
+- キャッシュは Cloudflare の拠点ごとに別。初回・期限切れ・対象外の描画は従来どおり上限を超えうる
+- テスト: `scripts/worker-html-cache.test.js`（`pnpm run test:tools` に追加）

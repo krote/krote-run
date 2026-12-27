@@ -152,7 +152,7 @@
   ],
   "result": null,
   "created_at": "2026-08-25T00:00:00Z",
-  "updated_at": "2026-11-08T15:18:44.280Z",
+  "updated_at": "2026-12-22T14:01:56.954Z",
   "_metadata": {
     "data_source": "公式サイト（fukui-sakura-marathon.jp）およびふくい桜マラソン公式ニュースリリース、福井新聞ONLINE報道から転記",
     "data_accuracy_notes": [
@@ -165,9 +165,10 @@
       "2026-08-31: info_urlsの宿泊・交通URL（/access/）が404。/access/ページは存在せず該当情報は/stay/に統合されていたためURLを修正",
       "2026-09-04: 自動クロールで更新",
       "2026-09-18: 自動クロールで更新",
-      "2026-11-08: 自動クロールで更新"
+      "2026-11-08: 自動クロールで更新",
+      "2026-12-22: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-08",
+    "last_verified": "2026-12-22",
     "detail_level": "medium"
   },
   "entry_periods": [
@@ -178,7 +179,8 @@
       "end_date": "2026-09-24",
       "entry_fee": 14000,
       "category_id": null,
-      "sort_order": 0
+      "sort_order": 0,
+      "closed_early": true
     },
     {
       "label_ja": "福井県民グループ割枠",
@@ -187,7 +189,8 @@
       "end_date": "2026-09-24",
       "entry_fee": 12000,
       "category_id": null,
-      "sort_order": 1
+      "sort_order": 1,
+      "closed_early": true
     },
     {
       "label_ja": "福井県民U-22学割枠",
@@ -196,7 +199,8 @@
       "end_date": "2026-09-24",
       "entry_fee": 9900,
       "category_id": null,
-      "sort_order": 2
+      "sort_order": 2,
+      "closed_early": true
     },
     {
       "label_ja": "一般エントリー",
@@ -205,7 +209,8 @@
       "end_date": "2026-11-09",
       "entry_fee": 14000,
       "category_id": null,
-      "sort_order": 3
+      "sort_order": 3,
+      "closed_early": true
     },
     {
       "label_ja": "「The Fst」応援枠",
@@ -214,7 +219,8 @@
       "end_date": "2026-11-09",
       "entry_fee": 19000,
       "category_id": null,
-      "sort_order": 4
+      "sort_order": 4,
+      "closed_early": true
     },
     {
       "label_ja": "ふるさと納税枠",
@@ -223,7 +229,8 @@
       "end_date": "2026-10-30",
       "entry_fee": 0,
       "category_id": null,
-      "sort_order": 5
+      "sort_order": 5,
+      "closed_early": true
     },
     {
       "label_ja": "出走権付き宿泊枠",
@@ -232,7 +239,8 @@
       "end_date": "2026-10-30",
       "entry_fee": 14000,
       "category_id": null,
-      "sort_order": 6
+      "sort_order": 6,
+      "closed_early": true
     },
     {
       "label_ja": "5kmエントリー",
@@ -241,7 +249,8 @@
       "end_date": "2026-11-09",
       "entry_fee": 4000,
       "category_id": null,
-      "sort_order": 7
+      "sort_order": 7,
+      "closed_early": true
     },
     {
       "label_ja": "1.5kmエントリー",
@@ -250,7 +259,8 @@
       "end_date": "2026-11-09",
       "entry_fee": 1500,
       "category_id": null,
-      "sort_order": 8
+      "sort_order": 8,
+      "closed_early": true
     }
   ],
   "motif": "桜",

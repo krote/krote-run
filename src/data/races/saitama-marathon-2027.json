@@ -9,8 +9,8 @@
   "prefecture": "11",
   "city_ja": "さいたま市",
   "city_en": "Saitama City",
-  "description_ja": "さいたま市で開催されるフルマラソン。荒川沿いのフラットなコース。",
-  "description_en": "A full marathon in Saitama City along the flat Arakawa River course.",
+  "description_ja": "さいたま市で2027年2月14日に開催される大会。マラソンの部はGMOアリーナさいたま（さいたまスーパーアリーナ）周辺を発着とする日本陸連公認コースで、制限時間は6時間。8kmの部、車いすの部、エンジョイランの部、親子ランの部も実施される。",
+  "description_en": "Held in Saitama City on February 14, 2027. The marathon starts and finishes around GMO Arena Saitama (Saitama Super Arena) on a JAAF-certified course with a 6-hour time limit. The event also includes an 8km race, a wheelchair race, Enjoy Runs and a parent-child run.",
   "official_url": "https://saitama-marathon.jp",
   "entry_fee": 15000,
   "entry_fee_by_category": true,
@@ -108,7 +108,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-06-27T00:00:00Z",
-  "updated_at": "2026-11-28T13:36:53.322Z",
+  "updated_at": "2026-12-22T14:04:10.882Z",
   "_metadata": {
     "data_source": "公式サイト等の公開情報から転記",
     "data_accuracy_notes": [
@@ -117,9 +117,10 @@
       "2026-08-24: 自動クロールで更新",
       "2026-09-18: 自動クロールで更新",
       "2026-11-14: 自動クロールで更新",
-      "2026-11-27: 自動クロールで更新"
+      "2026-11-27: 自動クロールで更新",
+      "2026-12-22: 自動クロールで更新"
     ],
-    "last_verified": "2026-11-27",
+    "last_verified": "2026-12-22",
     "detail_level": "medium"
   },
   "entry_periods": [

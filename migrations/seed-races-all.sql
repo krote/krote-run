@@ -1,6 +1,6 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-11T15:12:25.062Z
--- 対象ファイル数: 216 件（既存 2 件はskip）
+-- 生成日時: 2026-12-22T14:06:04.941Z
+-- 対象ファイル数: 218 件（既存 2 件はskip）
 
 -- ==================
 -- オホーツク網走マラソン (abashiri-marathon-2026)
@@ -1692,7 +1692,7 @@ INSERT INTO races (
   40.853733,
   140.668381,
   '2026-10-02T22:30:36.475Z',
-  '2026-10-02T22:30:36.475Z'
+  '2026-12-22T14:01:24.245Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -1766,7 +1766,11 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('aomori-sakura-marathon-2027', '["towel"]', 'フィニッシャーズタオル', 'Finisher''s towel', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('aomori-sakura-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-11-01', '2027-01-29', NULL, 0, 0);
+  ('aomori-sakura-marathon-2027', NULL, 'フルマラソン', 'Full Marathon', '2026-11-01', '2027-01-29', 9000, 0, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('aomori-sakura-marathon-2027', NULL, 'ハーフマラソン', 'Half Marathon', '2026-11-01', '2027-01-29', 7000, 1, 1);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('aomori-sakura-marathon-2027', NULL, '10km', '10km', '2026-11-01', '2027-01-29', 5000, 2, 0);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
   ('aomori-sakura-marathon-2027', NULL, NULL, '八甲田山', 'Mt. Hakkoda', NULL, NULL, 0);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
@@ -4690,7 +4694,7 @@ INSERT INTO races (
   35.372055,
   138.928589,
   '2026-11-17T15:55:52.295Z',
-  '2026-11-17T15:56:34.334Z'
+  '2026-12-22T14:01:41.150Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -4745,6 +4749,8 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
   ('fuji-marathon-festa-2027', 'other', 10, 60, '09:30', 0, 10000, NULL, '駅伝の部 一般（2.0km×5名）', 'Ekiden Relay, General (2.0 km x 5)', '1チーム10,000円。補員2名まで', '10,000 yen per team. Up to 2 reserves.', NULL, NULL, NULL, '[]', 3);
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('fuji-marathon-festa-2027', 'other', 6, 40, '13:20', 0, 5000, NULL, '駅伝の部 小中学生（1.5km×4名）', 'Ekiden Relay, Students (1.5 km x 4)', '中学生男子・中学生女子・小学生（男女混合）。1チーム5,000円。補員2名まで', 'Junior high boys, junior high girls, and elementary (mixed). 5,000 yen per team. Up to 2 reserves.', NULL, NULL, NULL, '[]', 4);
+INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
+  ('fuji-marathon-festa-2027', '御殿場駅', 'Gotemba Station', '', '大会当日は富士山口0番乗り場から臨時バスで約30分（片道720円）', 'Special race-day bus from Fujisan exit, stop 0: about 30 minutes (720 yen one way)', 0, 0, NULL, 1, 0);
 INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('fuji-marathon-festa-2027', '["towel"]', '大会オリジナルタオル（大会当日のお渡し）', 'Original event towel (handed out on race day)', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
@@ -5432,7 +5438,7 @@ INSERT INTO races (
   36.082733,
   136.231293,
   '2026-08-25T00:00:00Z',
-  '2026-11-08T15:18:44.280Z'
+  '2026-12-22T14:01:56.954Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -5510,23 +5516,23 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
 INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('fukui-sakura-marathon-2027', '["medal"]', '大会Tシャツ、完走メダル、フィニッシャータオル', 'Race T-shirt, Finisher medal, Finisher towel', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '福井県民先行枠', 'Fukui Resident Priority Entry', '2026-09-20', '2026-09-24', 14000, 0, 0);
+  ('fukui-sakura-marathon-2027', NULL, '福井県民先行枠', 'Fukui Resident Priority Entry', '2026-09-20', '2026-09-24', 14000, 0, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '福井県民グループ割枠', 'Fukui Resident Group Discount Entry', '2026-09-20', '2026-09-24', 12000, 1, 0);
+  ('fukui-sakura-marathon-2027', NULL, '福井県民グループ割枠', 'Fukui Resident Group Discount Entry', '2026-09-20', '2026-09-24', 12000, 1, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '福井県民U-22学割枠', 'Fukui Resident U-22 Student Discount Entry', '2026-09-20', '2026-09-24', 9900, 2, 0);
+  ('fukui-sakura-marathon-2027', NULL, '福井県民U-22学割枠', 'Fukui Resident U-22 Student Discount Entry', '2026-09-20', '2026-09-24', 9900, 2, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-09-26', '2026-11-09', 14000, 3, 0);
+  ('fukui-sakura-marathon-2027', NULL, '一般エントリー', 'General Entry', '2026-09-26', '2026-11-09', 14000, 3, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '「The Fst」応援枠', '"The Fst" Supporter Entry', '2026-09-26', '2026-11-09', 19000, 4, 0);
+  ('fukui-sakura-marathon-2027', NULL, '「The Fst」応援枠', '"The Fst" Supporter Entry', '2026-09-26', '2026-11-09', 19000, 4, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, 'ふるさと納税枠', 'Furusato Nozei (Hometown Tax) Entry', '2026-09-26', '2026-10-30', 0, 5, 0);
+  ('fukui-sakura-marathon-2027', NULL, 'ふるさと納税枠', 'Furusato Nozei (Hometown Tax) Entry', '2026-09-26', '2026-10-30', 0, 5, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '出走権付き宿泊枠', 'Entry with Accommodation Package', '2026-09-26', '2026-10-30', 14000, 6, 0);
+  ('fukui-sakura-marathon-2027', NULL, '出走権付き宿泊枠', 'Entry with Accommodation Package', '2026-09-26', '2026-10-30', 14000, 6, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '5kmエントリー', '5km Entry', '2026-09-26', '2026-11-09', 4000, 7, 0);
+  ('fukui-sakura-marathon-2027', NULL, '5kmエントリー', '5km Entry', '2026-09-26', '2026-11-09', 4000, 7, 1);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  ('fukui-sakura-marathon-2027', NULL, '1.5kmエントリー', '1.5km Entry', '2026-09-26', '2026-11-09', 1500, 8, 0);
+  ('fukui-sakura-marathon-2027', NULL, '1.5kmエントリー', '1.5km Entry', '2026-09-26', '2026-11-09', 1500, 8, 1);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
   ('fukui-sakura-marathon-2027', NULL, NULL, 'さくら通り', 'Sakura-dori Avenue', NULL, NULL, 0);
 INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
@@ -21405,8 +21411,8 @@ INSERT INTO races (
   '11',
   'さいたま市',
   'Saitama City',
-  'さいたま市で開催されるフルマラソン。荒川沿いのフラットなコース。',
-  'A full marathon in Saitama City along the flat Arakawa River course.',
+  'さいたま市で2027年2月14日に開催される大会。マラソンの部はGMOアリーナさいたま（さいたまスーパーアリーナ）周辺を発着とする日本陸連公認コースで、制限時間は6時間。8kmの部、車いすの部、エンジョイランの部、親子ランの部も実施される。',
+  'Held in Saitama City on February 14, 2027. The marathon starts and finishes around GMO Arena Saitama (Saitama Super Arena) on a JAAF-certified course with a 6-hour time limit. The event also includes an 8km race, a wheelchair race, Enjoy Runs and a parent-child run.',
   'https://saitama-marathon.jp',
   15000,
   1,
@@ -21442,7 +21448,7 @@ INSERT INTO races (
   35.896194,
   139.630676,
   '2026-06-27T00:00:00Z',
-  '2026-11-28T13:36:53.322Z'
+  '2026-12-22T14:04:10.882Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -29390,6 +29396,158 @@ INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja
   ('toyako-marathon-2026', NULL, NULL, '羊蹄山', 'Mt. Yotei', NULL, NULL, 1);
 
 -- ==================
+-- 洞爺湖マラソン (toyako-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'toyako-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'toyako-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'toyako-marathon-2027',
+  '洞爺湖マラソン',
+  'Lake Toya Marathon',
+  '2027-05-16',
+  '01',
+  '洞爺湖町',
+  'Toyako Town',
+  '北海道・洞爺湖畔を一周するフルマラソン。羊蹄山と洞爺湖の絶景を楽しめる。新緑の季節に開催。',
+  'A full marathon circling Lake Toya in Hokkaido. Enjoy magnificent views of Mt. Yotei and Lake Toya in the fresh green season.',
+  'https://www.toyako-marathon.jp',
+  11500,
+  1,
+  4500,
+  '2027-02-01',
+  '2027-03-08',
+  0,
+  'both',
+  '前日: 5/15(土) 14:00〜18:00 洞爺湖文化センター（ロビー）で総合案内所・参加賞引換／当日: 5/16(日) 6:30〜15:30 湖畔遊歩道広場（総合案内所テント、ランナーヘルプデスク 6:30〜10:00）、洞爺湖観光情報センター前（テント・参加賞引換）',
+  'Pre-day: May 15 (Sat) 14:00-18:00 at Toyako Culture Center (Lobby), info desk and gift exchange／Race day: May 16 (Sun) 6:30-15:30 at Lakeside Promenade Plaza (info desk tent; runner help desk 6:30-10:00) and in front of Lake Toya Tourist Information Center (tent, gift exchange)',
+  '["北海道","景色が良い","湖畔"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '[]',
+  '洞爺湖、羊蹄山',
+  'Lake Toya, Mt. Yotei',
+  NULL,
+  NULL,
+  '洞爺湖',
+  '#0369a1',
+  'Toyako',
+  '洞爺湖の湖畔を巡る、北海道の爽快42km',
+  'Circle the shores of Lake Toya in refreshing Hokkaido',
+  NULL,
+  NULL,
+  NULL,
+  '洞爺湖畔遊歩道広場',
+  'Lake Toya Lakeside Promenade Plaza',
+  NULL,
+  NULL,
+  NULL,
+  '2026-12-22T14:05:18.683Z',
+  '2026-12-22T14:05:18.683Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('toyako-marathon-2027', 'full', 42.195, 0, '', 0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]', 0);
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('toyako-marathon-2027', 5, '09:45');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('toyako-marathon-2027', 15, '10:55');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('toyako-marathon-2027', 21.1, '11:55');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('toyako-marathon-2027', 30, '13:00');
+INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
+  ('toyako-marathon-2027', 40.2, '14:15');
+INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
+  ('toyako-marathon-2027', '温泉', '洞爺湖温泉', 'Lake Toya Onsen', '洞爺湖畔の温泉街。湖と羊蹄山を望む露天風呂が魅力。レース後のリカバリーに最適。', 'Hot spring town on the shore of Lake Toya. Open-air baths with views of the lake and Mt. Yotei. Perfect for post-race recovery.', '会場付近', NULL, 42.55, 140.85);
+INSERT OR REPLACE INTO nearby_spots (race_id, type, name_ja, name_en, description_ja, description_en, distance_from_venue, url, latitude, longitude) VALUES
+  ('toyako-marathon-2027', '観光地', '有珠山・昭和新山', 'Mt. Usu & Showa-Shinzan', '活火山とその噴火で誕生した昭和新山。ロープウェイで山頂へ。洞爺湖を一望。', 'An active volcano and Showa-Shinzan born from its eruption. Ropeway to the summit with panoramic lake views.', '洞爺湖温泉から車約10分', NULL, 42.5389, 140.8411);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('toyako-marathon-2027', '["tshirt"]', 'オリジナルTシャツ、温泉無料入浴券', 'Original T-shirt, free onsen bath voucher', NULL, 0);
+INSERT OR REPLACE INTO completion_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('toyako-marathon-2027', '["medal"]', '完走メダル（フルマラソン制限時間内完走者のみ）、WEB完走証', 'Finisher medal (sub-cutoff finishers only), web finisher certificate', NULL, 0);
+INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
+  ('toyako-marathon-2027', NULL, '一般エントリー', 'General Entry', '2027-02-01', '2027-03-08', NULL, 0, 0);
+INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
+  ('toyako-marathon-2027', NULL, NULL, '洞爺湖', 'Lake Toya', NULL, NULL, 0);
+INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
+  ('toyako-marathon-2027', NULL, NULL, '羊蹄山', 'Mt. Yotei', NULL, NULL, 1);
+
+-- ==================
 -- 富山マラソン (toyama-marathon-2026)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'toyama-marathon-2026';
@@ -31658,6 +31816,150 @@ INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, descriptio
   ('yao-city-marathon-2026', '["other"]', '大会オリジナル記念シューズケース（未就学児は記念品）', 'Official original commemorative shoe case (commemorative gift for preschool children)', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
   ('yao-city-marathon-2026', NULL, '一般エントリー', 'General Entry', '2026-01-05', '2026-12-13', NULL, 0, 0);
+
+-- ==================
+-- 八尾シティマラソン (yao-city-marathon-2027)
+-- ==================
+DELETE FROM race_course_highlights WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM aid_stations WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM checkpoints WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM access_points WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM nearby_spots WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM weather_history WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM participation_gifts WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM completion_gifts WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_entry_links WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_entry_periods WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM reception_sessions WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_results WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_gallery WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_voices WHERE race_id = 'yao-city-marathon-2027';
+DELETE FROM race_time_buckets WHERE race_id = 'yao-city-marathon-2027';
+INSERT INTO races (
+  id, name_ja, name_en, date, prefecture, city_ja, city_en,
+  description_ja, description_en, official_url,
+  entry_fee, entry_fee_by_category, entry_capacity,
+  entry_start_date, entry_end_date, entry_closed,
+  reception_type, reception_note_ja, reception_note_en,
+  tags, course_gpx_file,
+  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
+  course_surface, course_certification,
+  course_highlights_ja, course_highlights_en,
+  course_notes_ja, course_notes_en,
+  motif, motif_color, motif_romaji,
+  tagline_ja, tagline_en,
+  hero_image_url, hero_caption_ja, hero_caption_en,
+  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
+  created_at, updated_at
+) VALUES (
+  'yao-city-marathon-2027',
+  '八尾シティマラソン',
+  'Yao City Marathon',
+  '2027-12-19',
+  '27',
+  '八尾市',
+  'Yao City',
+  '大阪四大緑地のひとつ「久宝寺緑地」で開催される大会。北地区のランニングコースには膝への負担を軽減するウッドチップが敷き詰められ、緑のトンネルを走れる。メイン会場の陸上競技場には更衣室・観客席があり、家族の応援もしやすい。',
+  'This race is held in Kyuhoji Ryokuchi, one of the four major green parks in Osaka. The running course in the North District is covered with wood chips that are gentle on the knees, and runners pass through a tunnel of greenery. The main venue, the athletics stadium, has changing rooms and spectator seating, so families can cheer from the stands.',
+  'https://yaocitymarathon.jimdofree.com/',
+  NULL,
+  1,
+  0,
+  NULL,
+  '2027-12-12',
+  0,
+  'race_day',
+  '受付会場は久宝寺緑地陸上競技場内。午前の部は9:40〜10:10、午後の部は12:00〜12:30。',
+  'Reception is held inside Kyuhoji Ryokuchi Athletics Stadium. Morning events: 9:40-10:10; afternoon events: 12:00-12:30.',
+  '["公園コース","ウッドチップ","周回コース"]',
+  NULL,
+  0,
+  0,
+  0,
+  'road',
+  '[]',
+  '',
+  '',
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  NULL,
+  '久宝寺緑地陸上競技場',
+  'Kyuhoji Ryokuchi Athletics Stadium',
+  '大阪府八尾市西久宝寺323',
+  34.631413,
+  135.578796,
+  '2026-12-22T14:05:41.622Z',
+  '2026-12-22T14:05:41.622Z'
+) ON CONFLICT(id) DO UPDATE SET
+  name_ja = excluded.name_ja,
+  name_en = excluded.name_en,
+  date = excluded.date,
+  prefecture = excluded.prefecture,
+  city_ja = excluded.city_ja,
+  city_en = excluded.city_en,
+  description_ja = excluded.description_ja,
+  description_en = excluded.description_en,
+  official_url = excluded.official_url,
+  entry_fee = excluded.entry_fee,
+  entry_fee_by_category = excluded.entry_fee_by_category,
+  entry_capacity = excluded.entry_capacity,
+  entry_start_date = excluded.entry_start_date,
+  entry_end_date = excluded.entry_end_date,
+  entry_closed = excluded.entry_closed,
+  reception_type = excluded.reception_type,
+  reception_note_ja = excluded.reception_note_ja,
+  reception_note_en = excluded.reception_note_en,
+  tags = excluded.tags,
+  course_gpx_file = excluded.course_gpx_file,
+  course_max_elevation_m = excluded.course_max_elevation_m,
+  course_min_elevation_m = excluded.course_min_elevation_m,
+  course_elevation_diff_m = excluded.course_elevation_diff_m,
+  course_surface = excluded.course_surface,
+  course_certification = excluded.course_certification,
+  course_highlights_ja = excluded.course_highlights_ja,
+  course_highlights_en = excluded.course_highlights_en,
+  course_notes_ja = excluded.course_notes_ja,
+  course_notes_en = excluded.course_notes_en,
+  motif = excluded.motif,
+  motif_color = excluded.motif_color,
+  motif_romaji = excluded.motif_romaji,
+  tagline_ja = excluded.tagline_ja,
+  tagline_en = excluded.tagline_en,
+  hero_image_url = excluded.hero_image_url,
+  hero_caption_ja = excluded.hero_caption_ja,
+  hero_caption_en = excluded.hero_caption_en,
+  venue_name_ja = excluded.venue_name_ja,
+  venue_name_en = excluded.venue_name_en,
+  venue_address = excluded.venue_address,
+  start_lat = excluded.start_lat,
+  start_lng = excluded.start_lng,
+  updated_at = excluded.updated_at;
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'other', 30, 300, '', 200, 7000, NULL, '30Kmの部', '30km', NULL, NULL, NULL, NULL, NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'half', 21, 210, '', 200, 6000, NULL, '21Kmの部', '21km', NULL, NULL, NULL, NULL, NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', '10k', 10, 100, '', 200, 5000, NULL, '10Kmの部', '10km', NULL, NULL, NULL, NULL, NULL, '[]', 2);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', '5k', 5, 50, '', 150, 4500, NULL, '5Kmの部', '5km', NULL, NULL, NULL, NULL, NULL, '[]', 3);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'other', 0.5, 10, '13:25', 50, NULL, NULL, '未就学児の部（500m）', 'Preschool 500m', '未就学児', 'Preschool children', NULL, NULL, NULL, '[]', 4);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'other', 1, 15, '13:10', 100, NULL, NULL, '小学低学年の部（1Km）', 'Lower Elementary 1km', '小学1年生〜小学3年生', 'Elementary school grades 1-3', NULL, NULL, NULL, '[]', 5);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'other', 2, 20, '12:50', 100, NULL, NULL, '小学高学年の部（2Km）', 'Upper Elementary 2km', '小学4年生〜小学6年生', 'Elementary school grades 4-6', NULL, NULL, NULL, '[]', 6);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('yao-city-marathon-2027', 'other', 2, 20, '13:40', 50, NULL, NULL, '親子リレーマラソンの部（2Km）', 'Parent-Child Relay Marathon 2km', '保護者と子供（定員50組）', 'Parent and child (capacity: 50 pairs)', NULL, NULL, NULL, '[]', 7);
+INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
+  ('yao-city-marathon-2027', '["other"]', '大会オリジナル記念シューズケース（未就学児は記念品）', 'Official original commemorative shoe case (commemorative gift for preschool children)', NULL, 0);
 
 -- ==================
 -- 星の郷八ヶ岳野辺山高原100kmウルトラマラソン (yatsugatake-nobeyama-kogen-100km-ultramarathon-2027)

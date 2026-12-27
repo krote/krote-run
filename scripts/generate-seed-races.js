@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 /**
  * src/data/races/*.json から migrations/seed-races-all.sql を生成するスクリプト
+ *
+ *   node scripts/generate-seed-races.js           … 再生成して書き出す
+ *   node scripts/generate-seed-races.js --check   … 書き出さず、JSON と一致しなければ終了コード1（CI用）
  */
 
 const fs = require('fs');
 const path = require('path');
 
-const RACES_DIR = path.join(__dirname, '../src/data/races');
-const OUTPUT_FILE = path.join(__dirname, '../migrations/seed-races-all.sql');
+const RACES_DIR = process.env.SEED_RACES_DIR || path.join(__dirname, '../src/data/races');
+const OUTPUT_FILE = process.env.SEED_OUTPUT_FILE || path.join(__dirname, '../migrations/seed-races-all.sql');
 
 // 既にseed-races.sqlに含まれている大会はスキップ
 const ALREADY_SEEDED = new Set(['nagano-marathon-2026', 'challenge-fuji5lakes-2026']);
@@ -309,49 +312,79 @@ function generateRaceSQL(r) {
   return lines.join('\n');
 }
 
-// メイン処理
-function main() {
-  const files = fs.readdirSync(RACES_DIR)
-    .filter(f => f.endsWith('.json') && f !== 'index.json')
-    .sort();
+/** 全大会のシードSQLを組み立てる */
+function buildSeedSql(races, now = new Date()) {
+  const targets = races.filter((r) => !ALREADY_SEEDED.has(r.id));
+  const skipped = races.filter((r) => ALREADY_SEEDED.has(r.id)).map((r) => r.id);
 
   let sql = `-- 自動生成: generate-seed-races.js
--- 生成日時: ${new Date().toISOString()}
--- 対象ファイル数: ${files.length - ALREADY_SEEDED.size} 件（既存 ${ALREADY_SEEDED.size} 件はskip）
+-- 生成日時: ${now.toISOString()}
+-- 対象ファイル数: ${targets.length} 件（既存 ${ALREADY_SEEDED.size} 件はskip）
 
 `;
-
-  let count = 0;
-  const skipped = [];
-  const processed = [];
-
-  for (const file of files) {
-    const filePath = path.join(RACES_DIR, file);
-    const data = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-
-    if (ALREADY_SEEDED.has(data.id)) {
-      skipped.push(data.id);
-      continue;
-    }
-
-    sql += `-- ==================\n-- ${data.name_ja} (${data.id})\n-- ==================\n`;
-    sql += generateRaceSQL(data);
+  for (const race of targets) {
+    sql += `-- ==================\n-- ${race.name_ja} (${race.id})\n-- ==================\n`;
+    sql += generateRaceSQL(race);
     sql += '\n\n';
-    processed.push(data.id);
-    count++;
   }
+  return { sql, processed: targets.map((r) => r.id), skipped };
+}
 
+/** 大会IDごとの SQL に分ける */
+function splitByRace(sql) {
+  const parts = sql.split(/^-- =+\n-- .*\(([^()\n]+)\)\n-- =+\n/m);
+  const sections = new Map();
+  for (let i = 1; i < parts.length; i += 2) sections.set(parts[i], parts[i + 1]);
+  return sections;
+}
+
+/**
+ * JSON から組み立てた SQL と、コミットされている SQL を比べる。
+ * 生成日時は毎回変わるため無視する。raceIds は内容が食い違う大会。
+ */
+function compareSeed(expected, actual) {
+  const normalize = (sql) => sql.replace(/\r\n/g, '\n').replace(/^-- 生成日時: .*$/m, '');
+  const [a, b] = [normalize(expected), normalize(actual)];
+  if (a === b) return { ok: true, raceIds: [] };
+
+  const [sa, sb] = [splitByRace(a), splitByRace(b)];
+  const ids = new Set([...sa.keys(), ...sb.keys()]);
+  return { ok: false, raceIds: [...ids].filter((id) => sa.get(id) !== sb.get(id)) };
+}
+
+function loadRaces() {
+  return fs.readdirSync(RACES_DIR)
+    .filter((f) => f.endsWith('.json') && f !== 'index.json')
+    .sort()
+    .map((f) => JSON.parse(fs.readFileSync(path.join(RACES_DIR, f), 'utf-8')));
+}
+
+function check() {
+  const { ok, raceIds } = compareSeed(buildSeedSql(loadRaces()).sql, fs.readFileSync(OUTPUT_FILE, 'utf-8'));
+  if (ok) {
+    console.log('✅ シードSQLは race JSON と一致');
+    return;
+  }
+  console.error('❌ migrations/seed-races-all.sql が race JSON と一致しない');
+  for (const id of raceIds) console.error(`  - ${id}`);
+  console.error('\n次を実行し、生成された SQL もコミットすること:\n  node scripts/generate-seed-races.js');
+  process.exitCode = 1;
+}
+
+function generate() {
+  const { sql, processed, skipped } = buildSeedSql(loadRaces());
   fs.writeFileSync(OUTPUT_FILE, sql, 'utf-8');
 
   console.log(`✅ 生成完了: ${OUTPUT_FILE}`);
-  console.log(`  処理: ${count} 件`);
+  console.log(`  処理: ${processed.length} 件`);
   console.log(`  スキップ: ${skipped.join(', ')}`);
   console.log(`\n処理した大会:`);
-  processed.forEach(id => console.log(`  - ${id}`));
+  processed.forEach((id) => console.log(`  - ${id}`));
 }
 
 if (require.main === module) {
-  main();
+  if (process.argv.includes('--check')) check();
+  else generate();
 }
 
-module.exports = { generateRaceSQL };
+module.exports = { generateRaceSQL, buildSeedSql, compareSeed };

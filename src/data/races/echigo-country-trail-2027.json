@@ -1,0 +1,221 @@
+{
+  "id": "echigo-country-trail-2027",
+  "name_ja": "ECHIGO COUNTRY TRAIL",
+  "name_en": "ECHIGO COUNTRY TRAIL",
+  "full_name_ja": "ECHIGO COUNTRY TRAIL 2027",
+  "full_name_en": "ECHIGO COUNTRY TRAIL 2027",
+  "edition": 10,
+  "date": "2027-06-13",
+  "prefecture": "15",
+  "city_ja": "長岡市",
+  "city_en": "Nagaoka City",
+  "description_ja": "記念すべき10回目の開催を迎える通称「エチカン」。長岡市小国町〜小千谷市を巡りながら地元の人たちと出会い、その生活や味覚に親しむ、旅のような経験のできるトレイルレース。小国町の「おぐに森林公園」を発着会場に、63kmの部では小国峠・城山を越え、小千谷市の時水・白山運動公園へ、かつて先人が歩いていた各集落をつなぐ古山道を走る。獲得標高は2,350m（63kmの部）、700m（22kmの部）。",
+  "description_en": "A trail race marking its 10th anniversary, known as \"Echikan.\" Starting and finishing at Oguni Forest Park in Nagaoka's Oguni area, the 63km category crosses Oguni Pass and Shiroyama before reaching Ojiya City, following old mountain paths that connect settlements along the way. Cumulative elevation gain: 2,350m (63km), 700m (22km).",
+  "official_url": "https://echigo-country-trail.net/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 1200,
+  "entry_start_date": "2026-11-01",
+  "entry_end_date": "2027-05-23",
+  "entry_closed": false,
+  "reception_type": "both",
+  "reception_note_ja": "63km・22kmは前日6/12（土）13:00〜16:00に受付可。当日受付は63kmが5:00〜5:45、22km・2.5kmが8:00〜10:00。",
+  "reception_note_en": "Day-before check-in for 63km and 22km: Sat 6/12, 13:00-16:00. Race-day check-in: 5:00-5:45 for 63km, 8:00-10:00 for 22km and 2.5km.",
+  "tags": [
+    "トレイル",
+    "アップダウン多い"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": "小国峠、城山、時水・白山運動公園、古山道",
+    "highlights_en": "Oguni Pass, Shiroyama, Tokimizu/Hakusan Sports Park, old mountain paths",
+    "notes_ja": "累積標高は63kmの部が約2,350m、22kmの部が約700m。関門は63kmの部のもの。エイドは63kmが6か所、22kmが2か所（ほかに給水所各1か所）。紙コップの用意はなく、マイカップなどの必携品あり。",
+    "notes_en": "Elevation gain is about 2,350m (63km) and 700m (22km). Checkpoints shown are for the 63km. There are 6 aid stations on the 63km and 2 on the 22km, plus one water station each. No paper cups are provided; a personal cup and other gear are mandatory."
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 63,
+      "time_limit_minutes": 690,
+      "start_time": "06:00",
+      "capacity": 500,
+      "entry_fee": 15000,
+      "entry_fee_u25": null,
+      "name_ja": "63kmの部",
+      "name_en": "63km",
+      "description_ja": "累積標高約2,350m。当日参加は不可",
+      "description_en": "About 2,350m elevation gain. No race-day entry",
+      "eligibility_ja": "高校生以上",
+      "eligibility_en": "High school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 22,
+      "time_limit_minutes": 300,
+      "start_time": "10:30",
+      "capacity": 500,
+      "entry_fee": 9000,
+      "entry_fee_u25": null,
+      "name_ja": "22kmの部",
+      "name_en": "22km",
+      "description_ja": "累積標高約700m。当日参加は1,000円増し",
+      "description_en": "About 700m elevation gain. Race-day entry available for an extra ¥1,000",
+      "eligibility_ja": "中学生以上",
+      "eligibility_en": "Middle school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 2.5,
+      "time_limit_minutes": null,
+      "start_time": "11:00",
+      "capacity": 200,
+      "entry_fee": 4000,
+      "entry_fee_u25": null,
+      "name_ja": "2.5kmの部",
+      "name_en": "2.5km",
+      "description_ja": "中学生以上4,000円（11:00スタート）、小学生以下2,000円（11:02スタート）。制限時間なし。当日参加は1,000円増し",
+      "description_en": "¥4,000 for middle school age and above (11:00 start), ¥2,000 for elementary school age and under (11:02 start). No time limit. Race-day entry available for an extra ¥1,000",
+      "eligibility_ja": "3歳以上（未就学児は保護者の伴走必須）",
+      "eligibility_en": "Ages 3 and up (preschoolers must be accompanied by a guardian)",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [
+    {
+      "distance_km": 11.9,
+      "closing_time": "08:30"
+    },
+    {
+      "distance_km": 19.3,
+      "closing_time": "09:45"
+    },
+    {
+      "distance_km": 28.8,
+      "closing_time": "11:30"
+    },
+    {
+      "distance_km": 37.4,
+      "closing_time": "13:00"
+    },
+    {
+      "distance_km": 49.2,
+      "closing_time": "14:45"
+    },
+    {
+      "distance_km": 54.7,
+      "closing_time": "16:30"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "JR 小千谷駅",
+      "station_name_en": "Ojiya Station (JR)",
+      "station_code": "",
+      "transport_to_venue_ja": "大会当日の有料シャトルバス（片道4,000円、6/4締切）が5:00発、会場5:30着。路線バスは「小国車庫」下車、徒歩約20分",
+      "transport_to_venue_en": "Paid race-day shuttle (¥4,000 one way, book by June 4) departs 5:00 and arrives 5:30. By local bus, get off at Oguni Shako and walk about 20 min",
+      "latitude": 37.309822,
+      "longitude": 138.813233,
+      "walk_minutes": null,
+      "is_primary": true
+    },
+    {
+      "station_name_ja": "JR 長岡駅",
+      "station_name_en": "Nagaoka Station (JR)",
+      "station_code": "",
+      "transport_to_venue_ja": "大会当日の有料シャトルバス（片道4,000円、6/4締切）が4:00発、会場5:30着。路線バスは大手口3番乗り場から「小国車庫」下車、徒歩約20分",
+      "transport_to_venue_en": "Paid race-day shuttle (¥4,000 one way, book by June 4) departs 4:00 and arrives 5:30. By local bus from stop 3 at the Ote exit, get off at Oguni Shako and walk about 20 min",
+      "latitude": 37.447321,
+      "longitude": 138.854195,
+      "walk_minutes": null,
+      "is_primary": false
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "local_product"
+      ],
+      "description_ja": "地元特産品など",
+      "description_en": "Local specialties and more",
+      "image": null
+    }
+  ],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（echigo-country-trail.net）の2027年大会情報・エントリー・コースマップ・交通とRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "公式エントリーページ冒頭の「事前エントリーは終了」は前回大会の文言が残ったものと判断（同ページの募集期間は2027-05-23まで、RUNNETも受付中の期間を掲載）",
+      "会場座標はWikipediaのおぐに森林公園の座標"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-01",
+      "end_date": "2027-05-23",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "小国町から小千谷市へ、古山道をつないで走る旅",
+  "tagline_en": "A journey along old mountain paths from Oguni to Ojiya",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://echigo-country-trail.net/about2027",
+      "label": "大会情報"
+    },
+    {
+      "url": "https://echigo-country-trail.net/entry",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://echigo-country-trail.net/coursemap",
+      "label": "コースマップ"
+    },
+    {
+      "url": "https://echigo-country-trail.net/accommodation",
+      "label": "交通・宿泊"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "おぐに森林公園",
+  "venue_name_en": "Oguni Forest Park",
+  "venue_address": "新潟県長岡市小国町上岩田208",
+  "start_lat": 37.281389,
+  "start_lng": 138.717222
+}

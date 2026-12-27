@@ -1,0 +1,222 @@
+{
+  "id": "fukuoka-ogori-half-marathon-2027",
+  "name_ja": "福岡小郡ハーフマラソン",
+  "name_en": "Fukuoka Ogori Half Marathon",
+  "full_name_ja": "第49回福岡小郡ハーフマラソン",
+  "full_name_en": "49th Fukuoka Ogori Half Marathon",
+  "edition": 49,
+  "date": "2027-03-14",
+  "prefecture": "40",
+  "city_ja": "小郡市",
+  "city_en": "Ogori City",
+  "description_ja": "小郡市陸上競技場をスタート・フィニッシュする、フラットなコースを走る大会。コースの一部は篤姫や吉田松陰が歩き、西郷隆盛や坂本龍馬も通ったかもしれない「旧薩摩街道」。ハーフマラソンは日本陸連公認コースで、トラックを半周してゴールする。一般男子の表彰区分に「70歳以上の部」が新設された。今回より10kmの部を、中学生以上が参加できる5kmの部に変更。ゲストランナーはエリック・ワイナイナさん、大会アドバイザーは小鴨由水さん。会場にはおもてなしブースあり。",
+  "description_en": "A flat course starting and finishing at Ogori City Athletic Stadium. Part of the course follows the old Satsuma Highway. The half marathon is a JAAF-certified course finishing with a half lap of the track. New this year: the 10km category is replaced by a 5km category open to middle schoolers and above. Guest runner Eric Wainaina.",
+  "official_url": "https://fukuoka-ogori-half.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 4000,
+  "entry_start_date": "2026-11-01",
+  "entry_end_date": "2026-12-31",
+  "entry_closed": false,
+  "reception_type": "none",
+  "reception_note_ja": "選手受付なし。参加賞の引換えは大会当日7:30〜9:00に会場で実施。スタートブロックはビブス順ではなく、係員が表示する目標タイム順に整列。",
+  "reception_note_en": "No check-in. Participation gifts are handed out at the venue on race day (7:30-9:00). Start blocks are organized by target time, not bib number.",
+  "tags": [
+    "日本陸連公認",
+    "フラットコース"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [
+      "JAAF"
+    ],
+    "highlights_ja": "旧薩摩街道、小郡市陸上競技場",
+    "highlights_en": "Old Satsuma Highway, Ogori City Athletic Stadium",
+    "notes_ja": "関門・制限時間はハーフのみで、いずれもスタートの号砲が基準。",
+    "notes_en": "Checkpoints and the time limit apply to the half marathon only and are measured from the starting gun."
+  },
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 150,
+      "start_time": "09:30",
+      "capacity": 4000,
+      "entry_fee": 6000,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "日本陸連公認コース",
+      "description_en": "JAAF-certified course",
+      "eligibility_ja": "18歳以上（高校生除く）",
+      "eligibility_en": "18 or older (excluding high school students)",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": "10:00",
+      "capacity": null,
+      "entry_fee": 3500,
+      "entry_fee_u25": null,
+      "name_ja": "5kmの部",
+      "name_en": "5km",
+      "description_ja": "中学生以上が参加可能（中高生2,000円、一般3,500円）。定員なし",
+      "description_en": "Open to middle school age and above (¥2,000 students / ¥3,500 general). No capacity limit",
+      "eligibility_ja": "中学生以上",
+      "eligibility_en": "Middle school age and above",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1.5,
+      "time_limit_minutes": null,
+      "start_time": "09:40",
+      "capacity": null,
+      "entry_fee": 1000,
+      "entry_fee_u25": null,
+      "name_ja": "1.5kmの部",
+      "name_en": "1.5km",
+      "description_ja": "小学生1,000円、ファミリー500円×人数。定員なし",
+      "description_en": "¥1,000 for elementary students; ¥500 per person for family entries. No capacity limit",
+      "eligibility_ja": "小学生・ファミリー",
+      "eligibility_en": "Elementary students / Family",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [
+    {
+      "distance_km": 6.7,
+      "closing_time": "10:25"
+    },
+    {
+      "distance_km": 11.6,
+      "closing_time": "10:53"
+    },
+    {
+      "distance_km": 15.1,
+      "closing_time": "11:25"
+    },
+    {
+      "distance_km": 18,
+      "closing_time": "11:43"
+    }
+  ],
+  "access_points": [
+    {
+      "station_name_ja": "西鉄 大保駅",
+      "station_name_en": "Oho Station (Nishitetsu)",
+      "station_code": "",
+      "transport_to_venue_ja": "東へ徒歩約15分",
+      "transport_to_venue_en": "About 15 min walk east",
+      "latitude": 33.411839,
+      "longitude": 130.558164,
+      "walk_minutes": 15,
+      "is_primary": true
+    },
+    {
+      "station_name_ja": "甘木鉄道 大板井駅",
+      "station_name_en": "Oitai Station (Amagi Railway)",
+      "station_code": "",
+      "transport_to_venue_ja": "北へ徒歩約25分",
+      "transport_to_venue_en": "About 25 min walk north",
+      "latitude": 33.398525,
+      "longitude": 130.561014,
+      "walk_minutes": 25,
+      "is_primary": false
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "local_product"
+      ],
+      "description_ja": "特産品（小郡かもめんべい：明太子おせんべいと小郡の鴨のコラボ）※ハーフの部",
+      "description_en": "Local specialty (Ogori Kamo-menbei: mentaiko rice crackers collaborated with Ogori duck) — Half marathon only",
+      "image": null
+    },
+    {
+      "gift_categories": [
+        "towel"
+      ],
+      "description_ja": "ハンドタオル（5km・1.5kmの部）",
+      "description_en": "Hand towel (5km / 1.5km categories)",
+      "image": null
+    }
+  ],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（fukuoka-ogori-half.com）の第49回大会ページとRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "ハーフのビブスの受け渡し方法は公式に明記なし。RUNNETに「受付なし」とあるため reception_type は none"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-01",
+      "end_date": "2026-12-31",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "旧薩摩街道を駆ける、フラットなハーフマラソン",
+  "tagline_en": "A flat half marathon along the old Satsuma Highway",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://fukuoka-ogori-half.com/index.php?page_id=925",
+      "label": "大会概要"
+    },
+    {
+      "url": "https://fukuoka-ogori-half.com/index.php?page_id=921",
+      "label": "募集要項"
+    },
+    {
+      "url": "https://fukuoka-ogori-half.com/index.php?page_id=926",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://fukuoka-ogori-half.com/index.php?page_id=919",
+      "label": "アクセス"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "小郡市陸上競技場",
+  "venue_name_en": "Ogori City Athletic Stadium",
+  "venue_address": "福岡県小郡市大保444番地",
+  "start_lat": 33.411121,
+  "start_lng": 130.568878
+}

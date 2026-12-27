@@ -1,0 +1,225 @@
+{
+  "id": "mtfuji100-2027",
+  "name_ja": "Mt.FUJI100",
+  "name_en": "Mt.FUJI100",
+  "full_name_ja": "Mt.FUJI100 2027",
+  "full_name_en": "Mt.FUJI100 2027",
+  "edition": 15,
+  "date": "2027-04-23",
+  "prefecture": "19",
+  "city_ja": "富士吉田市",
+  "city_en": "Fuji-Yoshida City",
+  "description_ja": "国内外のトップ選手も参加する日本最大の100マイルトレイルレース。FUJI100miの部は富士山こどもの国をスタートし、富士山の山麓・登山道・歩道・林道など総距離100マイルに及ぶコースを経て、富士北麓公園 富士山GXスタジアムにフィニッシュする。KAI70k、ASUMI40kの部は富士北麓公園をスタートして同地点にフィニッシュする、山梨県内を走るコース。参加賞はTHE NORTH FACE Tシャツ。フィニッシュ会場ではEXPOやおもてなしブースが楽しめる。累積標高は＋6,463m（FUJI100mi）、+2,917m（KAI70k）、+1,481m（ASUMI40k）。",
+  "description_en": "Japan's largest 100-mile trail race, attracting top domestic and international runners. FUJI100mi starts at Fuji-san Children's Land and finishes at Fuji Hokuroku Park's Fuji-san GX Stadium via roughly 100 miles of mountain trails, paths and forest roads around Mt. Fuji. KAI70k and ASUMI40k start and finish at Fuji Hokuroku Park within Yamanashi Prefecture. Participation gift: THE NORTH FACE t-shirt.",
+  "official_url": "https://mtfuji100.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 4300,
+  "entry_start_date": "2026-10-19",
+  "entry_end_date": "2027-02-28",
+  "entry_closed": false,
+  "reception_type": "both",
+  "reception_note_ja": "富士北麓公園で受付。FUJI100miは4/23（金）8:00〜14:00、KAI70kは4/23 8:00〜18:00と4/24 8:00〜13:30、ASUMI40kは4/23 8:00〜18:00と4/24 8:00〜11:30、SAKUYAは4/25（日）8:00〜8:45。",
+  "reception_note_en": "Check-in at Fuji Hokuroku Park. FUJI100mi: Fri 4/23 8:00-14:00. KAI70k: 4/23 8:00-18:00 and 4/24 8:00-13:30. ASUMI40k: 4/23 8:00-18:00 and 4/24 8:00-11:30. SAKUYA: Sun 4/25 8:00-8:45.",
+  "tags": [
+    "トレイル",
+    "ウルトラマラソン",
+    "富士山",
+    "景色が良い"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": "富士山こどもの国、富士山麓の登山道・歩道・林道、富士北麓公園",
+    "highlights_en": "Fuji-san Children's Land, mountain trails and forest roads around Mt. Fuji, Fuji Hokuroku Park",
+    "notes_ja": "累積標高（上り）：FUJI100mi +6,463m、KAI70k +2,917m、ASUMI40k +1,481m。今大会からFUJI100miでポールの使用を試験的に認める（F5以降、一部区間は禁止）",
+    "notes_en": "Cumulative elevation gain: FUJI100mi +6,463m, KAI70k +2,917m, ASUMI40k +1,481m. Poles are allowed on a trial basis in FUJI100mi from F5 onward, with some restricted sections"
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 165.3,
+      "time_limit_minutes": 2730,
+      "start_time": "17:00",
+      "capacity": 2000,
+      "entry_fee": 50000,
+      "entry_fee_u25": null,
+      "name_ja": "FUJI100mi",
+      "name_en": "FUJI100mi",
+      "description_ja": "4/23（金）17:00・17:15・17:30の3ウェーブでスタート、4/25（日）14:30最終関門。累積標高+6,463m。寄付エントリー105,000円。一般・寄付エントリーは終了",
+      "description_en": "Three wave starts on Fri 4/23 (17:00, 17:15, 17:30), final cutoff Sun 4/25 14:30. Elevation gain +6,463m. Donation entry ¥105,000. General and donation entries are closed",
+      "eligibility_ja": null,
+      "eligibility_en": null,
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 67.9,
+      "time_limit_minutes": 1260,
+      "start_time": "14:00",
+      "capacity": 1000,
+      "entry_fee": 30000,
+      "entry_fee_u25": null,
+      "name_ja": "KAI70k",
+      "name_en": "KAI70k",
+      "description_ja": "4/24（土）14:00スタート、4/25（日）11:00最終関門。累積標高+2,917m。寄付エントリー81,000円。エントリーは終了",
+      "description_en": "Starts Sat 4/24 14:00, final cutoff Sun 4/25 11:00. Elevation gain +2,917m. Donation entry ¥81,000. Entries are closed",
+      "eligibility_ja": null,
+      "eligibility_en": null,
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 38.5,
+      "time_limit_minutes": 570,
+      "start_time": "12:00",
+      "capacity": 1000,
+      "entry_fee": 22000,
+      "entry_fee_u25": null,
+      "name_ja": "ASUMI40k",
+      "name_en": "ASUMI40k",
+      "description_ja": "4/24（土）12:00スタート、21:30最終関門。累積標高+1,481m。寄付エントリー60,000円。エントリーは終了",
+      "description_en": "Starts Sat 4/24 12:00, final cutoff 21:30. Elevation gain +1,481m. Donation entry ¥60,000. Entries are closed",
+      "eligibility_ja": null,
+      "eligibility_en": null,
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 8.6,
+      "time_limit_minutes": 180,
+      "start_time": "09:00",
+      "capacity": 300,
+      "entry_fee": 5500,
+      "entry_fee_u25": null,
+      "name_ja": "SAKUYA（8.6km / U-20 5.7km）",
+      "name_en": "SAKUYA (8.6km / U-20 5.7km)",
+      "description_ja": "4/25（日）開催。8.6kmは9:00スタート・5,500円、U-20 5.7kmは9:15スタート・3,300円。2種目合計300名の先着順",
+      "description_en": "Held Sun 4/25. 8.6km starts 9:00 (¥5,500); U-20 5.7km starts 9:15 (¥3,300). First come, first served, 300 places in total",
+      "eligibility_ja": "中学生以上（U-20は20歳未満）",
+      "eligibility_en": "Middle school age and above (U-20: under 20)",
+      "course_gpx_file": null,
+      "waves": null,
+      "course_highlights": []
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [
+    {
+      "station_name_ja": "富士急行線 富士山駅",
+      "station_name_en": "Fujisan Station (Fujikyu Railway)",
+      "station_code": "",
+      "transport_to_venue_ja": "大会循環バス（1日券2,200円〜、1/29販売開始予定）で富士北麓公園へ",
+      "transport_to_venue_en": "Race loop bus to Fuji Hokuroku Park (1-day pass from ¥2,200; sales planned from Jan 29)",
+      "latitude": 35.483536,
+      "longitude": 138.7957,
+      "walk_minutes": null,
+      "is_primary": true
+    }
+  ],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [
+    {
+      "gift_categories": [
+        "tshirt"
+      ],
+      "description_ja": "THE NORTH FACE Tシャツ",
+      "description_en": "THE NORTH FACE t-shirt",
+      "image": null
+    }
+  ],
+  "completion_gifts": [],
+  "result": null,
+  "created_at": "2026-11-01T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:16:03.788Z",
+  "_metadata": {
+    "data_source": "公式サイト（mtfuji100.com）の2027年大会要項・大会日程・アクセスとRUNNET大会ページから作成",
+    "data_accuracy_notes": [
+      "2026-11-01: RUNNET週刊ガイド掲載大会として新規作成",
+      "2026-12-27: 公式サイトとRUNNETの大会ページで全項目を再確認して更新",
+      "FUJI100mi・KAI70k・ASUMI40kの一般/寄付エントリーは11/15に終了し、12/1に抽選結果を発表済み。受付中はSAKUYAのみ（Mt.FUJI100 Miniは categories 対象外）",
+      "SAKUYAの参加賞はRUNNETで「未定」",
+      "コースマップは2027年版への修正中のため、関門・エイドは未入力",
+      "会場座標はWikipediaの富士北麓公園の座標"
+    ],
+    "last_verified": "2026-12-27",
+    "detail_level": "medium"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "優先エントリー",
+      "label_en": "Priority Entry",
+      "start_date": "2026-10-19",
+      "end_date": "2026-11-15",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "一般・寄付エントリー",
+      "label_en": "General / Donation Entry",
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-15",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 1
+    },
+    {
+      "label_ja": "SAKUYAエントリー",
+      "label_en": "SAKUYA Entry",
+      "start_date": "2026-11-02",
+      "end_date": "2027-02-28",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 2
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": "富士山麓を駆ける、日本最大の100マイルトレイルレース",
+  "tagline_en": "Japan's largest 100-mile trail race around the foot of Mt. Fuji",
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://mtfuji100.com/about/information/",
+      "label": "大会要項"
+    },
+    {
+      "url": "https://mtfuji100.com/racers/schedule/",
+      "label": "大会日程"
+    },
+    {
+      "url": "https://mtfuji100.com/news/20261001/",
+      "label": "2027大会概要発表"
+    },
+    {
+      "url": "https://mtfuji100.com/access/access/",
+      "label": "アクセス"
+    }
+  ],
+  "entry_links": [],
+  "venue_name_ja": "富士北麓公園 富士山GXスタジアム",
+  "venue_name_en": "Fuji Hokuroku Park Fuji-san GX Stadium",
+  "venue_address": "山梨県富士吉田市上吉田立石5000",
+  "start_lat": 35.454114,
+  "start_lng": 138.768019
+}

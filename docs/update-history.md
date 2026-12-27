@@ -2307,3 +2307,18 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 - `scripts/generate-seed-races.js` に `--check` を追加（`pnpm run check:seed`）。書き出さずに JSON とシードSQLを比べ、食い違う大会のIDと再生成コマンドを示して失敗する。生成日時と改行コードの違いは無視
 - `.github/workflows/test.yml` に `check:seed` と `test:tools` を追加。`test:tools`（クロール・シード生成・Worker入口の処理）はこれまで CI で実行されていなかった
 - `CLAUDE.md` に、シードSQLも同じPRにコミットすることを明記
+
+## 2026-12-27 取り込み漏れだった2027年の6大会を追加
+
+2026-11-01 に RUNNET週刊ガイドから作成した6大会が、#196 のマージ後にローカルブランチ `crawl/update-2026-11-01` へコミットされたまま残っていた。公式サイトとRUNNETで再確認し、最新の内容に直して追加した。
+
+- 追加した大会（`src/data/races/`）
+  - `fukuoka-ogori-half-marathon-2027.json`（3/14）: 5kmと1.5kmのスタート時刻を訂正。受付方法、関門、アクセスを追加
+  - `kuki-marathon-2027.json`（3/21）: ビブスは郵送。1.5kmの2部門、関門、給水所、参加賞を追加。ハーフペアリレーと1.5kmファミリーは定員到達で受付終了
+  - `yaizu-minato-marathon-2027.json`（4/4）: 全種目のスタート時刻を訂正（前回大会の値だった）。3.2kmと1.9kmの参加資格、関門、会場座標を訂正・追加
+  - `mtfuji100-2027.json`（4/23〜25）: 距離を訂正（165.3km / 38.5km / SAKUYA 8.6km・5.7km）。受付日程と会場座標を追加・訂正。受付中はSAKUYAのみ
+  - `gifu-seiryu-half-marathon-2027.json`（4/25）: スタート時刻と関門を追加。ハーフの一般枠は定員到達で受付終了、第2期は中止のため削除。3kmは受付中
+  - `echigo-country-trail-2027.json`（6/13）: 参加費、2.5kmの部、関門、受付日程、シャトルバスを追加
+- ふるさと納税枠や海外枠は、対象者が限られ締切表示を誤らせるため、受付中のものは `entry_periods` に含めず `data_accuracy_notes` に記載
+- 英訳のない独自タグは既存の共通タグに置き換え
+- `migrations/seed-races-all.sql` を再生成

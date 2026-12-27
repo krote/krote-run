@@ -28,15 +28,81 @@ function escJson(arr) {
   return esc(JSON.stringify(arr));
 }
 
+// 利用者の登録（user_races / user_race_results）が ID で参照する表と、同じ行とみなす列。
+// 全削除して入れ直すと ID が変わり、利用者が選んだ種目が ON DELETE SET NULL で消える
+const CATEGORY_KEY = ['distance_type', 'distance_km', 'name_ja'];
+const ENTRY_PERIOD_KEY = ['label_ja'];
+
+/** key の列が row と一致する条件（NULL 同士も一致とみなす） */
+function matchKey(key, row) {
+  return key.map((column) => `${column} IS ${esc(row[column])}`).join(' AND ');
+}
+
+/**
+ * ID を保ったまま、table の raceId の行を rows に揃える SQL。
+ * rows に無い行を消し、ある行は更新し、足りない行だけを追加する。
+ */
+function syncRowsSQL(table, raceId, key, rows) {
+  const matches = rows.map((row) => matchKey(key, row));
+  const duplicated = matches.find((m, i) => matches.indexOf(m) !== i);
+  if (duplicated) throw new Error(`${raceId}: ${table} に区別できない行がある（${duplicated}）`);
+
+  const keep = rows.length > 0 ? ` AND NOT (${matches.map((m) => `(${m})`).join(' OR ')})` : '';
+  const lines = [`DELETE FROM ${table} WHERE race_id = ${esc(raceId)}${keep};`];
+  rows.forEach((row, i) => {
+    const where = `race_id = ${esc(raceId)} AND ${matches[i]}`;
+    const columns = Object.keys(row);
+    const updates = columns.filter((c) => !key.includes(c)).map((c) => `${c} = ${esc(row[c])}`);
+    lines.push(`UPDATE ${table} SET ${updates.join(', ')} WHERE ${where};`);
+    lines.push(`INSERT INTO ${table} (race_id, ${columns.join(', ')})
+  SELECT ${[raceId, ...columns.map((c) => row[c])].map(esc).join(', ')} WHERE NOT EXISTS (SELECT 1 FROM ${table} WHERE ${where});`);
+  });
+  return lines;
+}
+
+function categoryRow(cat, idx) {
+  return {
+    distance_type: cat.distance_type,
+    distance_km: cat.distance_km,
+    time_limit_minutes: cat.time_limit_minutes || 0,
+    start_time: cat.start_time || '',
+    capacity: cat.capacity || 0,
+    entry_fee: cat.entry_fee ?? null,
+    entry_fee_u25: cat.entry_fee_u25 ?? null,
+    name_ja: cat.name_ja ?? null,
+    name_en: cat.name_en ?? null,
+    description_ja: cat.description_ja ?? null,
+    description_en: cat.description_en ?? null,
+    eligibility_ja: cat.eligibility_ja ?? null,
+    eligibility_en: cat.eligibility_en ?? null,
+    course_gpx_file: cat.course_gpx_file ?? null,
+    waves: JSON.stringify(cat.waves || []),
+    sort_order: idx,
+  };
+}
+
+function entryPeriodRow(ep, idx) {
+  return {
+    category_id: ep.category_id ?? null,
+    label_ja: ep.label_ja || '一般エントリー',
+    label_en: ep.label_en || 'General Entry',
+    start_date: ep.start_date,
+    end_date: ep.end_date,
+    entry_fee: ep.entry_fee ?? null,
+    sort_order: idx,
+    closed_early: !!ep.closed_early,
+  };
+}
+
 function generateRaceSQL(r) {
   const ci = r.course_info || {};
   const lines = [];
 
   // 子テーブルの既存データを先に削除する
+  // race_categories と race_entry_periods は利用者の登録から参照されるため、ここでは消さず syncRowsSQL で揃える
   // race_course_highlights.category_id → race_categories.id は NO ACTION FK のため、
   // INSERT OR REPLACE INTO races のカスケード削除より前に手動削除が必要
   lines.push(`DELETE FROM race_course_highlights WHERE race_id = ${esc(r.id)};`);
-  lines.push(`DELETE FROM race_categories WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM aid_stations WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM checkpoints WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM access_points WHERE race_id = ${esc(r.id)};`);
@@ -45,7 +111,6 @@ function generateRaceSQL(r) {
   lines.push(`DELETE FROM participation_gifts WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM completion_gifts WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM race_entry_links WHERE race_id = ${esc(r.id)};`);
-  lines.push(`DELETE FROM race_entry_periods WHERE race_id = ${esc(r.id)};`);
   lines.push(`DELETE FROM reception_sessions WHERE race_id = ${esc(r.id)};`);
   // race_travel_times は calc-travel-times.js が生成する migrations/seed-travel-times.sql で投入する。
   // JSON に travel_times がある場合だけ JSON を正として置き換え、空なら DB の値を保持する
@@ -167,20 +232,15 @@ function generateRaceSQL(r) {
   updated_at = excluded.updated_at;`);
 
   // race_categories（+ カテゴリに付随する course_highlights）
-  if (r.categories && r.categories.length > 0) {
-    r.categories.forEach((cat, idx) => {
-      lines.push(`INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
-  (${esc(r.id)}, ${esc(cat.distance_type)}, ${esc(cat.distance_km)}, ${esc(cat.time_limit_minutes || 0)}, ${esc(cat.start_time || '')}, ${esc(cat.capacity || 0)}, ${esc(cat.entry_fee ?? null)}, ${esc(cat.entry_fee_u25 ?? null)}, ${esc(cat.name_ja ?? null)}, ${esc(cat.name_en ?? null)}, ${esc(cat.description_ja ?? null)}, ${esc(cat.description_en ?? null)}, ${esc(cat.eligibility_ja ?? null)}, ${esc(cat.eligibility_en ?? null)}, ${esc(cat.course_gpx_file ?? null)}, ${escJson(cat.waves || [])}, ${idx});`);
-      // カテゴリ直下の course_highlights: サブクエリで category_id を取得
-      // （last_insert_rowid() は race_course_highlights INSERT後に更新されるため使用不可）
-      if (cat.course_highlights && cat.course_highlights.length > 0) {
-        cat.course_highlights.forEach((ch, cidx) => {
-          lines.push(`INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
-  (${esc(r.id)}, (SELECT id FROM race_categories WHERE race_id = ${esc(r.id)} AND distance_type = ${esc(cat.distance_type)} ORDER BY id DESC LIMIT 1), ${esc(ch.km)}, ${esc(ch.name_ja)}, ${esc(ch.name_en ?? null)}, ${esc(ch.note_ja ?? null)}, ${esc(ch.note_en ?? null)}, ${cidx});`);
-        });
-      }
+  const categoryRows = (r.categories || []).map(categoryRow);
+  lines.push(...syncRowsSQL('race_categories', r.id, CATEGORY_KEY, categoryRows));
+  (r.categories || []).forEach((cat, idx) => {
+    const categoryId = `(SELECT id FROM race_categories WHERE race_id = ${esc(r.id)} AND ${matchKey(CATEGORY_KEY, categoryRows[idx])})`;
+    (cat.course_highlights || []).forEach((ch, cidx) => {
+      lines.push(`INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja, name_en, note_ja, note_en, sort_order) VALUES
+  (${esc(r.id)}, ${categoryId}, ${esc(ch.km)}, ${esc(ch.name_ja)}, ${esc(ch.name_en ?? null)}, ${esc(ch.note_ja ?? null)}, ${esc(ch.note_en ?? null)}, ${cidx});`);
     });
-  }
+  });
 
   // aid_stations
   if (r.aid_stations && r.aid_stations.length > 0) {
@@ -247,12 +307,7 @@ function generateRaceSQL(r) {
   }
 
   // race_entry_periods
-  if (r.entry_periods && r.entry_periods.length > 0) {
-    r.entry_periods.forEach((ep, idx) => {
-      lines.push(`INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
-  (${esc(r.id)}, ${esc(ep.category_id ?? null)}, ${esc(ep.label_ja || '一般エントリー')}, ${esc(ep.label_en || 'General Entry')}, ${esc(ep.start_date)}, ${esc(ep.end_date)}, ${esc(ep.entry_fee ?? null)}, ${idx}, ${ep.closed_early ? 1 : 0});`);
-    });
-  }
+  lines.push(...syncRowsSQL('race_entry_periods', r.id, ENTRY_PERIOD_KEY, (r.entry_periods || []).map(entryPeriodRow)));
 
   // race_gallery
   if (r.gallery && r.gallery.length > 0) {

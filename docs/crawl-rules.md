@@ -63,6 +63,10 @@
 | `coords_out_of_japan` | error | `start_lat` / `start_lng` が日本の範囲外 | ジオコーディング導入時 |
 | `entry_fee_missing` | warning | 参加費が `entry_fee`・`categories[].entry_fee`・`entry_periods[].entry_fee` のどこにも無い | Search Console の `offers.price` 欠落指摘（#186） |
 | `entry_period_closed_before_start` | error | 受付開始前の `entry_periods[]` に `closed_early: true` が付いている（前回大会の「受付終了」を読み違えた可能性） | 途中終了フラグの追加時 |
+| `category_duplicate` | error | 距離区分・距離・`name_ja` がすべて同じ種目が1大会に複数ある | シード投入でIDを保つようにした時 |
+| `entry_period_duplicate` | error | 同じ `label_ja` の `entry_periods[]` が1大会に複数ある | シード投入でIDを保つようにした時 |
+
+種目名・距離・受付期間名は、シード投入時に既存の行を探す手がかりになる。変えると別の行とみなされ、利用者が選んだ種目や通知設定が外れるため、表記を整えるだけの変更は避ける。
 
 ## 欠落データの補完（強制抽出）
 

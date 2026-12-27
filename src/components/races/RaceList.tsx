@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useLayoutEffect, useMemo, useRef } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Prefecture, GiftCategory, RaceFilter as RaceFilterType, Locale } from '@/lib/types';
 import type { RaceListItem } from '@/lib/race-list-item';
@@ -11,6 +11,9 @@ import { useTravelSettings } from '@/lib/hooks/useTravelSettings';
 import RaceCard from './RaceCard';
 import RaceCardExp from './RaceCardExp';
 import RaceFilter from './RaceFilter';
+
+/** 固定ヘッダーと余白の高さ。一覧側の scroll-mt-20 と揃える */
+const RESULTS_TOP_PX = 80;
 
 interface RaceListProps {
   races: RaceListItem[];
@@ -50,7 +53,22 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
     window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`);
   }, []);
 
-  const setFilter = (next: RaceFilterType) => updateFilter(next);
+  const resultsRef = useRef<HTMLDivElement>(null);
+  const conditionsChanged = useRef(false);
+  const setFilter = (next: RaceFilterType) => {
+    conditionsChanged.current = true;
+    updateFilter(next);
+  };
+  // 件数が減るとページが縮み、スクロール位置が末尾付近へ飛んで絞り込み欄まで画面外に出る。
+  // 描画前に一覧の先頭へ戻し、飛んだ位置を見せない
+  useLayoutEffect(() => {
+    if (!conditionsChanged.current) return;
+    conditionsChanged.current = false;
+    const results = resultsRef.current;
+    if (results && results.getBoundingClientRect().top < RESULTS_TOP_PX) {
+      results.scrollIntoView({ block: 'start' });
+    }
+  }, [filter]);
   const setView = (v: 'mag' | 'exp') => updateFilter({ ...filter, view: v });
   const setSort = (s: RaceFilterType['sort']) => updateFilter({ ...filter, sort: s });
 
@@ -60,6 +78,10 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
     giftCategories,
     hasTravelSettings: !!travelSettings,
   });
+
+  // PC幅では検索語が入力欄に常に見えている。要約にも出すと、入力のたびにカードを押し下げる。
+  // 狭い幅では絞り込み欄が折りたたまれて見えないため、要約に残す
+  const onlySearchActive = activeConditions.every(({ key }) => key === 'searchText');
 
   const SORT_OPTIONS: { value: RaceFilterType['sort']; label: string }[] = [
     { value: 'date_asc', label: t('sort.dateAsc') },
@@ -89,7 +111,7 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
       </aside>
 
       {/* Results */}
-      <div className="flex-1 min-w-0">
+      <div ref={resultsRef} data-testid="race-results" className="flex-1 min-w-0 scroll-mt-20">
         {/* Results bar */}
         <div className="flex items-center justify-between gap-3 mb-5 flex-wrap">
           <p className="text-sm" style={{ color: 'var(--color-mid)' }}>
@@ -145,7 +167,7 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
           <div
             role="group"
             aria-label={t('filter.active')}
-            className="flex flex-wrap items-center gap-2 mb-5 px-3.5 py-2.5 rounded-[3px]"
+            className={`flex flex-wrap items-center gap-2 mb-5 px-3.5 py-2.5 rounded-[3px] ${onlySearchActive ? 'lg:hidden' : ''}`}
             style={{ background: 'var(--color-paper-warm)', border: '1px solid var(--color-border-soft)' }}
           >
             <span className="text-[0.68rem] font-bold tracking-[0.08em]" style={{ color: 'var(--color-mid)' }}>
@@ -157,7 +179,7 @@ export default function RaceList({ races, prefectures, giftCategories, locale, i
                 type="button"
                 onClick={() => setFilter(without)}
                 aria-label={locale === 'ja' ? `${label}を外す` : `Remove ${label}`}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold rounded-[3px] bg-white"
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold rounded-[3px] bg-white ${key === 'searchText' ? 'lg:hidden' : ''}`}
                 style={{ border: '1px solid var(--color-border)', color: 'var(--color-ink)' }}
               >
                 <span>{label}</span>

@@ -2322,3 +2322,13 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 - ふるさと納税枠や海外枠は、対象者が限られ締切表示を誤らせるため、受付中のものは `entry_periods` に含めず `data_accuracy_notes` に記載
 - 英訳のない独自タグは既存の共通タグに置き換え
 - `migrations/seed-races-all.sql` を再生成
+
+## 2026-12-27 シード投入で利用者が選んだ種目が消える不具合を修正
+
+シードSQLは大会ごとに `race_categories` を全削除して入れ直していた。投入のたびに種目IDが変わり、`user_races.planning_category_id` と `user_race_results.category_id` が `ON DELETE SET NULL` で空になる状態だった。受付期間も同様で、`entry_reminder_period_ids` の対応がずれる。この日の本番投入では消えた登録はなかった（前後の件数で確認）。それ以前の投入で消えた分があるかは不明。
+
+- `scripts/generate-seed-races.js`: `race_categories` と `race_entry_periods` は、IDを保ったまま差分だけを反映する（無くなった行を削除、ある行を更新、無い行を追加）。種目は距離区分・距離・`name_ja`、受付期間は `label_ja` で照合する。ほかの子テーブルは従来どおり入れ直す
+- 種目ごとの見どころも同じ条件で種目に結び付ける（従来は距離区分だけで探しており、同じ区分が複数あると取り違える可能性があった）
+- 照合に使う項目が大会内で重複していれば、生成をエラーで止める。`scripts/validate-races.js` にも `category_duplicate` / `entry_period_duplicate` を追加し、クロールの検査ゲートで止める
+- `migrations/seed-races-all.sql` を再生成。スキーマ変更なし
+- 制約: 種目名・距離・受付期間名を変えると別の行とみなされ、その選択は外れる

@@ -11,6 +11,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { spawnSync } = require('child_process');
+const { DatabaseSync } = require('node:sqlite');
 const { generateRaceSQL, buildSeedSql, compareSeed } = require('./generate-seed-races');
 
 function makeRace(overrides = {}) {
@@ -49,23 +50,143 @@ describe('generateRaceSQL: race_travel_times', () => {
 
   test('ほかの子テーブルは従来どおり削除する', () => {
     const sql = generateRaceSQL(makeRace());
-    assert.match(sql, /DELETE FROM race_categories WHERE race_id = 'test-marathon-2027';/);
-    assert.match(sql, /DELETE FROM race_entry_periods WHERE race_id = 'test-marathon-2027';/);
+    assert.match(sql, /DELETE FROM checkpoints WHERE race_id = 'test-marathon-2027';/);
+    assert.match(sql, /DELETE FROM race_course_highlights WHERE race_id = 'test-marathon-2027';/);
   });
 });
 
-describe('generateRaceSQL: race_entry_periods.closed_early', () => {
-  const period = { label_ja: '一般エントリー', label_en: 'General Entry', start_date: '2026-06-01', end_date: '2026-08-31', entry_fee: null };
+/**
+ * 利用者の登録から参照される表だけを持つDB。生成したSQLのうち、これらの表に関わる文だけを流す。
+ */
+function createSeedDb() {
+  const db = new DatabaseSync(':memory:');
+  db.exec(`
+    PRAGMA foreign_keys = ON;
+    CREATE TABLE races (id TEXT PRIMARY KEY);
+    CREATE TABLE race_categories (
+      id INTEGER PRIMARY KEY AUTOINCREMENT, race_id TEXT NOT NULL REFERENCES races(id) ON DELETE CASCADE,
+      distance_type TEXT NOT NULL, distance_km REAL NOT NULL, time_limit_minutes INTEGER, start_time TEXT, capacity INTEGER,
+      entry_fee INTEGER, entry_fee_u25 INTEGER, name_ja TEXT, name_en TEXT, description_ja TEXT, description_en TEXT,
+      eligibility_ja TEXT, eligibility_en TEXT, course_gpx_file TEXT, waves TEXT, sort_order INTEGER);
+    CREATE TABLE race_entry_periods (
+      id INTEGER PRIMARY KEY AUTOINCREMENT, race_id TEXT NOT NULL REFERENCES races(id) ON DELETE CASCADE,
+      category_id INTEGER REFERENCES race_categories(id) ON DELETE CASCADE,
+      label_ja TEXT NOT NULL, label_en TEXT NOT NULL, start_date TEXT NOT NULL, end_date TEXT, entry_fee INTEGER,
+      sort_order INTEGER, closed_early INTEGER);
+    CREATE TABLE race_course_highlights (
+      id INTEGER PRIMARY KEY AUTOINCREMENT, race_id TEXT NOT NULL, category_id INTEGER REFERENCES race_categories(id) ON DELETE CASCADE,
+      km REAL, name_ja TEXT NOT NULL, name_en TEXT, note_ja TEXT, note_en TEXT, sort_order INTEGER);
+    CREATE TABLE user_races (id TEXT PRIMARY KEY, planning_category_id INTEGER REFERENCES race_categories(id) ON DELETE SET NULL);
+    INSERT INTO races VALUES ('test-marathon-2027'), ('other-2027');
+  `);
+  const tables = /^(DELETE FROM|INSERT OR REPLACE INTO|INSERT INTO|UPDATE) (race_categories|race_entry_periods|race_course_highlights)\b/;
+  return {
+    seed(race) {
+      const statements = generateRaceSQL(makeRace(race)).split(/\n(?=DELETE |INSERT |UPDATE )/).filter((s) => tables.test(s));
+      db.exec(statements.join('\n'));
+    },
+    exec: (sql) => db.exec(sql),
+    all: (sql) => db.prepare(sql).all().map((row) => ({ ...row })),
+    ids: (table, column) => Object.fromEntries(
+      db.prepare(`SELECT id, ${column} AS k FROM ${table} WHERE race_id = 'test-marathon-2027' ORDER BY sort_order`).all().map((r) => [r.k, r.id])
+    ),
+  };
+}
 
-  test('closed_early: true の期間は 1 を出力する', () => {
-    const sql = generateRaceSQL(makeRace({ entry_periods: [{ ...period, closed_early: true }] }));
-    assert.match(sql, /INSERT OR REPLACE INTO race_entry_periods \([^)]*closed_early\)/);
-    assert.match(sql, /'2026-08-31', NULL, 0, 1\);/);
+describe('generateRaceSQL: race_categories は再投入してもIDを保つ', () => {
+  const full = { distance_type: 'full', distance_km: 42.195, name_ja: 'フル', entry_fee: 10000 };
+  const half = { distance_type: 'half', distance_km: 21.0975, name_ja: 'ハーフ', entry_fee: 6000 };
+  const run = { distance_type: 'other', distance_km: 3, name_ja: "Runner's 3km", entry_fee: 1000 };
+
+  test('同じ内容を再投入しても、IDと利用者が選んだ種目が残る', () => {
+    const db = createSeedDb();
+    db.seed({ categories: [full, half] });
+    const before = db.ids('race_categories', 'name_ja');
+    db.exec(`INSERT INTO user_races VALUES ('u1', ${before['ハーフ']})`);
+    db.seed({ categories: [full, half] });
+    assert.deepEqual(db.ids('race_categories', 'name_ja'), before);
+    assert.deepEqual(db.all('SELECT planning_category_id AS c FROM user_races'), [{ c: before['ハーフ'] }]);
   });
 
-  test('closed_early が無い期間は 0 を出力する', () => {
-    const sql = generateRaceSQL(makeRace({ entry_periods: [period] }));
-    assert.match(sql, /'2026-08-31', NULL, 0, 0\);/);
+  test('参加費の変更・並べ替え・追加・削除を反映し、残る種目のIDは変わらない', () => {
+    const db = createSeedDb();
+    db.seed({ categories: [full, half] });
+    const before = db.ids('race_categories', 'name_ja');
+    db.exec(`INSERT INTO user_races VALUES ('keep', ${before['ハーフ']}), ('gone', ${before['フル']})`);
+    db.seed({ categories: [run, { ...half, entry_fee: 7000, description_ja: "It's new" }] });
+    assert.deepEqual(
+      db.all('SELECT name_ja, entry_fee, description_ja, sort_order FROM race_categories ORDER BY sort_order'),
+      [
+        { name_ja: "Runner's 3km", entry_fee: 1000, description_ja: null, sort_order: 0 },
+        { name_ja: 'ハーフ', entry_fee: 7000, description_ja: "It's new", sort_order: 1 },
+      ]
+    );
+    assert.equal(db.ids('race_categories', 'name_ja')['ハーフ'], before['ハーフ']);
+    assert.deepEqual(db.all('SELECT id, planning_category_id AS c FROM user_races ORDER BY id'), [
+      { id: 'gone', c: null }, { id: 'keep', c: before['ハーフ'] },
+    ]);
+  });
+
+  test('種目名が無くてもIDを保ち、行が増えない', () => {
+    const db = createSeedDb();
+    const noName = { distance_type: 'full', distance_km: 42.195, name_ja: null };
+    db.seed({ categories: [noName] });
+    const before = db.all('SELECT id FROM race_categories');
+    db.seed({ categories: [noName] });
+    assert.deepEqual(db.all('SELECT id FROM race_categories'), before);
+  });
+
+  test('種目がすべて無くなれば全行を消し、ほかの大会には触れない', () => {
+    const db = createSeedDb();
+    db.seed({ categories: [full] });
+    db.seed({ id: 'other-2027', categories: [full] });
+    db.seed({ categories: [] });
+    assert.deepEqual(db.all('SELECT race_id FROM race_categories'), [{ race_id: 'other-2027' }]);
+  });
+
+  test('同じ距離区分の種目が複数あっても、見どころを正しい種目に付ける', () => {
+    const db = createSeedDb();
+    const a = { distance_type: 'other', distance_km: 9, name_ja: 'A', course_highlights: [{ km: 1, name_ja: 'Aの見どころ' }] };
+    const b = { distance_type: 'other', distance_km: 5, name_ja: 'B', course_highlights: [{ km: 2, name_ja: 'Bの見どころ' }] };
+    db.seed({ categories: [a, b] });
+    db.seed({ categories: [b, a] });
+    assert.deepEqual(
+      db.all('SELECT h.name_ja AS h, c.name_ja AS c FROM race_course_highlights h JOIN race_categories c ON c.id = h.category_id ORDER BY h.name_ja'),
+      [{ h: 'Aの見どころ', c: 'A' }, { h: 'Bの見どころ', c: 'B' }]
+    );
+  });
+
+  test('区別できない種目があれば、片方を失う前にエラーで止める', () => {
+    assert.throws(() => generateRaceSQL(makeRace({ categories: [full, { ...full, entry_fee: 1 }] })), /test-marathon-2027.*race_categories/);
+  });
+});
+
+describe('generateRaceSQL: race_entry_periods は再投入してもIDを保つ', () => {
+  const general = { label_ja: '一般エントリー', label_en: 'General Entry', start_date: '2026-06-01', end_date: '2026-08-31', entry_fee: null };
+  const late = { label_ja: '追加エントリー', label_en: 'Late Entry', start_date: '2026-09-10', end_date: null, entry_fee: 9000 };
+
+  test('日程と途中終了の変更・追加・削除を反映し、残る期間のIDは変わらない', () => {
+    const db = createSeedDb();
+    db.seed({ entry_periods: [general] });
+    const before = db.ids('race_entry_periods', 'label_ja');
+    assert.deepEqual(db.all('SELECT closed_early FROM race_entry_periods'), [{ closed_early: 0 }]);
+
+    db.seed({ entry_periods: [late, { ...general, end_date: '2026-09-05', closed_early: true }] });
+    assert.deepEqual(
+      db.all('SELECT label_ja, end_date, entry_fee, sort_order, closed_early FROM race_entry_periods ORDER BY sort_order'),
+      [
+        { label_ja: '追加エントリー', end_date: null, entry_fee: 9000, sort_order: 0, closed_early: 0 },
+        { label_ja: '一般エントリー', end_date: '2026-09-05', entry_fee: null, sort_order: 1, closed_early: 1 },
+      ]
+    );
+    assert.equal(db.ids('race_entry_periods', 'label_ja')['一般エントリー'], before['一般エントリー']);
+
+    db.seed({ entry_periods: [general] });
+    assert.deepEqual(db.ids('race_entry_periods', 'label_ja'), before);
+  });
+
+  test('同じ名前の期間があればエラーで止める', () => {
+    assert.throws(() => generateRaceSQL(makeRace({ entry_periods: [general, { ...late, label_ja: general.label_ja }] })), /test-marathon-2027.*race_entry_periods/);
   });
 });
 

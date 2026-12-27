@@ -127,6 +127,33 @@ function validateRace(race, { now = new Date() } = {}) {
     }
   }
 
+  // ── Rule 3c: 種目・受付期間は大会内で区別できること ───────────────
+  // シードSQLはこの組み合わせで既存の行を探し、ID（利用者の登録が参照）を保ったまま更新する
+  const seenCategories = new Set();
+  for (const [i, c] of (race.categories ?? []).entries()) {
+    const key = JSON.stringify([c.distance_type, c.distance_km, c.name_ja ?? null]);
+    if (seenCategories.has(key)) {
+      issues.push({
+        rule: 'category_duplicate',
+        level: 'error',
+        message: `categories[${i}] は距離と name_ja がほかの種目と同じです。name_ja で区別してください`,
+      });
+    }
+    seenCategories.add(key);
+  }
+  const seenPeriods = new Set();
+  for (const [i, p] of (race.entry_periods ?? []).entries()) {
+    const label = p.label_ja || '一般エントリー';
+    if (seenPeriods.has(label)) {
+      issues.push({
+        rule: 'entry_period_duplicate',
+        level: 'error',
+        message: `entry_periods[${i}].label_ja "${label}" がほかの期間と同じです。名前で区別してください`,
+      });
+    }
+    seenPeriods.add(label);
+  }
+
   // ── Rule 4: entry_start_date = 全 entry_periods の最早 start_date ──
   if (race.entry_start_date != null && (race.entry_periods ?? []).length > 0) {
     const validDates = race.entry_periods

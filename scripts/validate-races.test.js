@@ -473,3 +473,28 @@ describe('Rule: race_id_format', () => {
     }
   });
 });
+
+describe('validateRace: 種目・受付期間の重複', () => {
+  const rules = (race) => validateRace(race).map((i) => i.rule);
+  const period = makeRace().entry_periods[0];
+  const half = { distance_type: 'half', distance_km: 21.0975, name_ja: 'ハーフ' };
+
+  test('距離と名前がすべて同じ種目はエラー', () => {
+    const issue = validateRace(makeRace({ categories: [half, { ...half, entry_fee: 5000 }] })).find((i) => i.rule === 'category_duplicate');
+    assert.equal(issue?.level, 'error');
+  });
+
+  test('名前か距離が違う種目は通す', () => {
+    const categories = [half, { ...half, name_ja: 'ハーフ（ペア）' }, { ...half, distance_km: 20 }];
+    assert.ok(!rules(makeRace({ categories })).includes('category_duplicate'));
+  });
+
+  test('同じ名前の受付期間はエラー', () => {
+    const issue = validateRace(makeRace({ entry_periods: [period, { ...period, start_date: '2025-09-01' }] })).find((i) => i.rule === 'entry_period_duplicate');
+    assert.equal(issue?.level, 'error');
+  });
+
+  test('名前が違う受付期間は通す', () => {
+    assert.ok(!rules(makeRace({ entry_periods: [period, { ...period, label_ja: '追加エントリー' }] })).includes('entry_period_duplicate'));
+  });
+});

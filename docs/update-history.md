@@ -2280,3 +2280,11 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 
 - `migrations/seed-races-all.sql` を再生成。#251 で JSON を直した後に再生成されておらず、洞爺湖マラソン2027の種目・定員・参加費と、富士マラソンフェスタ2027のバス案内が古いままだった
 - 本番・stg の D1 は修正後の内容になっていることを確認済み。再投入は不要
+
+## 2026-12-27 シードSQLの更新漏れをCIで検出
+
+#251 でシードが漏れたのは、クロールの自動コミット（再生成済み）の後に JSON だけを手で直したため。マージ後に再生成した SQL を DB に入れたとみられ、DB は正しいままで、Git 上のずれに気づけなかった。
+
+- `scripts/generate-seed-races.js` に `--check` を追加（`pnpm run check:seed`）。書き出さずに JSON とシードSQLを比べ、食い違う大会のIDと再生成コマンドを示して失敗する。生成日時と改行コードの違いは無視
+- `.github/workflows/test.yml` に `check:seed` と `test:tools` を追加。`test:tools`（クロール・シード生成・Worker入口の処理）はこれまで CI で実行されていなかった
+- `CLAUDE.md` に、シードSQLも同じPRにコミットすることを明記

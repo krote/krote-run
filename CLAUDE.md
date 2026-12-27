@@ -152,6 +152,8 @@ Cloudflare D1 (SQLite)
    ```bash
    node scripts/generate-seed-races.js
    ```
+   - 生成された `migrations/seed-races-all.sql` も同じPRにコミットする。クロールPRを手で直した場合も同様
+   - 漏れはCIの `pnpm run check:seed` が検出する（JSONとシードSQLが一致しなければ失敗）
 
 ### 主要型: RaceFilter
 `src/lib/types.ts` の `RaceFilter` の定義:

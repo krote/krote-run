@@ -7,6 +7,7 @@ import { getDistanceLabel } from '@/lib/utils';
 import { getActiveConditions, MONTH_LABELS, resetConditions, STATUS_OPTIONS } from '@/lib/filter-conditions';
 import { getTagLabel, pickVisibleTags, VISIBLE_TAG_COUNT } from '@/lib/race-tags';
 import type { TravelSettings } from '@/lib/travel';
+import RaceSearchInput from './RaceSearchInput';
 
 interface RaceFilterProps {
   filter: RaceFilterType;
@@ -144,17 +145,10 @@ export default function RaceFilter({ filter, prefectures, giftCategories, availa
 
         {/* Search */}
         <div>
-          <input
-            type="text"
-            placeholder={locale === 'ja' ? '大会名で検索…' : 'Search by name…'}
+          <RaceSearchInput
             value={filter.searchText}
-            onChange={(e) => onChange({ ...filter, searchText: e.target.value })}
-            className="w-full px-3 py-2 text-sm rounded-[3px] focus:outline-none focus:ring-2"
-            style={{
-              background: 'white',
-              border: '1px solid var(--color-border)',
-              color: 'var(--color-ink)',
-            }}
+            placeholder={locale === 'ja' ? '大会名で検索…' : 'Search by name…'}
+            onSearch={(searchText) => onChange({ ...filter, searchText })}
           />
         </div>
 

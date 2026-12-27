@@ -1,5 +1,5 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-22T14:06:04.941Z
+-- 生成日時: 2026-12-27T05:40:59.359Z
 -- 対象ファイル数: 218 件（既存 2 件はskip）
 
 -- ==================
@@ -4750,7 +4750,7 @@ INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, tim
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
   ('fuji-marathon-festa-2027', 'other', 6, 40, '13:20', 0, 5000, NULL, '駅伝の部 小中学生（1.5km×4名）', 'Ekiden Relay, Students (1.5 km x 4)', '中学生男子・中学生女子・小学生（男女混合）。1チーム5,000円。補員2名まで', 'Junior high boys, junior high girls, and elementary (mixed). 5,000 yen per team. Up to 2 reserves.', NULL, NULL, NULL, '[]', 4);
 INSERT OR REPLACE INTO access_points (race_id, station_name_ja, station_name_en, station_code, transport_to_venue_ja, transport_to_venue_en, latitude, longitude, walk_minutes, is_primary, sort_order) VALUES
-  ('fuji-marathon-festa-2027', '御殿場駅', 'Gotemba Station', '', '大会当日は富士山口0番乗り場から臨時バスで約30分（片道720円）', 'Special race-day bus from Fujisan exit, stop 0: about 30 minutes (720 yen one way)', 0, 0, NULL, 1, 0);
+  ('fuji-marathon-festa-2027', '御殿場駅', 'Gotemba Station', '', '大会当日は御殿場駅富士山口バス乗り場0番から臨時バスで約35分（料金未定、昨年は片道720円）', 'Special race-day bus from Gotemba Station Fujisan exit, stop 0: about 35 minutes (fare to be announced; 720 yen one way last year)', 0, 0, NULL, 1, 0);
 INSERT OR REPLACE INTO participation_gifts (race_id, gift_categories, description_ja, description_en, image, sort_order) VALUES
   ('fuji-marathon-festa-2027', '["towel"]', '大会オリジナルタオル（大会当日のお渡し）', 'Original event towel (handed out on race day)', NULL, 0);
 INSERT OR REPLACE INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early) VALUES
@@ -29521,7 +29521,11 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
-  ('toyako-marathon-2027', 'full', 42.195, 0, '', 0, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '[]', 0);
+  ('toyako-marathon-2027', 'full', 42.195, 330, '', 4500, 11500, NULL, 'マラソン', 'Marathon', NULL, NULL, NULL, NULL, NULL, '[]', 0);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('toyako-marathon-2027', '10k', 10, 0, '', 0, 5000, NULL, '10km', '10km', NULL, NULL, NULL, NULL, NULL, '[]', 1);
+INSERT OR REPLACE INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order) VALUES
+  ('toyako-marathon-2027', '5k', 5, 0, '', 0, 5000, NULL, '5km', '5km', NULL, NULL, NULL, NULL, NULL, '[]', 2);
 INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES
   ('toyako-marathon-2027', 5, '09:45');
 INSERT OR REPLACE INTO checkpoints (race_id, distance_km, closing_time) VALUES

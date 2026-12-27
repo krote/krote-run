@@ -97,8 +97,7 @@ describe('RaceFilter - インタラクション', () => {
     const onChange = vi.fn();
     render(<RaceFilter {...defaultProps} onChange={onChange} />);
     const input = screen.getByPlaceholderText('大会名で検索…');
-    // controlled component のため1文字ずつ検証
-    await user.type(input, '東');
+    await user.type(input, '東{Enter}');
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ searchText: '東' }));
   });
 

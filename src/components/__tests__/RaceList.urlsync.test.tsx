@@ -67,36 +67,37 @@ afterEach(() => {
 describe('RaceList - URL同期', () => {
   it('検索してもサーバーへのナビゲーションを起こさない', async () => {
     render(<RaceList {...baseProps} races={races} />);
-    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京');
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京{Enter}');
     expect(routerReplace).not.toHaveBeenCalled();
     expect(routerPush).not.toHaveBeenCalled();
   });
 
   it('検索語が URL のクエリに反映される', async () => {
     render(<RaceList {...baseProps} races={races} />);
-    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京');
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京{Enter}');
     expect(replaceStateSpy).toHaveBeenCalled();
     expect(window.location.search).toContain(`q=${encodeURIComponent('東京')}`);
   });
 
   it('URL のパス（ロケール接頭辞を含む）は変えない', async () => {
     render(<RaceList {...baseProps} races={races} />);
-    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京');
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京{Enter}');
     expect(window.location.pathname).toBe('/ja/races');
   });
 
   it('検索語を消すと検索クエリも消える（他の絞り込みは残る）', async () => {
     render(<RaceList {...baseProps} races={races} />);
     const input = screen.getByPlaceholderText('大会名で検索…');
-    await user.type(input, '東京');
+    await user.type(input, '東京{Enter}');
     expect(window.location.search).toContain('q=');
     await user.clear(input);
+    await user.keyboard('{Enter}');
     expect(window.location.search).not.toContain('q=');
   });
 
   it('絞り込み自体はこれまでどおり動く', async () => {
     render(<RaceList {...baseProps} races={races} />);
-    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京');
+    await user.type(screen.getByPlaceholderText('大会名で検索…'), '東京{Enter}');
     expect(screen.getByText('1件の大会')).toBeInTheDocument();
   });
 });

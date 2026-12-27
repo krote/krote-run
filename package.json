@@ -33,6 +33,7 @@
     "crawl": "node tools/crawl/index.js",
     "crawl:dry": "node tools/crawl/index.js --dry-run",
     "discover": "node tools/discover/index.js",
+    "check:seed": "node scripts/generate-seed-races.js --check",
     "validate:races": "node scripts/validate-races.js",
     "geocode:venues": "node scripts/geocode-venues.js",
     "geocode:venues:dry": "node scripts/geocode-venues.js --dry-run",

@@ -33,6 +33,13 @@ jobs:
       - name: Run tests
         run: pnpm test
 
+      - name: Run tests (tools, scripts)
+        run: pnpm run test:tools
+
+      # race JSON だけを直してシードSQLを再生成し忘れると、次の DB 投入で古い内容に戻る
+      - name: Check seed SQL is up to date
+        run: pnpm run check:seed
+
       - name: Lint
         run: pnpm run lint
 

@@ -17,9 +17,9 @@
   "entry_capacity": null,
   "entry_start_date": "2026-08-03",
   "entry_end_date": "2026-10-18",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "both",
+  "reception_note_ja": "うるま市役所与那城庁舎で引換。前日1/23は13:00〜18:00（全種目）、当日1/24はハーフ6:00〜8:00、10km 6:00〜8:50、ポケモンラン9:30〜11:10。大会側は前日までの引換を推奨。有料の郵送受取を申し込んだ人は引換不要。",
+  "reception_note_en": "Pick up your bib at the Uruma City Yonashiro Government Building: Jan 23, 13:00-18:00 (all events); Jan 24, half 6:00-8:00, 10 km 6:00-8:50, Pokemon Run 9:30-11:10. Pickup by the day before is recommended. Not needed if you ordered paid mail delivery.",
   "tags": [
     "往復コース",
     "アップダウン少なめ",
@@ -89,17 +89,18 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T09:04:27.443Z",
-  "updated_at": "2026-11-15T09:30:29.416Z",
+  "updated_at": "2026-12-29T23:26:44.824Z",
   "_metadata": {
     "data_source": "公式サイト（https://ayahashi-roadrace.com/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/106519）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-11-15）",
-      "公式サイトのテキストは第23回大会（2025年3月2日開催）の情報のみで、候補の第25回（2027-01-24）の情報は掲載されていないため、date・edition・entry_periods・参加費・定員・受付方法・各種目の制限時間とスタート時刻などは null または空にした。",
+      "公式サイトのテキストは第23回大会（2025年3月2日開催）の情報のみで、候補の第25回（2027-01-24）の情報は掲載されていないため、date・edition・entry_periods・参加費・定員・各種目の制限時間とスタート時刻などは null または空にした。",
       "full_name_ja・full_name_en は、第25回の正式名称が公式サイトで確認できないため null とした。",
       "大会名・会場・種目の距離・コースの特徴は回によって変わりにくいため抽出した。",
       "候補情報のエントリー期間（2026-08-03〜2026-10-18）は公式サイトで確認できなかったため採用していない。",
       "会場住所は事務局（うるま市与那城総合公園内）の所在地。第23回の開催場所は与那城総合公園（スタート・フィニッシュ）と記載されている。",
-      "ハーフの距離 21.0975km は一般的なハーフマラソンの距離で、公式サイトに数値の記載はない。"
+      "ハーフの距離 21.0975km は一般的なハーフマラソンの距離で、公式サイトに数値の記載はない。",
+      "受付方法はスポーツエントリーの第25回大会ページ（https://www.sportsentry.ne.jp/event/t/106519）で確認（2026-12-30）"
     ],
     "last_verified": "2026-11-15",
     "detail_level": "light"

@@ -17,9 +17,9 @@
   "entry_capacity": null,
   "entry_start_date": "2026-08-01",
   "entry_end_date": "2026-11-03",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "選手受付なし。大会1週間前頃にアスリートビブスと計測タグを郵送。",
+  "reception_note_en": "No check-in. Bibs and timing tags are mailed about one week before the race.",
   "tags": [
     "河川敷コース",
     "淀川左岸",
@@ -187,7 +187,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T08:59:40.362Z",
-  "updated_at": "2026-11-17T15:11:41.602Z",
+  "updated_at": "2026-12-29T23:26:44.833Z",
   "_metadata": {
     "data_source": "公式サイト（http://hirakata-taikyo.org/hhm/guide.html）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -196,9 +196,9 @@
       "第50回の回数・正式名称は公式サイトでは確認できず、候補情報（大会情報サイト）のみの記載のため、edition と full_name は null としました。",
       "種目の距離、参加資格、ハーフの制限時間3時間、コース（淀川左岸緊急用河川敷道路、淀川河川公園枚方地区発着～樟葉ゴルフ場前折り返し）、会場は回によって変わりにくい項目として公式サイトから抽出しました。",
       "会場の住所は公式サイトに記載がないため null です（最寄り駅は京阪電車「枚方公園」駅から徒歩5分）。",
-      "受付方法（reception_type）は第42回の情報しかなく最新回の内容を確認できないため null としました。",
       "小学生・中学生・高校生・二十歳・視覚障がい者の各種目は、カテゴリを主要なものに絞って掲載しています。",
-      "2026-11-17: 自動クロールで更新"
+      "2026-11-17: 自動クロールで更新",
+      "受付方法はRUNNET（raceId=395766）とスポーツエントリー（https://www.sportsentry.ne.jp/event/t/106372）の第50回大会ページで確認（2026-12-30）"
     ],
     "last_verified": "2026-11-17",
     "detail_level": "light"

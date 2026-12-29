@@ -18,9 +18,9 @@
   "entry_start_date": "2026-08-01",
   "entry_end_date": "2026-11-03",
   "entry_closed": false,
-  "reception_type": "",
-  "reception_note_ja": "",
-  "reception_note_en": "",
+  "reception_type": "both",
+  "reception_note_ja": "アスリートビブス引換券（2027年2月上旬に送付予定）と交換。前日2/20は13:00〜16:00に住友金属鉱山アリーナ青梅、当日2/21は10kmが7:30〜8:30に青梅市役所、30kmが8:00〜10:30に河辺小学校。本人のみ受取可。",
+  "reception_note_en": "Exchange your bib voucher (mailed in early February 2027). Feb 20, 13:00-16:00 at Sumitomo Metal Mining Arena Ome; Feb 21, 10 km 7:30-8:30 at Ome City Hall and 30 km 8:00-10:30 at Kabe Elementary School. In person only.",
   "tags": [
     "東京",
     "歴史ある大会"
@@ -85,16 +85,16 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-08-31T14:52:20.077Z",
-  "updated_at": "2026-09-04T14:28:37.862Z",
+  "updated_at": "2026-12-29T23:26:44.832Z",
   "_metadata": {
     "data_source": "公式サイト（ohme-marathon.jp）、日本陸上競技連盟公式サイト、sportsentry.ne.jp等の公開情報から作成（2026-08-31）",
     "data_accuracy_notes": [
       "開催日2027-02-21（第59回）はohme-marathon.jp「第59回エントリー概要」ページ、sportsentry.ne.jp、jaaf.or.jpの複数ソースで確認済み。公式サイトのトップページ自体には日付の明記なし",
       "エントリー区分・期間・定員・参加費はohme-marathon.jp「第59回エントリー概要」（2026年7月7日掲載）に基づく",
-      "ゼッケン受付方法（前日／当日／郵送の別）は公式サイト内で確認できず未入力（reception_type, reception_note を空にした）",
       "参加賞・完走賞の詳細は公式サイトで確認できず未入力のため空配列",
       "エイドステーション、周辺スポット、気象データ、コース高低差、会場座標（venue_address, start_lat/lng）は未確認のため空/null",
-      "2026-09-04: 自動クロールで更新"
+      "2026-09-04: 自動クロールで更新",
+      "受付方法は公式サイトの第59回大会要項PDF（https://www.ohme-marathon.jp/about/_pdf/59_outline.pdf）で確認（2026-12-30）"
     ],
     "last_verified": "2026-09-04",
     "detail_level": "light"

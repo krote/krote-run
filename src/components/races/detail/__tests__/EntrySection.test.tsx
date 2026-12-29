@@ -101,3 +101,24 @@ describe('EntrySection - 途中終了（closed_early）', () => {
     expect(screen.queryByTestId('entry-period-closed-early')).toBeNull();
   });
 });
+
+describe('EntrySection - 受付方法', () => {
+  const cases = [
+    ['ja', 'unknown', '未定'],
+    ['en', 'unknown', 'TBD'],
+    ['ja', 'race_day', '当日受付'],
+    ['ja', 'pre_mail', '郵送受付'],
+  ] as const;
+
+  it.each(cases)('%s: %s は「%s」と表示する', (locale, reception_type, label) => {
+    const race = makeRace({ date: '2027-04-04', reception_type });
+    render(<EntrySection race={race} locale={locale} today="2027-01-01" />);
+    expect(screen.getByText(label)).toBeInTheDocument();
+  });
+
+  it('未確認の大会に「当日受付」と表示しない', () => {
+    const race = makeRace({ date: '2027-04-04', reception_type: 'unknown' });
+    render(<EntrySection race={race} locale="ja" today="2027-01-01" />);
+    expect(screen.queryByText('当日受付')).toBeNull();
+  });
+});

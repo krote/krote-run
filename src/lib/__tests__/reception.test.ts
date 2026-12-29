@@ -18,6 +18,10 @@ describe('canReceiveOnRaceDay', () => {
       expect(canReceiveOnRaceDay(makeRace({ reception_type: 'none', reception_sessions: [] }))).toBe(false);
     });
 
+    it('unknown → false', () => {
+      expect(canReceiveOnRaceDay(makeRace({ reception_type: 'unknown', reception_sessions: [] }))).toBe(false);
+    });
+
     it('both → true', () => {
       expect(canReceiveOnRaceDay(makeRace({ reception_type: 'both', reception_sessions: [] }))).toBe(true);
     });

@@ -31,10 +31,14 @@ function fromMinutes(minutes: number): string {
 /**
  * 受付制約による前泊必須判定。
  * pre_mail / none は受付なし → 前泊必須にならない。
+ * unknown（未確認）で受付日の情報もない → 前泊必須と断定しない。
  * pre_day のみ（当日受付なし）→ 前泊必須。
  */
 function requiresOvernightDueToReception(race: ReceptionInput): boolean {
   if (race.reception_type === 'pre_mail' || race.reception_type === 'none') {
+    return false;
+  }
+  if (race.reception_type === 'unknown' && race.reception_sessions.length === 0) {
     return false;
   }
   return !canReceiveOnRaceDay(race);

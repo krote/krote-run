@@ -74,7 +74,8 @@ export interface Race {
   updated_at: string; // ISO datetime string
 }
 
-export type ReceptionType = 'pre_day' | 'race_day' | 'both' | 'pre_mail' | 'none';
+/** `unknown` は受付方法が未確認の大会（race JSON では null または空文字） */
+export type ReceptionType = 'pre_day' | 'race_day' | 'both' | 'pre_mail' | 'none' | 'unknown';
 
 // ==================
 // ReceptionSession

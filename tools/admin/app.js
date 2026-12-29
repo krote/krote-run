@@ -177,7 +177,7 @@ function populateForm(r) {
   // エントリーリンク
   renderEntryLinks(r.entry_links ?? []);
 
-  setVal('f-reception_type', r.reception_type ?? 'pre_day');
+  setVal('f-reception_type', r.reception_type ?? '');
   setVal('f-reception_note_ja', r.reception_note_ja ?? '');
   setVal('f-reception_note_en', r.reception_note_en ?? '');
 

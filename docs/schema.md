@@ -38,7 +38,7 @@ ER図は `docs/er-diagram.drawio` で管理しています。[draw.io](https://a
 | entry_start_date | text | YES | — | `YYYY-MM-DD` |
 | entry_end_date | text | YES | — | `YYYY-MM-DD` |
 | entry_closed | integer(bool) | NO | `false` | 定員到達等で受付終了フラグ。`true` のとき日付に関わらず `entry_closed` 扱い |
-| reception_type | text | NO | `"race_day"` | `race_day` / `none` / `pre_only` 等 |
+| reception_type | text | NO | `"race_day"` | `pre_day` / `race_day` / `both` / `pre_mail` / `none` / `unknown`（未確認）。JSONで未設定ならシード生成時に `unknown` とする |
 | reception_note_ja | text | NO | `""` | |
 | reception_note_en | text | NO | `""` | |
 | tags | text | NO | `"[]"` | JSON: `string[]` |

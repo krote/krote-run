@@ -27,6 +27,22 @@ function makeRace(overrides = {}) {
   };
 }
 
+describe('generateRaceSQL: reception_type', () => {
+  for (const [label, overrides] of [['null', { reception_type: null }], ['空文字', { reception_type: '' }], ['キーなし', {}]]) {
+    test(`${label}なら当日受付とみなさず unknown にする`, () => {
+      const sql = generateRaceSQL(makeRace(overrides));
+      assert.match(sql, /'unknown'/);
+      assert.doesNotMatch(sql, /'race_day'/);
+    });
+  }
+
+  test('値があればそのまま使う', () => {
+    const sql = generateRaceSQL(makeRace({ reception_type: 'pre_mail' }));
+    assert.match(sql, /'pre_mail'/);
+    assert.doesNotMatch(sql, /'unknown'/);
+  });
+});
+
 describe('generateRaceSQL: race_travel_times', () => {
   test('travel_times が空なら race_travel_times を削除しない（seed-travel-times.sql で投入したデータを保持）', () => {
     const sql = generateRaceSQL(makeRace({ travel_times: [] }));

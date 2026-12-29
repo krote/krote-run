@@ -569,7 +569,7 @@ const server = http.createServer(async (req, res) => {
           entry_capacity: 0,
           entry_start_date: null,
           entry_end_date: null,
-          reception_type: 'pre_day',
+          reception_type: '',
           reception_note_ja: '',
           reception_note_en: '',
           tags: [],

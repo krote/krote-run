@@ -218,3 +218,14 @@ describe('calcDayTripStatus - pre_mail（受付なし）', () => {
     expect(result.status).toBe('day_trip');
   });
 });
+
+describe('calcDayTripStatus - unknown（受付方法が未確認）', () => {
+  it('受付日が分からないため前泊必須と断定せず、スタート時刻基準で計算する', () => {
+    const race = makeRace({
+      reception_type: 'unknown',
+      reception_sessions: [],
+      categories: [makeCategory({ start_time: '09:00' })],
+    });
+    expect(calcDayTripStatus(race, 60, baseSettings).status).toBe('day_trip');
+  });
+});

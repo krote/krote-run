@@ -30,6 +30,7 @@ export default function EntrySection({ race, locale, today }: EntrySectionProps)
       both:     { ja: '前日・当日受付', en: 'Day-before & Race day' },
       pre_mail: { ja: '郵送受付', en: 'Mail-in' },
       none:     { ja: 'なし', en: 'None' },
+      unknown:  { ja: '未定', en: 'TBD' },
     };
     return map[type] ?? { ja: type, en: type };
   };

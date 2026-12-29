@@ -157,7 +157,7 @@ function generateRaceSQL(r) {
   ${esc(r.entry_start_date)},
   ${esc(r.entry_end_date)},
   ${r.entry_closed ? '1' : '0'},
-  ${esc(r.reception_type || 'race_day')},
+  ${esc(r.reception_type || 'unknown')},
   ${esc(r.reception_note_ja || '')},
   ${esc(r.reception_note_en || '')},
   ${escJson(r.tags)},

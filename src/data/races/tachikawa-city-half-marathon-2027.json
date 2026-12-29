@@ -17,9 +17,9 @@
   "entry_capacity": null,
   "entry_start_date": "2026-10-16",
   "entry_end_date": "2026-11-16",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "2月下旬以降に参加案内、アスリートビブス・計測チップ、国営昭和記念公園の仮入園券などを郵送。",
+  "reception_note_en": "Race information, bib with timing chip and a temporary Showa Kinen Park admission ticket are mailed from late February.",
   "tags": [
     "日本陸連公認コース",
     "滑走路スタート",
@@ -199,7 +199,7 @@
   ],
   "result": null,
   "created_at": "2026-11-15T09:20:59.236Z",
-  "updated_at": "2026-11-17T15:11:58.595Z",
+  "updated_at": "2026-12-29T23:26:44.834Z",
   "_metadata": {
     "data_source": "公式サイト（https://tachikawa-half.jp/）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -211,8 +211,9 @@
       "全体の定員は公式に明記されていないため null。ハーフの定員7,000名は一般・知的障がいの部と生徒・学生の部の合計。",
       "10kmレースと3km・1マイル・親子ペアの制限時間は記載がない。ハーフマラソンは12:40終了のため、10:00スタートから160分とした。",
       "1マイルは約1.609kmに換算して記載。",
-      "会場の住所と受付方法（前日・当日など）は記載がないため null。",
-      "2026-11-17: 自動クロールで更新"
+      "会場の住所は記載がないため null。",
+      "2026-11-17: 自動クロールで更新",
+      "受付方法は公式サイトのよくあるご質問（https://tachikawa-half.jp/pages/faqs）で確認（2026-12-30）"
     ],
     "last_verified": "2026-11-17",
     "detail_level": "light"

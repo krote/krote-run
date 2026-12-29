@@ -17,9 +17,9 @@
   "entry_capacity": null,
   "entry_start_date": "2026-09-15",
   "entry_end_date": "2027-02-01",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "race_day",
+  "reception_note_ja": "7:50から受付開始。各部のスタート30分前に締切。",
+  "reception_note_en": "Check-in opens at 7:50 and closes 30 minutes before each start.",
   "tags": [
     "荒川河川敷"
   ],
@@ -129,7 +129,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-11-15T09:09:54.624Z",
-  "updated_at": "2026-11-15T09:30:34.752Z",
+  "updated_at": "2026-12-29T23:26:44.831Z",
   "_metadata": {
     "data_source": "公式サイト（https://sportswiz.jp/k_arakawa/concept.html）の公開情報から自動生成（2026-11-15）",
     "data_accuracy_notes": [
@@ -139,8 +139,9 @@
       "大会名・回数（第119回）は候補情報に基づく。公式サイト上では回数を確認できていない。",
       "開催地（江戸川区）と住所は、文字化けした郵便番号132-0034などからの判読であり、要確認。候補情報の開催地は「東京都」のみ。",
       "種目と開始時間（1km・3kmは8:30、その他は9:00）は文字化けテキストから判読した。30kmの種目やリレーらしき種目（20km）の詳細は判読不能。時間制限・参加費の対応関係も不明のため null とした。",
-      "会場名と受付方法も判読できず null とした。",
-      "候補情報のエントリー期間（2026-09-15〜2027-02-01）は公式サイトで確認できないため採用していない。"
+      "会場名も判読できず null とした。",
+      "候補情報のエントリー期間（2026-09-15〜2027-02-01）は公式サイトで確認できないため採用していない。",
+      "受付方法は公式サイトの大会概要（毎月開催の共通要項）で確認（2026-12-30）"
     ],
     "last_verified": "2026-11-15",
     "detail_level": "light"

@@ -2349,3 +2349,10 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
   - `ueda-vertical-race-2027.json`: 7コースと参加費・定員を追加。公式サイトの本文を取得できず、スポーツエントリーの掲載による
   - 千葉マラソンフェスタ・柏の葉パークマラソン・THE CHALLENGE RACE YAMAGUCHI ほか: 関連リンクとタグを整理
 - `migrations/seed-races-all.sql` を再生成
+
+## 2026-12-30 UEDA VERTICAL RACEの情報を公式サイトで補完
+
+- `src/data/races/ueda-vertical-race-2027.json`: 7コースのスタート時刻、会場（大星神社）の住所と座標、受付方法（国内在住者は事前発送、海外在住者は会場受付）、表彰式と駐車場の案内を追加
+- 前回取得できなかった公式サイトの本文は、ページに埋め込まれた別HTMLにあった。開催日・定員・参加費は登録済みの内容と一致
+- 住所は公式サイトに記載がないため、公式コース図のスタート座標とOpenStreetMapから特定
+- `migrations/seed-races-all.sql` を再生成

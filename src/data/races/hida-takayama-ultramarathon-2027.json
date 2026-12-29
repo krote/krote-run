@@ -1,0 +1,143 @@
+{
+  "id": "hida-takayama-ultramarathon-2027",
+  "name_ja": "飛騨高山ウルトラマラソン",
+  "name_en": "Hida Takayama Ultramarathon",
+  "full_name_ja": "第15回 飛騨高山ウルトラマラソン",
+  "full_name_en": "The 15th Hida Takayama Ultramarathon",
+  "edition": 15,
+  "date": "2027-06-13",
+  "prefecture": "21",
+  "city_ja": "高山市",
+  "city_en": "Takayama City",
+  "description_ja": "岐阜県高山市の飛騨高山ビッグアリーナを会場に、100kmと70kmの2種目で行われるウルトラマラソン。一般とU25（25歳以下）の参加区分があり、ふるさと納税による参加枠も設けられている。完走者全員に完走メダルとWEB完走証が贈られる。",
+  "description_en": "An ultramarathon held at Hida Takayama Big Arena in Takayama City, Gifu Prefecture, with 100km and 70km events. It offers General and U25 (age 25 and under) divisions, plus entry slots through furusato nozei (hometown tax donation). All finishers receive a finisher's medal and a web finisher's certificate.",
+  "official_url": "https://www.r-wellness.com/takayama/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 3500,
+  "entry_start_date": "2026-12-11",
+  "entry_end_date": "2027-04-02",
+  "entry_closed": true,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "ナンバーカード・計測タグは大会前に発送。参加案内は大会約3週間前（5月中旬予定）にメールで配信。",
+  "reception_note_en": "Bib numbers and timing tags are mailed before the event. Participant information is emailed about 3 weeks before the race (planned for mid-May).",
+  "tags": [
+    "ウルトラマラソン",
+    "一般道路"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 100,
+      "time_limit_minutes": 840,
+      "start_time": "04:30",
+      "capacity": 2300,
+      "entry_fee": 23000,
+      "entry_fee_u25": null,
+      "name_ja": "100km",
+      "name_en": "100km",
+      "description_ja": "大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住23,000円・海外在住26,000円、U25（大会当日25歳以下）は国内在住18,400円・海外在住20,800円。スタートはWAVE A 4:30／B 4:50／C 5:10。",
+      "description_en": "Healthy men and women aged 18 or over on race day (excluding high school students). General: 23,000 yen (Japan residents) / 26,000 yen (overseas). U25 (25 or under on race day): 18,400 yen (Japan) / 20,800 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.",
+      "waves": null
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 70,
+      "time_limit_minutes": 660,
+      "start_time": "04:30",
+      "capacity": 1200,
+      "entry_fee": 19500,
+      "entry_fee_u25": null,
+      "name_ja": "70km",
+      "name_en": "70km",
+      "description_ja": "大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住19,500円・海外在住22,500円、U25（大会当日25歳以下）は国内在住15,600円・海外在住18,000円。スタートはWAVE A 4:30／B 4:50／C 5:10。",
+      "description_en": "Healthy men and women aged 18 or over on race day (excluding high school students). General: 19,500 yen (Japan residents) / 22,500 yen (overseas). U25 (25 or under on race day): 15,600 yen (Japan) / 18,000 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:16:56.205Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://www.r-wellness.com/takayama/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107728）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典：公式サイト（r-wellness.com/takayama）の大会要項・エントリー・アクセス・ふるさと納税ページ。",
+      "定員は合計3,500名（予定）。100km 2,300名（一般2,200・U25 50・ふるさと納税50）、70km 1,200名（一般1,150・U25 25・ふるさと納税25）と記載されており、内訳の表記には曖昧さがある。",
+      "制限時間は100kmが14時間00分、70kmが11時間00分。募集人数の結果によりウェーブスタートが増える場合がある。",
+      "コース路面の種類は公式テキストに明記がなく、一般道路を走行するとの記載から road と判断した。",
+      "受付方法（ゼッケン受け取り）は明記がなく、ナンバーカードを大会前に発送するとの記載から pre_mail とした。",
+      "大会専用駐車場は別途申込制（2,500円、先着1,200枠）。",
+      "全募集枠（ふるさと納税枠を含む）が定員に達し受付終了（公式エントリーページ、2026-12-29確認）。本来の期間は2026-12-11〜2027-04-02",
+      "entry_fee は一般・国内在住の金額。U25・海外在住の金額は種目の説明に記載"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-12-11",
+      "end_date": "2027-04-02",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0,
+      "closed_early": true
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://www.r-wellness.com/takayama/entry/",
+      "label": "ENTRY"
+    },
+    {
+      "url": "https://www.r-wellness.com/takayama/outline/",
+      "label": "大会要項"
+    },
+    {
+      "url": "https://www.r-wellness.com/takayama/hurusato-entry/",
+      "label": "ふるさと納税エントリー"
+    },
+    {
+      "url": "https://www.r-wellness.com/takayama/access/",
+      "label": "アクセス・駐車場"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "飛騨高山ビッグアリーナ",
+  "venue_name_en": "Hida Takayama Big Arena",
+  "venue_address": "〒506-0051 岐阜県高山市中山町600番地",
+  "start_lat": 36.150177,
+  "start_lng": 137.233002
+}

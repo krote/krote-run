@@ -152,5 +152,16 @@
     "link_href": "/races",
     "link_label_ja": "大会一覧を見る",
     "link_label_en": "Browse all races"
+  },
+  {
+    "slug": "2026-12-29-race-data-update",
+    "date": "2026-12-29",
+    "title_ja": "新たに12大会を掲載しました",
+    "title_en": "12 Races Added",
+    "body_ja": "以下の12大会を新たに掲載しました。\n・千葉マラソンフェスタ（1/30・千葉県千葉市）\n・柏の葉パークマラソン（2/11・千葉県柏市）\n・UP RUN彩湖マラソン（2/13・埼玉県戸田市）\n・THE CHALLENGE RACE YAMAGUCHI（2/20・山口県山口市）\n・リバーサイドさかえドラムマラソン（2/21・千葉県栄町）\n・南房総100km・75kmみちくさウルトラマラソン（3/13・千葉県勝浦市）\n・BIWAKO24（3/20・滋賀県大津市）\n・青梅高水パラチノース国際トレイルラン（4/4・東京都青梅市）\n・UEDA VERTICAL RACE 太郎山登山競走（5/3・長野県上田市）\n・奥信濃100（6/4・長野県木島平村）\n・飛騨高山ウルトラマラソン（6/13・岐阜県高山市）\n・NORTH KYOTO 100（7/3・京都府京都市上京区）",
+    "body_en": "We've added the following 12 races:\n- Chiba Marathon Festa (Jan 30, Chiba)\n- Kashiwanoha Park Marathon (Feb 11, Kashiwa, Chiba)\n- UP RUN Saiko Marathon (Feb 13, Toda, Saitama)\n- THE CHALLENGE RACE YAMAGUCHI (Feb 20, Yamaguchi)\n- Riverside Sakae Drum Marathon (Feb 21, Sakae, Chiba)\n- Minamiboso 100km/75km Michikusa Ultra Marathon (Mar 13, Katsuura, Chiba)\n- BIWAKO24 (Mar 20, Otsu, Shiga)\n- Ome Takamizu Palatinose Int'l Trail Run (Apr 4, Ome, Tokyo)\n- UEDA VERTICAL RACE (May 3, Ueda, Nagano)\n- Okushinano 100 (Jun 4, Kijimadaira, Nagano)\n- Hida Takayama Ultramarathon (Jun 13, Takayama, Gifu)\n- NORTH KYOTO 100 (Jul 3, Kamigyo Ward, Kyoto, Kyoto)",
+    "link_href": "/races",
+    "link_label_ja": "大会一覧を見る",
+    "link_label_en": "Browse all races"
   }
 ]

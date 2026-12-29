@@ -1,0 +1,128 @@
+{
+  "id": "ome-takamizu-palatinose-international-trail-run-2027",
+  "name_ja": "青梅高水パラチノース国際トレイルラン",
+  "name_en": "Ome Takamizu Palatinose Int'l Trail Run",
+  "full_name_ja": "第29回青梅高水パラチノース国際トレイルラン",
+  "full_name_en": "29th Ome Takamizu Palatinose Int'l Trail Run",
+  "edition": 29,
+  "date": "2027-04-04",
+  "prefecture": "13",
+  "city_ja": "青梅市",
+  "city_en": "Ome City",
+  "description_ja": "トレランシーズンの幕開けを告げる東京トレイルランシリーズ第1戦。高水山常福院などを通る青梅の里山コースで、上級者部門(実測30km)と中級者部門(実測15km)の2部門で行われる。「TRAIL OPEN AIR DEMO」と同時開催の予定。",
+  "description_en": "The opening race of the Tokyo Trail Run Series, marking the start of the trail running season. It is held on satoyama trails in Ome, passing places such as Takamizusan Joufukuin, with an advanced division (measured 30 km) and an intermediate division (measured 15 km). It is planned to be held together with the TRAIL OPEN AIR DEMO event.",
+  "official_url": "http://www.kfctriathlon.com/html/event_trail.html",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 2000,
+  "entry_start_date": "2027-01-10",
+  "entry_end_date": "2027-02-23",
+  "reception_type": null,
+  "reception_note_ja": null,
+  "reception_note_en": null,
+  "tags": [
+    "トレイルラン",
+    "里山コース"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "other",
+      "distance_km": 30,
+      "time_limit_minutes": 300,
+      "start_time": "10:00",
+      "capacity": 1000,
+      "entry_fee": 9000,
+      "entry_fee_u25": null,
+      "name_ja": "上級者部門(30km)",
+      "name_en": "Advanced Division (30km)",
+      "description_ja": "実測30km(GPS24.5km)。16歳以上。10km地点(榎峠)の関門は120分で閉鎖。",
+      "description_en": "Measured 30 km (GPS 24.5 km). Ages 16 and over. The checkpoint at the 10 km point (Enoki Pass) closes after 120 minutes.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 15,
+      "time_limit_minutes": null,
+      "start_time": "10:30",
+      "capacity": 1000,
+      "entry_fee": 8000,
+      "entry_fee_u25": null,
+      "name_ja": "中級者部門(15km)",
+      "name_en": "Intermediate Division (15km)",
+      "description_ja": "実測15km(GPS14.3km)。16歳以上。関門・制限時間なし(ずっと歩くのは失格)。",
+      "description_en": "Measured 15 km (GPS 14.3 km). Ages 16 and over. No checkpoints or time limit (walking the entire course results in disqualification).",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:13:47.878Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
+  "_metadata": {
+    "data_source": "公式サイト（http://www.kfctriathlon.com/html/event_trail.html）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108001）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典: 公式サイト(kfctriathlon.com)の第29回の記載。開催日・募集期間は候補情報と一致。",
+      "エントリー期間・参加費・定員は公式サイトの記載による。参加費は上級9000円、中級8000円。",
+      "全体定員は上級1000名と中級1000名の合計で算出(公式に合計の記載はない)。",
+      "受付方法(前日・当日など)は公式サイトに記載がないため null。",
+      "会場の詳細な住所は記載がなく、「東京都青梅市 永山公園総合グランド」(JR青梅駅から徒歩8分)のみ。",
+      "30km部門は上級者部門の制限時間5時間で、10km地点の関門は120分。後援は青梅市予定。",
+      "distance_type は30kmと15kmが選択肢に合わないため other とした。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2027-01-10",
+      "end_date": "2027-02-23",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "http://www.kfctriathlon.com/html/application.html",
+      "label": "お申込み"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "永山公園総合グランド",
+  "venue_name_en": "Nagayama Park General Ground",
+  "venue_address": "東京都青梅市",
+  "start_lat": 35.787956,
+  "start_lng": 139.275848
+}

@@ -2332,3 +2332,20 @@ Cloudflare から再び CPU 制限超過の通知（12/18・12/22）を受けて
 - 照合に使う項目が大会内で重複していれば、生成をエラーで止める。`scripts/validate-races.js` にも `category_duplicate` / `entry_period_duplicate` を追加し、クロールの検査ゲートで止める
 - `migrations/seed-races-all.sql` を再生成。スキーマ変更なし
 - 制約: 種目名・距離・受付期間名を変えると別の行とみなされ、その選択は外れる
+
+## 2026-12-29 discoverで追加した12大会の情報を訂正
+
+`pnpm run discover -- --generate` が作成した PR #260 を、公式サイトと申込ページで再確認して直した。
+
+- CI の失敗: 英訳のない独自タグが15個あり `race-tags.test.ts` が落ちていた。既存の共通タグに置き換え、「登山競走」「バーティカル」だけ `src/lib/race-tags.ts` に訳語を追加
+- 削除: 渥美半島トレイルラン（大会ではなく、講習・ガイド付きのツアー）。掲載は13大会から12大会になり、`src/data/announcements.json` も修正
+- 訂正した大会（`src/data/races/`）
+  - `hida-takayama-ultramarathon-2027.json`: 全枠が定員到達のため受付終了に変更
+  - `okushinano-100-2027.json`: 100km・50kmを受付終了に変更。受付は前日（6/4）と当日で、100kmは前日のみ。競技は6/5
+  - `up-run-saiko-marathon-2027.json`: 第46回のページを参照していたため第47回に変更。参加費・スタート時刻・定員を追加
+  - `biwako-24-2027.json`: エントリー期間をアーリー・一般・レイトに分割し、受付時間を追加。距離が決まらない時間走のため、種目と参加費は説明文に記載
+  - `north-kyoto-100-2027.json`: エントリー期間をアーリー・一般に分割し、参加費・定員・参加資格を追加
+  - `riverside-sakae-drum-marathon-2027.json`: 種目・参加費・スタート時刻・会場・受付方法を追加
+  - `ueda-vertical-race-2027.json`: 7コースと参加費・定員を追加。公式サイトの本文を取得できず、スポーツエントリーの掲載による
+  - 千葉マラソンフェスタ・柏の葉パークマラソン・THE CHALLENGE RACE YAMAGUCHI ほか: 関連リンクとタグを整理
+- `migrations/seed-races-all.sql` を再生成

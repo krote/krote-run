@@ -48,8 +48,8 @@
       "entry_fee_u25": null,
       "name_ja": "50km",
       "name_en": "50km",
-      "description_ja": "日本陸連登録者のみ参加可。代表選考対象大会のみ開催。",
-      "description_en": "Open only to JAAF-registered athletes. Held only at qualifying-selection events.",
+      "description_ja": "日本陸連登録者のみ参加可。",
+      "description_en": "Open only to JAAF-registered athletes.",
       "waves": null
     },
     {
@@ -145,7 +145,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:07:18.320Z",
-  "updated_at": "2026-12-29T10:17:42.541Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://race.rdc-run.com/series/yamaguchi/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
@@ -154,9 +154,10 @@
       "エントリー開始日(2026-08-12)は候補情報(スポーツエントリー)のみの記載で、公式サイトには記載なし。締切(2027-02-16)は公式の「開催週の火曜日いっぱい」の原則および候補情報と一致。",
       "定員は「全種目合計500人で先着順に受付終了」。種目別定員は大会要項の記載で、複数回開催のシリーズ共通の可能性あり。1マイルの定員は記載なし。",
       "制限時間は公式内で食い違い(要項:10km 70分・5km 35分、Q&A・競技規約:10km 90分・5km 40分)のため10km・5kmはnull。1マイルは記載なし。",
-      "50kmは要項・料金表に記載があるが、代表選考対象大会のみ開催とされ、この回での実施は未確認。50kmの制限時間はフルと同じ4時間30分として要項に記載。",
       "開催日時は複数日開催のため要項では個別日程が明記されていない。回数「2」はシリーズ内の開催順(YAMAGUCHI 2)で、通算回数ではない可能性がある。",
-      "距離換算: ハーフは21.0975km、1マイルは約1.609kmとして記載。"
+      "距離換算: ハーフは21.0975km、1マイルは約1.609kmとして記載。",
+      "50kmはスポーツエントリーで2/20開催分の受付を確認（2026-12-29）。制限時間はフルと同じ4時間30分",
+      "1マイルのスタートは公式9:35、スポーツエントリー9:33で食い違う。公式を採用"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
@@ -190,16 +191,8 @@
       "label": "概要"
     },
     {
-      "url": "https://race.rdc-run.com/entry?event=EVT_98cba814",
-      "label": "この大会にエントリー →"
-    },
-    {
       "url": "https://race.rdc-run.com/entry?event=EVT_5d73343e",
-      "label": "20272/20（土）\n        THE CHALLENGE RACE YAMAGUCHI 2\n                エントリー受付中"
-    },
-    {
-      "url": "https://race.rdc-run.com/entry?event=EVT_236f0486",
-      "label": "20273/20（土）\n        THE CHALLENGE RACE YAMAGUCHI 3\n                エントリー受付中"
+      "label": "YAMAGUCHI 2（2/20）エントリー"
     }
   ],
   "completion_gifts": [],

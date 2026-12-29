@@ -23,7 +23,7 @@
   "tags": [
     "周回コース",
     "陸上競技場発着",
-    "年代別表彰"
+    "ペースランナーあり"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -159,7 +159,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:05:32.170Z",
-  "updated_at": "2026-12-29T10:05:32.170Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://gsrun.jp/kashiwanoha/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
@@ -200,15 +200,11 @@
   "info_urls": [
     {
       "url": "https://gsrun.jp/kashiwanoha/#entry",
-      "label": "-申込-"
+      "label": "申込"
     },
     {
       "url": "https://gsrun.jp/kashiwanoha/#access",
-      "label": "-アクセス-"
-    },
-    {
-      "url": "https://gsrun.jp/kashiwanoha/#",
-      "label": "都合が悪くなってしまった場合エントリー完了後キャンセルは出来ますか。"
+      "label": "アクセス"
     }
   ],
   "completion_gifts": [],

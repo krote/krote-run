@@ -9,17 +9,17 @@
   "prefecture": "25",
   "city_ja": "大津市",
   "city_en": "Otsu City",
-  "description_ja": "琵琶湖畔の大津湖岸なぎさ公園で行われる、4・6・12・24時間の4種目から選べる時間走大会。1周約1.9km（予定）のフラットな周回コースで、歩行や休憩を挟みながら参加でき、途中で競技を終えてもそこまでの距離が記録として残る。ラップや通過距離、途中順位は自動計測でその場で確認できる。",
-  "description_en": "A timed endurance event held at Otsu Lakeshore Nagisa Park on the shores of Lake Biwa, with four options: 4, 6, 12 and 24 hours. Participants can run, walk or rest on a flat loop course of about 1.9 km (planned), and the distance covered is recorded even if they finish early. Laps, distance and interim rankings can be checked on the spot through automatic timing.",
-  "official_url": "https://go-trail.net/pages/kamogawa%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E8%B5%B0-kamogawa%EF%BC%91%EF%BC%90%EF%BC%90%E3%83%9E%E3%82%A4%E3%83%AB",
+  "description_ja": "琵琶湖畔の大津湖岸なぎさ公園で行われる、4・6・12・24時間の4種目から選べる時間走大会。3月20日10:00に全種目一斉スタート。1周約1.9km（予定）のフラットな周回コースで、歩行や休憩を挟みながら参加でき、途中で競技を終えてもそこまでの距離が記録として残る。4時間走は2027年に新設。レイトエントリーの参加費は24時間18,000円、12時間13,000円、6時間10,000円、4時間7,000円。",
+  "description_en": "A timed run at Otsu Lakeside Nagisa Park on the shore of Lake Biwa, with a choice of 4, 6, 12 or 24 hours. All events start together at 10:00 on March 20. The flat loop is about 1.9 km (planned). Walking and breaks are allowed, and the distance covered is recorded even if you stop early. The 4-hour event is new for 2027. Late entry fees are 18,000 yen (24h), 13,000 yen (12h), 10,000 yen (6h) and 7,000 yen (4h).",
+  "official_url": "https://go-trail.net/pages/biwako24",
   "entry_fee": null,
   "entry_fee_by_category": false,
   "entry_capacity": 200,
   "entry_start_date": "2026-10-23",
   "entry_end_date": "2027-01-15",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "race_day",
+  "reception_note_ja": "3月20日 8:30〜9:45に会場で受付。署名した参加誓約書の提出後にゼッケンを配布する。代理受付は不可。",
+  "reception_note_en": "Check-in at the venue on March 20, 8:30-9:45. Bibs are handed out after you submit the signed pledge form. Check-in by proxy is not accepted.",
   "tags": [
     "フラットコース",
     "周回コース",
@@ -46,34 +46,47 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:11:20.639Z",
-  "updated_at": "2026-12-29T10:17:36.003Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
-    "data_source": "公式サイト（https://go-trail.net/pages/kamogawa%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E8%B5%B0-kamogawa%EF%BC%91%EF%BC%90%EF%BC%90%E3%83%9E%E3%82%A4%E3%83%AB）の公開情報から自動生成（2026-12-29）",
+    "data_source": "公式サイト（https://go-trail.net/pages/biwako24）の公開情報から作成（2026-12-29）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107465）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
-      "出典は公式サイト（go-trail.net）のBIWAKO24ページ、イベント一覧、ボランティア募集ページ、FAQ。開催日・会場・定員・種目は2027年大会の記載に基づく。",
-      "エントリー期間は公式サイトでレイトエントリー（2027年1月15日まで）のみ確認できた。候補情報の2026-10-23〜2026-11-30（スポーツエントリー掲載）は公式サイトで確認できず採用していない。レイトエントリーの開始日は不明。",
-      "参加費は取得したテキストに記載がなく、不明。",
-      "回数（edition）は記載がなく不明。2027年が初回かどうかも確認できない。",
-      "受付方式（前日受付・当日受付など）は取得したテキストに記載がなく不明。",
-      "コース距離は1周約1.9km（予定）。路面は湖岸の公園周回コースのため road としたが、路面種別の明記はなく推定を含む。",
-      "会場住所は公式イベント一覧の「滋賀県大津市打出浜（大津湖岸なぎさ公園）」による。「なぎさ公園」は複数あるため場所の確認が必要と公式に注意書きあり。",
-      "時間走のため distance_km は null。",
-      "定員200人は全種目合計。種目別定員は不明。",
-      "BIWAKO24のページ本文はFAQの途中で切れており、以降の内容は確認できていない。"
+      "開催日・種目・定員・エントリー期間・受付時間は公式ページで確認。レイトの参加費は、公式がリンクするモシコムの申込ページで確認（2026-12-29）",
+      "時間走で距離が決まらず、categories の必須項目 distance_km を埋められないため種目は登録していない。種目と参加費は説明文に記載",
+      "スポーツエントリー掲載の参加費（24/12/6/4時間）はアーリー15,000/10,000/8,000/5,000円、一般16,000/11,000/8,500/6,000円",
+      "参加資格は大会当日に満18歳以上。定員200人は全種目合計",
+      "路面は湖岸の公園周回コースのため road とした（明記なし）"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
   },
   "entry_periods": [
     {
-      "label_ja": "レイトエントリー",
-      "label_en": "Late Entry",
+      "label_ja": "アーリーエントリー",
+      "label_en": "Early Entry",
       "start_date": "2026-10-23",
-      "end_date": "2027-01-15",
+      "end_date": "2026-10-31",
       "entry_fee": null,
       "category_id": null,
       "sort_order": 0
+    },
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 1
+    },
+    {
+      "label_ja": "レイトエントリー",
+      "label_en": "Late Entry",
+      "start_date": "2026-12-02",
+      "end_date": "2027-01-15",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 2
     }
   ],
   "motif": null,
@@ -90,20 +103,12 @@
   "course_highlights": [],
   "info_urls": [
     {
-      "url": "https://go-trail.net/pages/events",
-      "label": "イベント募集"
-    },
-    {
-      "url": "https://go-trail.net/pages/volunteer",
-      "label": "ボランティア募集"
+      "url": "https://moshicom.com/159337",
+      "label": "レイトエントリー（モシコム）"
     },
     {
       "url": "https://go-trail.net/pages/race-faq#biwa",
-      "label": "BIWAKO24のよくある質問装備・受付・荷物など、よくいただく質問をまとめております。質問を見る →"
-    },
-    {
-      "url": "https://go-trail.net/pages/kamogawa%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E8%B5%B0-kamogawa%EF%BC%91%EF%BC%90%EF%BC%90%E3%83%9E%E3%82%A4%E3%83%AB#entry",
-      "label": "エントリー"
+      "label": "BIWAKO24のよくある質問"
     }
   ],
   "completion_gifts": [],

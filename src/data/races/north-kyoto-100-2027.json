@@ -13,8 +13,8 @@
   "description_en": "An entry-level long trail race for those taking on their first long-distance trail, held on a loop of about 33.5 km (about 900 m of elevation gain) starting and finishing at Kamo Ohashi Bridge in Kyoto. The course centers on roads and forest roads, with shaded trail sections and some adventurous stretches. Start times are set in the evening and at night to avoid the summer heat, and summer-themed aid such as shaved ice, somen noodles and watermelon is planned.",
   "official_url": "https://go-trail.net/pages/north-kyoto-100",
   "entry_fee": null,
-  "entry_fee_by_category": false,
-  "entry_capacity": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 500,
   "entry_start_date": "2026-12-14",
   "entry_end_date": "2027-01-31",
   "reception_type": "race_day",
@@ -22,8 +22,8 @@
   "reception_note_en": "Check-in is held before each category's start. 100km: Sat 7/3 13:30-14:45; 66km: Sat 7/3 20:00-20:30; 33km: Sun 7/4 6:00-6:45; 20km: Sun 7/4 6:00-7:15.",
   "tags": [
     "周回コース",
-    "夏開催",
-    "夜間走行あり"
+    "夏マラソン",
+    "トレイルラン"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -43,13 +43,13 @@
       "distance_km": 20,
       "time_limit_minutes": 300,
       "start_time": "07:30",
-      "capacity": null,
-      "entry_fee": null,
+      "capacity": 100,
+      "entry_fee": 6500,
       "entry_fee_u25": null,
       "name_ja": "20km",
       "name_en": "20km",
-      "description_ja": "7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。",
-      "description_en": "Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning.",
+      "description_ja": "7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは6,000円。",
+      "description_en": "Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning. Junior high school age or older (guardian consent required under 18). Early entry is 6,000 yen.",
       "waves": null
     },
     {
@@ -57,13 +57,13 @@
       "distance_km": 33,
       "time_limit_minutes": 360,
       "start_time": "07:00",
-      "capacity": null,
-      "entry_fee": null,
+      "capacity": 100,
+      "entry_fee": 8000,
       "entry_fee_u25": null,
       "name_ja": "33km",
       "name_en": "33km",
-      "description_ja": "7/4(日)スタート。1周回、獲得標高約900m。",
-      "description_en": "Starts Sun 7/4. One loop, about 900 m of elevation gain.",
+      "description_ja": "7/4(日)スタート。1周回、獲得標高約900m。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは7,000円。",
+      "description_en": "Starts Sun 7/4. One loop, about 900 m of elevation gain. Junior high school age or older (guardian consent required under 18). Early entry is 7,000 yen.",
       "waves": null
     },
     {
@@ -71,13 +71,13 @@
       "distance_km": 66,
       "time_limit_minutes": 840,
       "start_time": "21:00",
-      "capacity": null,
-      "entry_fee": null,
+      "capacity": 100,
+      "entry_fee": 15000,
       "entry_fee_u25": null,
       "name_ja": "66km",
       "name_en": "66km",
-      "description_ja": "7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。",
-      "description_en": "Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running.",
+      "description_ja": "7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。18歳以上。アーリーエントリーは14,000円。",
+      "description_en": "Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running. Age 18 or older. Early entry is 14,000 yen.",
       "waves": null
     },
     {
@@ -85,13 +85,13 @@
       "distance_km": 100,
       "time_limit_minutes": 1320,
       "start_time": "15:00",
-      "capacity": null,
-      "entry_fee": null,
+      "capacity": 200,
+      "entry_fee": 21000,
       "entry_fee_u25": null,
       "name_ja": "100km",
       "name_en": "100km",
-      "description_ja": "7/3(土)午後スタート。3周回、獲得標高約2,700m。",
-      "description_en": "Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain.",
+      "description_ja": "7/3(土)午後スタート。3周回、獲得標高約2,700m。18歳以上。アーリーエントリーは19,000円。",
+      "description_en": "Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain. Age 18 or older. Early entry is 19,000 yen.",
       "waves": null
     }
   ],
@@ -103,31 +103,37 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:17:35.880Z",
-  "updated_at": "2026-12-29T10:17:39.295Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://go-trail.net/pages/north-kyoto-100）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108000）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
-      "出典: 公式サイト go-trail.net の NORTH KYOTO 100 ページ、イベント一覧ページ、大会FAQ。公式サイトは2027年大会の内容。",
-      "エントリー開始日は公式で12月14日（月）開始とあり、2026-12-14と判断。終了日の2027-01-31は公式イベント一覧で確認できたのは20kmの部のみ（モシコム掲載）で、他部門の締切は不明。候補情報（スポーツエントリー）の期間と一致。",
-      "参加費・定員は公式テキストに記載がなく null。",
-      "回数（edition）は記載がなく null。",
-      "ITRAポイント（予定）: 100km 4pt、66km 3pt、33km 1pt。",
-      "エイドは3か所設置予定。紙コップの用意はなく、マイカップ持参が必要。",
-      "1周回約33.5kmのため、33km部門の距離は公式表記（約33km）に従った。"
+      "種目・定員・参加資格・エントリー期間・受付時間・制限時間は公式ページで確認（2026-12-29）。定員500名は種目別定員の合計",
+      "参加費は公式ページに記載がなく、公式がリンクする申込ページ（100km・66km・33kmはスポーツエントリー、20kmはモシコム）で確認。entry_fee は一般エントリーの金額",
+      "ITRAポイントは公式が100km 4pt・66km 3pt・33km 1pt（予定）、スポーツエントリーが100km 3pt・66km 2pt（申請予定）で食い違うため、説明文には載せていない",
+      "エイドは紙コップの用意がなく、マイカップの持参が必要"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
   },
   "entry_periods": [
     {
-      "label_ja": "一般エントリー",
-      "label_en": "General Entry",
+      "label_ja": "アーリーエントリー",
+      "label_en": "Early Entry",
       "start_date": "2026-12-14",
-      "end_date": "2027-01-31",
+      "end_date": "2026-12-31",
       "entry_fee": null,
       "category_id": null,
       "sort_order": 0
+    },
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 1
     }
   ],
   "motif": null,
@@ -144,16 +150,16 @@
   "course_highlights": [],
   "info_urls": [
     {
-      "url": "https://go-trail.net/pages/events",
-      "label": "イベント募集"
+      "url": "https://www.sportsentry.ne.jp/event/t/108000",
+      "label": "100km・66km・33kmの申込（スポーツエントリー）"
     },
     {
-      "url": "https://go-trail.net/pages/volunteer",
-      "label": "ボランティア募集"
+      "url": "https://moshicom.com/159907",
+      "label": "20kmの申込（モシコム）"
     },
     {
       "url": "https://go-trail.net/pages/race-faq#nk",
-      "label": "NORTH KYOTO 100のよくある質問装備・受付・荷物など、よくいただく質問をまとめております。質問を見る →"
+      "label": "NORTH KYOTO 100のよくある質問"
     }
   ],
   "completion_gifts": [],

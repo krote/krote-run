@@ -1,6 +1,6 @@
 -- 自動生成: generate-seed-races.js
--- 生成日時: 2026-12-29T10:17:47.883Z
--- 対象ファイル数: 237 件（既存 2 件はskip）
+-- 生成日時: 2026-12-29T13:43:48.872Z
+-- 対象ファイル数: 236 件（既存 2 件はskip）
 
 -- ==================
 -- オホーツク網走マラソン (abashiri-marathon-2026)
@@ -2465,138 +2465,6 @@ INSERT OR REPLACE INTO race_course_highlights (race_id, category_id, km, name_ja
   ('ashikita-utase-marathon-2027', NULL, NULL, '芦北大橋フィニッシュ', 'Finish at Ashikita Ohashi Bridge', NULL, NULL, 1);
 
 -- ==================
--- 【菜の花と桜】山と海ダブル絶景！渥美半島トレイルラン15km (atsumi-hanto-trail-run-2027)
--- ==================
-DELETE FROM race_course_highlights WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM aid_stations WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM checkpoints WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM access_points WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM nearby_spots WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM weather_history WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM participation_gifts WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM completion_gifts WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM race_entry_links WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM reception_sessions WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM race_results WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM race_gallery WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM race_voices WHERE race_id = 'atsumi-hanto-trail-run-2027';
-DELETE FROM race_time_buckets WHERE race_id = 'atsumi-hanto-trail-run-2027';
-INSERT INTO races (
-  id, name_ja, name_en, date, prefecture, city_ja, city_en,
-  description_ja, description_en, official_url,
-  entry_fee, entry_fee_by_category, entry_capacity,
-  entry_start_date, entry_end_date, entry_closed,
-  reception_type, reception_note_ja, reception_note_en,
-  tags, course_gpx_file,
-  course_max_elevation_m, course_min_elevation_m, course_elevation_diff_m,
-  course_surface, course_certification,
-  course_highlights_ja, course_highlights_en,
-  course_notes_ja, course_notes_en,
-  motif, motif_color, motif_romaji,
-  tagline_ja, tagline_en,
-  hero_image_url, hero_caption_ja, hero_caption_en,
-  venue_name_ja, venue_name_en, venue_address, start_lat, start_lng,
-  created_at, updated_at
-) VALUES (
-  'atsumi-hanto-trail-run-2027',
-  '【菜の花と桜】山と海ダブル絶景！渥美半島トレイルラン15km',
-  'Rape Blossoms and Cherry Blossoms: Mountain and Sea Double Scenic View Atsumi Peninsula Trail Run 15km',
-  '2027-03-28',
-  '23',
-  '豊橋市',
-  'Toyohashi City',
-  '愛知県の渥美半島を走る、全長約15kmのトレイルランイベント。菜の花と桜の季節に、山と海の2つの絶景を楽しめる内容。トレイルランナーズ大阪が主催するツアー形式のイベントとして案内されている。',
-  'A trail run event of about 15km on the Atsumi Peninsula in Aichi Prefecture. Held in the season of rape blossoms and cherry blossoms, it offers both mountain and sea views. It is presented as a tour-style event organized by Trail Runners Osaka.',
-  'http://www.trailrunrun.com/blog/',
-  NULL,
-  0,
-  0,
-  '2026-10-07',
-  '2027-03-24',
-  0,
-  'race_day',
-  '',
-  '',
-  '["山と海の絶景","菜の花と桜","トレイル"]',
-  NULL,
-  0,
-  0,
-  0,
-  'trail',
-  '[]',
-  '',
-  '',
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  '2026-12-29T10:13:03.264Z',
-  '2026-12-29T10:13:03.264Z'
-) ON CONFLICT(id) DO UPDATE SET
-  name_ja = excluded.name_ja,
-  name_en = excluded.name_en,
-  date = excluded.date,
-  prefecture = excluded.prefecture,
-  city_ja = excluded.city_ja,
-  city_en = excluded.city_en,
-  description_ja = excluded.description_ja,
-  description_en = excluded.description_en,
-  official_url = excluded.official_url,
-  entry_fee = excluded.entry_fee,
-  entry_fee_by_category = excluded.entry_fee_by_category,
-  entry_capacity = excluded.entry_capacity,
-  entry_start_date = excluded.entry_start_date,
-  entry_end_date = excluded.entry_end_date,
-  entry_closed = excluded.entry_closed,
-  reception_type = excluded.reception_type,
-  reception_note_ja = excluded.reception_note_ja,
-  reception_note_en = excluded.reception_note_en,
-  tags = excluded.tags,
-  course_gpx_file = excluded.course_gpx_file,
-  course_max_elevation_m = excluded.course_max_elevation_m,
-  course_min_elevation_m = excluded.course_min_elevation_m,
-  course_elevation_diff_m = excluded.course_elevation_diff_m,
-  course_surface = excluded.course_surface,
-  course_certification = excluded.course_certification,
-  course_highlights_ja = excluded.course_highlights_ja,
-  course_highlights_en = excluded.course_highlights_en,
-  course_notes_ja = excluded.course_notes_ja,
-  course_notes_en = excluded.course_notes_en,
-  motif = excluded.motif,
-  motif_color = excluded.motif_color,
-  motif_romaji = excluded.motif_romaji,
-  tagline_ja = excluded.tagline_ja,
-  tagline_en = excluded.tagline_en,
-  hero_image_url = excluded.hero_image_url,
-  hero_caption_ja = excluded.hero_caption_ja,
-  hero_caption_en = excluded.hero_caption_en,
-  venue_name_ja = excluded.venue_name_ja,
-  venue_name_en = excluded.venue_name_en,
-  venue_address = excluded.venue_address,
-  start_lat = excluded.start_lat,
-  start_lng = excluded.start_lng,
-  updated_at = excluded.updated_at;
-DELETE FROM race_categories WHERE race_id = 'atsumi-hanto-trail-run-2027' AND NOT ((distance_type IS 'other' AND distance_km IS 15 AND name_ja IS '渥美半島トレイルラン15km'));
-UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = 'Atsumi Peninsula Trail Run 15km', description_ja = NULL, description_en = NULL, eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'atsumi-hanto-trail-run-2027' AND distance_type IS 'other' AND distance_km IS 15 AND name_ja IS '渥美半島トレイルラン15km';
-INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'atsumi-hanto-trail-run-2027', 'other', 15, 0, '', 0, NULL, NULL, '渥美半島トレイルラン15km', 'Atsumi Peninsula Trail Run 15km', NULL, NULL, NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'atsumi-hanto-trail-run-2027' AND distance_type IS 'other' AND distance_km IS 15 AND name_ja IS '渥美半島トレイルラン15km');
-DELETE FROM race_entry_periods WHERE race_id = 'atsumi-hanto-trail-run-2027' AND NOT ((label_ja IS '一般エントリー'));
-UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-10-07', end_date = '2027-03-24', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'atsumi-hanto-trail-run-2027' AND label_ja IS '一般エントリー';
-INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
-  SELECT 'atsumi-hanto-trail-run-2027', NULL, '一般エントリー', 'General Entry', '2026-10-07', '2027-03-24', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'atsumi-hanto-trail-run-2027' AND label_ja IS '一般エントリー');
-
--- ==================
 -- 安房鴨川みちくさぼちぼちフルマラソン (awa-kamogawa-michikusa-bochibochi-full-marathon-2026)
 -- ==================
 DELETE FROM race_course_highlights WHERE race_id = 'awa-kamogawa-michikusa-bochibochi-full-marathon-2026';
@@ -3511,9 +3379,9 @@ INSERT INTO races (
   '25',
   '大津市',
   'Otsu City',
-  '琵琶湖畔の大津湖岸なぎさ公園で行われる、4・6・12・24時間の4種目から選べる時間走大会。1周約1.9km（予定）のフラットな周回コースで、歩行や休憩を挟みながら参加でき、途中で競技を終えてもそこまでの距離が記録として残る。ラップや通過距離、途中順位は自動計測でその場で確認できる。',
-  'A timed endurance event held at Otsu Lakeshore Nagisa Park on the shores of Lake Biwa, with four options: 4, 6, 12 and 24 hours. Participants can run, walk or rest on a flat loop course of about 1.9 km (planned), and the distance covered is recorded even if they finish early. Laps, distance and interim rankings can be checked on the spot through automatic timing.',
-  'https://go-trail.net/pages/kamogawa%EF%BC%92%EF%BC%94%E6%99%82%E9%96%93%E8%B5%B0-kamogawa%EF%BC%91%EF%BC%90%EF%BC%90%E3%83%9E%E3%82%A4%E3%83%AB',
+  '琵琶湖畔の大津湖岸なぎさ公園で行われる、4・6・12・24時間の4種目から選べる時間走大会。3月20日10:00に全種目一斉スタート。1周約1.9km（予定）のフラットな周回コースで、歩行や休憩を挟みながら参加でき、途中で競技を終えてもそこまでの距離が記録として残る。4時間走は2027年に新設。レイトエントリーの参加費は24時間18,000円、12時間13,000円、6時間10,000円、4時間7,000円。',
+  'A timed run at Otsu Lakeside Nagisa Park on the shore of Lake Biwa, with a choice of 4, 6, 12 or 24 hours. All events start together at 10:00 on March 20. The flat loop is about 1.9 km (planned). Walking and breaks are allowed, and the distance covered is recorded even if you stop early. The 4-hour event is new for 2027. Late entry fees are 18,000 yen (24h), 13,000 yen (12h), 10,000 yen (6h) and 7,000 yen (4h).',
+  'https://go-trail.net/pages/biwako24',
   NULL,
   0,
   200,
@@ -3521,8 +3389,8 @@ INSERT INTO races (
   '2027-01-15',
   0,
   'race_day',
-  '',
-  '',
+  '3月20日 8:30〜9:45に会場で受付。署名した参加誓約書の提出後にゼッケンを配布する。代理受付は不可。',
+  'Check-in at the venue on March 20, 8:30-9:45. Bibs are handed out after you submit the signed pledge form. Check-in by proxy is not accepted.',
   '["フラットコース","周回コース","湖畔"]',
   NULL,
   0,
@@ -3548,7 +3416,7 @@ INSERT INTO races (
   35.00491,
   135.87738,
   '2026-12-29T10:11:20.639Z',
-  '2026-12-29T10:17:36.003Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -3594,10 +3462,16 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'biwako-24-2027';
-DELETE FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND NOT ((label_ja IS 'レイトエントリー'));
-UPDATE race_entry_periods SET category_id = NULL, label_en = 'Late Entry', start_date = '2026-10-23', end_date = '2027-01-15', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'biwako-24-2027' AND label_ja IS 'レイトエントリー';
+DELETE FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND NOT ((label_ja IS 'アーリーエントリー') OR (label_ja IS '一般エントリー') OR (label_ja IS 'レイトエントリー'));
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'Early Entry', start_date = '2026-10-23', end_date = '2026-10-31', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'biwako-24-2027' AND label_ja IS 'アーリーエントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
-  SELECT 'biwako-24-2027', NULL, 'レイトエントリー', 'Late Entry', '2026-10-23', '2027-01-15', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND label_ja IS 'レイトエントリー');
+  SELECT 'biwako-24-2027', NULL, 'アーリーエントリー', 'Early Entry', '2026-10-23', '2026-10-31', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND label_ja IS 'アーリーエントリー');
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-11-01', end_date = '2026-11-30', entry_fee = NULL, sort_order = 1, closed_early = 0 WHERE race_id = 'biwako-24-2027' AND label_ja IS '一般エントリー';
+INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
+  SELECT 'biwako-24-2027', NULL, '一般エントリー', 'General Entry', '2026-11-01', '2026-11-30', NULL, 1, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND label_ja IS '一般エントリー');
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'Late Entry', start_date = '2026-12-02', end_date = '2027-01-15', entry_fee = NULL, sort_order = 2, closed_early = 0 WHERE race_id = 'biwako-24-2027' AND label_ja IS 'レイトエントリー';
+INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
+  SELECT 'biwako-24-2027', NULL, 'レイトエントリー', 'Late Entry', '2026-12-02', '2027-01-15', NULL, 2, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'biwako-24-2027' AND label_ja IS 'レイトエントリー');
 
 -- ==================
 -- びわ湖マラソン (biwako-marathon-2026)
@@ -4598,7 +4472,7 @@ INSERT INTO races (
   '12',
   '千葉市',
   'Chiba City',
-  'Jリーグの試合でも使われるフクダ電子アリーナを メイン会場に、蘇我スポーツ公園内の1周3kmのフラットな周回コースを走る大会。3歳～6歳のチャレンジランから6km、12km、ハーフ、30km、フル、リレーまで幅広い種目があり、初心者から走り慣れた方まで楽しめる。',
+  'Jリーグの試合でも使われるフクダ電子アリーナをメイン会場に、蘇我スポーツ公園内の1周3kmのフラットな周回コースを走る大会。3歳～6歳のチャレンジランから6km、12km、ハーフ、30km、フル、リレーまで幅広い種目があり、初心者から走り慣れた方まで楽しめる。',
   'Held at Soga Sports Park with Fukuda Denshi Arena as the main venue, this event takes place on a flat 3 km loop course. It offers a wide range of events from a Challenge Run for ages 3 to 6 to 6 km, 12 km, half, 30 km, full marathon and relays, suitable for beginners and experienced runners alike.',
   'https://www.goodsports.jp/gs-marathon/ichiran/0130chiba/',
   NULL,
@@ -4610,7 +4484,7 @@ INSERT INTO races (
   'race_day',
   '当日、フクダ電子アリーナ（千葉市蘇我スポーツ公園内）で8:30から受付（6km・12kmは11:30から）。受付終了は各種目のスタート20分前。ゼッケンの事前郵送はなく、受付後に渡される。',
   'Race-day registration at Fukuda Denshi Arena (inside Chiba Soga Sports Park) from 8:30 (from 11:30 for the 6 km and 12 km). Registration closes 20 minutes before each event''s start. Bibs are not mailed in advance and are handed out after check-in.',
-  '["フラットコース","周回コース","3kmの周回"]',
+  '["フラットコース","1周3km周回コース","ペースランナーあり"]',
   NULL,
   0,
   0,
@@ -4635,7 +4509,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-12-29T10:04:00.904Z',
-  '2026-12-29T10:04:00.904Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -7588,11 +7462,11 @@ INSERT INTO races (
   3500,
   '2026-12-11',
   '2027-04-02',
-  0,
+  1,
   'pre_mail',
   'ナンバーカード・計測タグは大会前に発送。参加案内は大会約3週間前（5月中旬予定）にメールで配信。',
   'Bib numbers and timing tags are mailed before the event. Participant information is emailed about 3 weeks before the race (planned for mid-May).',
-  '["ウルトラマラソン","一般道コース","ウェーブスタート"]',
+  '["ウルトラマラソン","一般道路"]',
   NULL,
   0,
   0,
@@ -7617,7 +7491,7 @@ INSERT INTO races (
   36.150177,
   137.233002,
   '2026-12-29T10:16:56.205Z',
-  '2026-12-29T10:17:37.106Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -7663,16 +7537,16 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'hida-takayama-ultramarathon-2027' AND NOT ((distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km') OR (distance_type IS 'ultra' AND distance_km IS 70 AND name_ja IS '70km'));
-UPDATE race_categories SET time_limit_minutes = 840, start_time = '04:30', capacity = 2300, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '100km', description_ja = '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住23,000円・海外在住26,000円、U25（大会当日25歳以下）は国内在住18,400円・海外在住20,800円。スタートはWAVE A 4:30／B 4:50／C 5:10。', description_en = 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 23,000 yen (Japan residents) / 26,000 yen (overseas). U25 (25 or under on race day): 18,400 yen (Japan) / 20,800 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km';
+UPDATE race_categories SET time_limit_minutes = 840, start_time = '04:30', capacity = 2300, entry_fee = 23000, entry_fee_u25 = NULL, name_en = '100km', description_ja = '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住23,000円・海外在住26,000円、U25（大会当日25歳以下）は国内在住18,400円・海外在住20,800円。スタートはWAVE A 4:30／B 4:50／C 5:10。', description_en = 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 23,000 yen (Japan residents) / 26,000 yen (overseas). U25 (25 or under on race day): 18,400 yen (Japan) / 20,800 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'hida-takayama-ultramarathon-2027', 'ultra', 100, 840, '04:30', 2300, NULL, NULL, '100km', '100km', '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住23,000円・海外在住26,000円、U25（大会当日25歳以下）は国内在住18,400円・海外在住20,800円。スタートはWAVE A 4:30／B 4:50／C 5:10。', 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 23,000 yen (Japan residents) / 26,000 yen (overseas). U25 (25 or under on race day): 18,400 yen (Japan) / 20,800 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km');
-UPDATE race_categories SET time_limit_minutes = 660, start_time = '04:30', capacity = 1200, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '70km', description_ja = '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住19,500円・海外在住22,500円、U25（大会当日25歳以下）は国内在住15,600円・海外在住18,000円。スタートはWAVE A 4:30／B 4:50／C 5:10。', description_en = 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 19,500 yen (Japan residents) / 22,500 yen (overseas). U25 (25 or under on race day): 15,600 yen (Japan) / 18,000 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 70 AND name_ja IS '70km';
+  SELECT 'hida-takayama-ultramarathon-2027', 'ultra', 100, 840, '04:30', 2300, 23000, NULL, '100km', '100km', '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住23,000円・海外在住26,000円、U25（大会当日25歳以下）は国内在住18,400円・海外在住20,800円。スタートはWAVE A 4:30／B 4:50／C 5:10。', 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 23,000 yen (Japan residents) / 26,000 yen (overseas). U25 (25 or under on race day): 18,400 yen (Japan) / 20,800 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km');
+UPDATE race_categories SET time_limit_minutes = 660, start_time = '04:30', capacity = 1200, entry_fee = 19500, entry_fee_u25 = NULL, name_en = '70km', description_ja = '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住19,500円・海外在住22,500円、U25（大会当日25歳以下）は国内在住15,600円・海外在住18,000円。スタートはWAVE A 4:30／B 4:50／C 5:10。', description_en = 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 19,500 yen (Japan residents) / 22,500 yen (overseas). U25 (25 or under on race day): 15,600 yen (Japan) / 18,000 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 70 AND name_ja IS '70km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'hida-takayama-ultramarathon-2027', 'ultra', 70, 660, '04:30', 1200, NULL, NULL, '70km', '70km', '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住19,500円・海外在住22,500円、U25（大会当日25歳以下）は国内在住15,600円・海外在住18,000円。スタートはWAVE A 4:30／B 4:50／C 5:10。', 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 19,500 yen (Japan residents) / 22,500 yen (overseas). U25 (25 or under on race day): 15,600 yen (Japan) / 18,000 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 70 AND name_ja IS '70km');
+  SELECT 'hida-takayama-ultramarathon-2027', 'ultra', 70, 660, '04:30', 1200, 19500, NULL, '70km', '70km', '大会当日満18歳以上の健康な男女（高校生を除く）。一般は国内在住19,500円・海外在住22,500円、U25（大会当日25歳以下）は国内在住15,600円・海外在住18,000円。スタートはWAVE A 4:30／B 4:50／C 5:10。', 'Healthy men and women aged 18 or over on race day (excluding high school students). General: 19,500 yen (Japan residents) / 22,500 yen (overseas). U25 (25 or under on race day): 15,600 yen (Japan) / 18,000 yen (overseas). Wave starts: A 4:30 / B 4:50 / C 5:10.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'hida-takayama-ultramarathon-2027' AND distance_type IS 'ultra' AND distance_km IS 70 AND name_ja IS '70km');
 DELETE FROM race_entry_periods WHERE race_id = 'hida-takayama-ultramarathon-2027' AND NOT ((label_ja IS '一般エントリー'));
-UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-12-11', end_date = '2027-04-02', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND label_ja IS '一般エントリー';
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-12-11', end_date = '2027-04-02', entry_fee = NULL, sort_order = 0, closed_early = 1 WHERE race_id = 'hida-takayama-ultramarathon-2027' AND label_ja IS '一般エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
-  SELECT 'hida-takayama-ultramarathon-2027', NULL, '一般エントリー', 'General Entry', '2026-12-11', '2027-04-02', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'hida-takayama-ultramarathon-2027' AND label_ja IS '一般エントリー');
+  SELECT 'hida-takayama-ultramarathon-2027', NULL, '一般エントリー', 'General Entry', '2026-12-11', '2027-04-02', NULL, 0, 1 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'hida-takayama-ultramarathon-2027' AND label_ja IS '一般エントリー');
 
 -- ==================
 -- さくらんぼマラソン大会 (higashine-sakuranbo-marathon-2026)
@@ -13567,7 +13441,7 @@ INSERT INTO races (
   'race_day',
   '柏の葉公園内（総合競技場正面入口横）にて8:30から受付。ハーフマラソンは9:40から。各種目スタート20分前まで。ゼッケン等の事前郵送はなく、当日受付で渡されます。',
   'Registration is held at Kashiwanoha Park (next to the main entrance of the stadium) from 8:30, and from 9:40 for the half marathon, until 20 minutes before each event''s start. Bibs are not mailed in advance and are handed out at race-day registration.',
-  '["周回コース","陸上競技場発着","年代別表彰"]',
+  '["周回コース","陸上競技場発着","ペースランナーあり"]',
   NULL,
   0,
   0,
@@ -13592,7 +13466,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-12-29T10:05:32.170Z',
-  '2026-12-29T10:05:32.170Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -17449,7 +17323,7 @@ INSERT INTO races (
   'both',
   '前日受付は3月12日 15:00～18:00、当日受付は3月13日 3:30～4:30（いずれも三日月シーパークホテル勝浦）。電車の場合は前日でないと間に合わない。大会1週間前に参加者通知書を郵送し、当日受付で提示してゼッケンを受け取る。',
   'Pre-day reception on March 12, 15:00-18:00, and race-day reception on March 13, 3:30-4:30, both at Mikazuki Sea Park Hotel Katsuura. Those traveling by train must pick up their bib the day before to make it in time. A participant notice is mailed one week before the event and must be presented at reception to receive the bib.',
-  '["ウルトラマラソン","房総半島縦断","ゆっくり走る大会"]',
+  '["ウルトラマラソン","ゆっくり走る大会","海沿いコース"]',
   NULL,
   0,
   0,
@@ -17474,7 +17348,7 @@ INSERT INTO races (
   35.149853,
   140.309708,
   '2026-12-29T10:09:15.731Z',
-  '2026-12-29T10:17:38.218Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -20807,15 +20681,15 @@ INSERT INTO races (
   'An entry-level long trail race for those taking on their first long-distance trail, held on a loop of about 33.5 km (about 900 m of elevation gain) starting and finishing at Kamo Ohashi Bridge in Kyoto. The course centers on roads and forest roads, with shaded trail sections and some adventurous stretches. Start times are set in the evening and at night to avoid the summer heat, and summer-themed aid such as shaved ice, somen noodles and watermelon is planned.',
   'https://go-trail.net/pages/north-kyoto-100',
   NULL,
-  0,
-  0,
+  1,
+  500,
   '2026-12-14',
   '2027-01-31',
   0,
   'race_day',
   '受付は各部門のスタート前に実施。100km: 7/3(土)13:30〜14:45、66km: 7/3(土)20:00〜20:30、33km: 7/4(日)6:00〜6:45、20km: 7/4(日)6:00〜7:15。',
   'Check-in is held before each category''s start. 100km: Sat 7/3 13:30-14:45; 66km: Sat 7/3 20:00-20:30; 33km: Sun 7/4 6:00-6:45; 20km: Sun 7/4 6:00-7:15.',
-  '["周回コース","夏開催","夜間走行あり"]',
+  '["周回コース","夏マラソン","トレイルラン"]',
   NULL,
   0,
   0,
@@ -20840,7 +20714,7 @@ INSERT INTO races (
   35.029552,
   135.756714,
   '2026-12-29T10:17:35.880Z',
-  '2026-12-29T10:17:39.295Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -20886,22 +20760,25 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND NOT ((distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20km') OR (distance_type IS 'other' AND distance_km IS 33 AND name_ja IS '33km') OR (distance_type IS 'ultra' AND distance_km IS 66 AND name_ja IS '66km') OR (distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km'));
-UPDATE race_categories SET time_limit_minutes = 300, start_time = '07:30', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '20km', description_ja = '7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。', description_en = 'Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20km';
+UPDATE race_categories SET time_limit_minutes = 300, start_time = '07:30', capacity = 100, entry_fee = 6500, entry_fee_u25 = NULL, name_en = '20km', description_ja = '7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは6,000円。', description_en = 'Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning. Junior high school age or older (guardian consent required under 18). Early entry is 6,000 yen.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'north-kyoto-100-2027', 'other', 20, 300, '07:30', 0, NULL, NULL, '20km', '20km', '7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。', 'Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20km');
-UPDATE race_categories SET time_limit_minutes = 360, start_time = '07:00', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '33km', description_ja = '7/4(日)スタート。1周回、獲得標高約900m。', description_en = 'Starts Sun 7/4. One loop, about 900 m of elevation gain.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 33 AND name_ja IS '33km';
+  SELECT 'north-kyoto-100-2027', 'other', 20, 300, '07:30', 100, 6500, NULL, '20km', '20km', '7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは6,000円。', 'Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning. Junior high school age or older (guardian consent required under 18). Early entry is 6,000 yen.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20km');
+UPDATE race_categories SET time_limit_minutes = 360, start_time = '07:00', capacity = 100, entry_fee = 8000, entry_fee_u25 = NULL, name_en = '33km', description_ja = '7/4(日)スタート。1周回、獲得標高約900m。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは7,000円。', description_en = 'Starts Sun 7/4. One loop, about 900 m of elevation gain. Junior high school age or older (guardian consent required under 18). Early entry is 7,000 yen.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 33 AND name_ja IS '33km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'north-kyoto-100-2027', 'other', 33, 360, '07:00', 0, NULL, NULL, '33km', '33km', '7/4(日)スタート。1周回、獲得標高約900m。', 'Starts Sun 7/4. One loop, about 900 m of elevation gain.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 33 AND name_ja IS '33km');
-UPDATE race_categories SET time_limit_minutes = 840, start_time = '21:00', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '66km', description_ja = '7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。', description_en = 'Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 66 AND name_ja IS '66km';
+  SELECT 'north-kyoto-100-2027', 'other', 33, 360, '07:00', 100, 8000, NULL, '33km', '33km', '7/4(日)スタート。1周回、獲得標高約900m。中学生以上（18歳未満は保護者の承諾書が必要）。アーリーエントリーは7,000円。', 'Starts Sun 7/4. One loop, about 900 m of elevation gain. Junior high school age or older (guardian consent required under 18). Early entry is 7,000 yen.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'other' AND distance_km IS 33 AND name_ja IS '33km');
+UPDATE race_categories SET time_limit_minutes = 840, start_time = '21:00', capacity = 100, entry_fee = 15000, entry_fee_u25 = NULL, name_en = '66km', description_ja = '7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。18歳以上。アーリーエントリーは14,000円。', description_en = 'Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running. Age 18 or older. Early entry is 14,000 yen.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 66 AND name_ja IS '66km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'north-kyoto-100-2027', 'ultra', 66, 840, '21:00', 0, NULL, NULL, '66km', '66km', '7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。', 'Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running.', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 66 AND name_ja IS '66km');
-UPDATE race_categories SET time_limit_minutes = 1320, start_time = '15:00', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '100km', description_ja = '7/3(土)午後スタート。3周回、獲得標高約2,700m。', description_en = 'Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km';
+  SELECT 'north-kyoto-100-2027', 'ultra', 66, 840, '21:00', 100, 15000, NULL, '66km', '66km', '7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。18歳以上。アーリーエントリーは14,000円。', 'Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running. Age 18 or older. Early entry is 14,000 yen.', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 66 AND name_ja IS '66km');
+UPDATE race_categories SET time_limit_minutes = 1320, start_time = '15:00', capacity = 200, entry_fee = 21000, entry_fee_u25 = NULL, name_en = '100km', description_ja = '7/3(土)午後スタート。3周回、獲得標高約2,700m。18歳以上。アーリーエントリーは19,000円。', description_en = 'Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain. Age 18 or older. Early entry is 19,000 yen.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'north-kyoto-100-2027', 'ultra', 100, 1320, '15:00', 0, NULL, NULL, '100km', '100km', '7/3(土)午後スタート。3周回、獲得標高約2,700m。', 'Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km');
-DELETE FROM race_entry_periods WHERE race_id = 'north-kyoto-100-2027' AND NOT ((label_ja IS '一般エントリー'));
-UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-12-14', end_date = '2027-01-31', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS '一般エントリー';
+  SELECT 'north-kyoto-100-2027', 'ultra', 100, 1320, '15:00', 200, 21000, NULL, '100km', '100km', '7/3(土)午後スタート。3周回、獲得標高約2,700m。18歳以上。アーリーエントリーは19,000円。', 'Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain. Age 18 or older. Early entry is 19,000 yen.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'north-kyoto-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100km');
+DELETE FROM race_entry_periods WHERE race_id = 'north-kyoto-100-2027' AND NOT ((label_ja IS 'アーリーエントリー') OR (label_ja IS '一般エントリー'));
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'Early Entry', start_date = '2026-12-14', end_date = '2026-12-31', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS 'アーリーエントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
-  SELECT 'north-kyoto-100-2027', NULL, '一般エントリー', 'General Entry', '2026-12-14', '2027-01-31', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS '一般エントリー');
+  SELECT 'north-kyoto-100-2027', NULL, 'アーリーエントリー', 'Early Entry', '2026-12-14', '2026-12-31', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS 'アーリーエントリー');
+UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2027-01-01', end_date = '2027-01-31', entry_fee = NULL, sort_order = 1, closed_early = 0 WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS '一般エントリー';
+INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
+  SELECT 'north-kyoto-100-2027', NULL, '一般エントリー', 'General Entry', '2027-01-01', '2027-01-31', NULL, 1, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'north-kyoto-100-2027' AND label_ja IS '一般エントリー');
 
 -- ==================
 -- 青梅マラソン (ohme-marathon-2027)
@@ -21993,8 +21870,8 @@ INSERT INTO races (
   '20',
   '木島平村',
   'Kijimadaira Village',
-  '長野県木島平村とその周辺の高社山トレイルを舞台に、100km・50km・25km・8km・キッズの種目で行われるトレイルランニング大会です。100kmはITRA 4ポイントが付与され、Western States 100の2028年予選対象レースです。「トレイルランニングと奥信濃が100年続くように」という願いが込められています。',
-  'A trail running event held in Kijimadaira Village, Nagano, and on the Takayashiro-yama trails nearby. It offers 100km, 50km, 25km, 8km and kids'' races. The 100km awards 4 ITRA points and is a 2028 Western States 100 qualifying race. The event is named in the hope that trail running and Okushinano will thrive for 100 years.',
+  '長野県木島平村とその周辺の高社山トレイルを舞台に、100km・50km・25km・8km・キッズの種目で行われるトレイルランニング大会です。100kmはITRA 4ポイントが付与され、Western States 100の2028年予選対象レースです。「トレイルランニングと奥信濃が100年続くように」という願いが込められています。競技は6月5日に行われ、6月4日は前日受付。',
+  'A trail running event held in Kijimadaira Village, Nagano, and on the Takayashiro-yama trails nearby. It offers 100km, 50km, 25km, 8km and kids'' races. The 100km awards 4 ITRA points and is a 2028 Western States 100 qualifying race. The event is named in the hope that trail running and Okushinano will thrive for 100 years. Races are held on June 5, with pre-day check-in on June 4.',
   'https://okushinano100.com/',
   NULL,
   1,
@@ -22002,10 +21879,10 @@ INSERT INTO races (
   '2026-12-24',
   '2027-05-09',
   0,
-  'race_day',
-  '受付は大会会場（スノーリゾートロマンスの神様）の受付ブースで、ゼッケン番号と氏名を伝えてゼッケンと参加賞を受け取ります。ハガキ等の郵送物はありません。受付時間はスケジュールページに掲載されています。',
-  'Bib pickup is at the reception booth at the venue (Snow Resort Romance no Kamisama). Tell the staff your bib number and name to receive your bib and participant gift. Nothing is mailed in advance. Reception hours are listed on the schedule page.',
-  '["トレイルラン","ITRA認定","高社山周辺"]',
+  'both',
+  '前日受付は6月4日 13:00〜18:00。100kmは前日受付のみ。50km・25km・8km・キッズは6月5日の当日受付もあり。身分証明書による本人確認を行う。ハガキ等の郵送物はない。',
+  'Pre-day check-in is June 4, 13:00-18:00. The 100km has pre-day check-in only; the 50km, 25km, 8km and kids races also have check-in on June 5. Photo ID is checked. Nothing is mailed in advance.',
+  '["トレイルラン","ITRAポイント対象"]',
   NULL,
   0,
   0,
@@ -22030,7 +21907,7 @@ INSERT INTO races (
   36.826645,
   138.492676,
   '2026-12-29T10:16:14.979Z',
-  '2026-12-29T10:17:40.359Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -22076,12 +21953,12 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'okushinano-100-2027' AND NOT ((distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100kmの部') OR (distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50kmの部') OR (distance_type IS 'other' AND distance_km IS 25 AND name_ja IS '25kmの部') OR (distance_type IS 'other' AND distance_km IS 8 AND name_ja IS '8kmの部') OR (distance_type IS 'other' AND distance_km IS 2 AND name_ja IS '未就学児／小学生の部'));
-UPDATE race_categories SET time_limit_minutes = 1260, start_time = '05:00', capacity = 700, entry_fee = 32000, entry_fee_u25 = NULL, name_en = '100km', description_ja = '18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。', description_en = 'Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100kmの部';
+UPDATE race_categories SET time_limit_minutes = 1260, start_time = '05:00', capacity = 700, entry_fee = 32000, entry_fee_u25 = NULL, name_en = '100km', description_ja = '18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。定員に達し受付終了。', description_en = 'Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race. Entries closed (full).', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100kmの部';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'okushinano-100-2027', 'ultra', 100, 1260, '05:00', 700, 32000, NULL, '100kmの部', '100km', '18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。', 'Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100kmの部');
-UPDATE race_categories SET time_limit_minutes = 630, start_time = '11:30', capacity = 400, entry_fee = 16500, entry_fee_u25 = NULL, name_en = '50km', description_ja = '18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。', description_en = 'Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50kmの部';
+  SELECT 'okushinano-100-2027', 'ultra', 100, 1260, '05:00', 700, 32000, NULL, '100kmの部', '100km', '18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。定員に達し受付終了。', 'Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race. Entries closed (full).', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 100 AND name_ja IS '100kmの部');
+UPDATE race_categories SET time_limit_minutes = 630, start_time = '11:30', capacity = 400, entry_fee = 16500, entry_fee_u25 = NULL, name_en = '50km', description_ja = '18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。定員に達し受付終了。', description_en = 'Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points. Entries closed (full).', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50kmの部';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'okushinano-100-2027', 'ultra', 50, 630, '11:30', 400, 16500, NULL, '50kmの部', '50km', '18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。', 'Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50kmの部');
+  SELECT 'okushinano-100-2027', 'ultra', 50, 630, '11:30', 400, 16500, NULL, '50kmの部', '50km', '18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。定員に達し受付終了。', 'Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points. Entries closed (full).', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50kmの部');
 UPDATE race_categories SET time_limit_minutes = 420, start_time = '07:00', capacity = 300, entry_fee = 10000, entry_fee_u25 = NULL, name_en = '25km', description_ja = '高校生以上。累積標高1,500m、関門1ヶ所、制限時間7時間。U29割（29歳以下）7,000円。ITRA 1ポイント。', description_en = 'High school age or older. Elevation gain 1,500m, 1 cut-off point, 7-hour time limit. U29 discount (age 29 and under) is 7,000 yen. 1 ITRA point.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'other' AND distance_km IS 25 AND name_ja IS '25kmの部';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
   SELECT 'okushinano-100-2027', 'other', 25, 420, '07:00', 300, 10000, NULL, '25kmの部', '25km', '高校生以上。累積標高1,500m、関門1ヶ所、制限時間7時間。U29割（29歳以下）7,000円。ITRA 1ポイント。', 'High school age or older. Elevation gain 1,500m, 1 cut-off point, 7-hour time limit. U29 discount (age 29 and under) is 7,000 yen. 1 ITRA point.', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'other' AND distance_km IS 25 AND name_ja IS '25kmの部');
@@ -22092,9 +21969,9 @@ UPDATE race_categories SET time_limit_minutes = 0, start_time = '14:00', capacit
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
   SELECT 'okushinano-100-2027', 'other', 2, 0, '14:00', 300, 3000, NULL, '未就学児／小学生の部', 'Preschool / Elementary School Kids Race', '距離は500m～2km。未就学児・小学生が対象。', 'Distances range from 500m to 2km. For preschool and elementary school children.', NULL, NULL, NULL, '[]', 4 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'okushinano-100-2027' AND distance_type IS 'other' AND distance_km IS 2 AND name_ja IS '未就学児／小学生の部');
 DELETE FROM race_entry_periods WHERE race_id = 'okushinano-100-2027' AND NOT ((label_ja IS '100km・50km エントリー') OR (label_ja IS 'ペーサー・25km・8km・キッズ エントリー'));
-UPDATE race_entry_periods SET category_id = NULL, label_en = '100km / 50km Entry', start_date = '2026-12-24', end_date = '2027-02-28', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'okushinano-100-2027' AND label_ja IS '100km・50km エントリー';
+UPDATE race_entry_periods SET category_id = NULL, label_en = '100km / 50km Entry', start_date = '2026-12-24', end_date = '2027-02-28', entry_fee = NULL, sort_order = 0, closed_early = 1 WHERE race_id = 'okushinano-100-2027' AND label_ja IS '100km・50km エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
-  SELECT 'okushinano-100-2027', NULL, '100km・50km エントリー', '100km / 50km Entry', '2026-12-24', '2027-02-28', NULL, 0, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'okushinano-100-2027' AND label_ja IS '100km・50km エントリー');
+  SELECT 'okushinano-100-2027', NULL, '100km・50km エントリー', '100km / 50km Entry', '2026-12-24', '2027-02-28', NULL, 0, 1 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'okushinano-100-2027' AND label_ja IS '100km・50km エントリー');
 UPDATE race_entry_periods SET category_id = NULL, label_en = 'Pacer / 25km / 8km / Kids Entry', start_date = '2026-12-24', end_date = '2027-05-09', entry_fee = NULL, sort_order = 1, closed_early = 0 WHERE race_id = 'okushinano-100-2027' AND label_ja IS 'ペーサー・25km・8km・キッズ エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
   SELECT 'okushinano-100-2027', NULL, 'ペーサー・25km・8km・キッズ エントリー', 'Pacer / 25km / 8km / Kids Entry', '2026-12-24', '2027-05-09', NULL, 1, 0 WHERE NOT EXISTS (SELECT 1 FROM race_entry_periods WHERE race_id = 'okushinano-100-2027' AND label_ja IS 'ペーサー・25km・8km・キッズ エントリー');
@@ -22339,7 +22216,7 @@ INSERT INTO races (
   'race_day',
   '',
   '',
-  '["トレイルラン","里山コース","東京トレイルランシリーズ第1戦"]',
+  '["トレイルラン","里山コース"]',
   NULL,
   0,
   0,
@@ -22364,7 +22241,7 @@ INSERT INTO races (
   35.787956,
   139.275848,
   '2026-12-29T10:13:47.878Z',
-  '2026-12-29T10:17:41.454Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -23364,19 +23241,19 @@ INSERT INTO races (
   '12',
   '栄町',
   'Sakae Town',
-  'アップダウンが少なく、初心者にも走りやすいコースが特徴の大会です。千葉県印旛郡栄町が主催しています。',
-  'The course has few ups and downs, making it easy to run even for beginners. The event is organized by Sakae Town in Imba District, Chiba Prefecture.',
+  'アップダウンが少なく、初心者にも走りやすいコースが特徴の大会。千葉県栄町が主催し、ハーフ・10km・5km・2km・親子1kmの5種目を行う。2027年大会のゲストランナーは柏原竜二さん。',
+  'The course has few ups and downs, making it easy to run even for beginners. Organized by Sakae Town, Chiba, the event offers five distances: half marathon, 10km, 5km, 2km and a 1km parent-child run. The 2027 guest runner is Ryuji Kashiwabara.',
   'https://www.town.sakae.chiba.jp/marathon/',
   NULL,
-  0,
+  1,
   0,
   '2026-10-01',
   '2026-12-31',
   0,
-  'race_day',
-  '',
-  '',
-  '["アップダウン少なめ","初心者向け"]',
+  'pre_mail',
+  '当日の受付なし。ゼッケン・計測チップ等は2月上旬に発送予定で、当日は必ず持参する（忘れると参加不可）。参加賞の引換は7:00から。',
+  'No race-day check-in. Bibs and timing chips are scheduled to be mailed in early February and must be brought on race day; runners who forget them cannot take part. Participation gifts can be collected from 7:00.',
+  '["アップダウン少なめ","初心者おすすめ","ゲストランナー"]',
   NULL,
   0,
   0,
@@ -23395,13 +23272,13 @@ INSERT INTO races (
   NULL,
   NULL,
   NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
-  NULL,
+  'ふれあいプラザさかえ',
+  'Fureai Plaza Sakae',
+  '千葉県印旛郡栄町安食938-1',
+  35.843433,
+  140.247314,
   '2026-12-29T10:07:45.377Z',
-  '2026-12-29T10:07:45.377Z'
+  '2026-12-29T13:43:47.704Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -23446,7 +23323,25 @@ INSERT INTO races (
   start_lat = excluded.start_lat,
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
-DELETE FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027';
+DELETE FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND NOT ((distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン') OR (distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km') OR (distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 一般') OR (distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 中学生') OR (distance_type IS 'other' AND distance_km IS 2 AND name_ja IS '2km 小学生') OR (distance_type IS 'other' AND distance_km IS 1 AND name_ja IS '1km 親子ペア'));
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '09:30', capacity = 0, entry_fee = 6000, entry_fee_u25 = NULL, name_en = 'Half Marathon', description_ja = '高校生以上。実測21.06km。', description_en = 'High school age or older. Measured distance 21.06 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', 'half', 21.0975, 0, '09:30', 0, 6000, NULL, 'ハーフマラソン', 'Half Marathon', '高校生以上。実測21.06km。', 'High school age or older. Measured distance 21.06 km.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '10:00', capacity = 0, entry_fee = 5500, entry_fee_u25 = NULL, name_en = '10km', description_ja = '高校生以上。実測10.03km。', description_en = 'High school age or older. Measured distance 10.03 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', '10k', 10, 0, '10:00', 0, 5500, NULL, '10km', '10km', '高校生以上。実測10.03km。', 'High school age or older. Measured distance 10.03 km.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '09:45', capacity = 0, entry_fee = 3000, entry_fee_u25 = NULL, name_en = '5km Open', description_ja = '高校生以上。実測5.17km。', description_en = 'High school age or older. Measured distance 5.17 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 一般';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', '5k', 5, 0, '09:45', 0, 3000, NULL, '5km 一般', '5km Open', '高校生以上。実測5.17km。', 'High school age or older. Measured distance 5.17 km.', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 一般');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '09:45', capacity = 0, entry_fee = 1000, entry_fee_u25 = NULL, name_en = '5km Junior High', description_ja = '中学生。栄町在住者は500円。実測5.17km。', description_en = 'Junior high school students. 500 yen for Sakae residents. Measured distance 5.17 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 中学生';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', '5k', 5, 0, '09:45', 0, 1000, NULL, '5km 中学生', '5km Junior High', '中学生。栄町在住者は500円。実測5.17km。', 'Junior high school students. 500 yen for Sakae residents. Measured distance 5.17 km.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km 中学生');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '09:05', capacity = 0, entry_fee = 1000, entry_fee_u25 = NULL, name_en = '2km Elementary School', description_ja = '小学4〜6年生。栄町在住者は500円。実測2.14km。', description_en = 'Elementary school grades 4-6. 500 yen for Sakae residents. Measured distance 2.14 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 4 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'other' AND distance_km IS 2 AND name_ja IS '2km 小学生';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', 'other', 2, 0, '09:05', 0, 1000, NULL, '2km 小学生', '2km Elementary School', '小学4〜6年生。栄町在住者は500円。実測2.14km。', 'Elementary school grades 4-6. 500 yen for Sakae residents. Measured distance 2.14 km.', NULL, NULL, NULL, '[]', 4 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'other' AND distance_km IS 2 AND name_ja IS '2km 小学生');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '08:45', capacity = 0, entry_fee = 2000, entry_fee_u25 = NULL, name_en = '1km Parent-Child Pair', description_ja = '3歳〜小学3年生と18歳以上の大人のペア。1組の参加費。実測1.12km。', description_en = 'A child aged 3 to grade 3 paired with an adult aged 18 or older. Fee is per pair. Measured distance 1.12 km.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 5 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'other' AND distance_km IS 1 AND name_ja IS '1km 親子ペア';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'riverside-sakae-drum-marathon-2027', 'other', 1, 0, '08:45', 0, 2000, NULL, '1km 親子ペア', '1km Parent-Child Pair', '3歳〜小学3年生と18歳以上の大人のペア。1組の参加費。実測1.12km。', 'A child aged 3 to grade 3 paired with an adult aged 18 or older. Fee is per pair. Measured distance 1.12 km.', NULL, NULL, NULL, '[]', 5 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND distance_type IS 'other' AND distance_km IS 1 AND name_ja IS '1km 親子ペア');
 DELETE FROM race_entry_periods WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND NOT ((label_ja IS '一般エントリー'));
 UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-10-01', end_date = '2026-12-31', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'riverside-sakae-drum-marathon-2027' AND label_ja IS '一般エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
@@ -30186,7 +30081,7 @@ INSERT INTO races (
   34.01339,
   131.367538,
   '2026-12-29T10:07:18.320Z',
-  '2026-12-29T10:17:42.541Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -30232,9 +30127,9 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND NOT ((distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50km') OR (distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン') OR (distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km') OR (distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン') OR (distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km') OR (distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km') OR (distance_type IS 'other' AND distance_km IS 1.609 AND name_ja IS '1マイル'));
-UPDATE race_categories SET time_limit_minutes = 270, start_time = '09:30', capacity = 100, entry_fee = 14300, entry_fee_u25 = NULL, name_en = '50km', description_ja = '日本陸連登録者のみ参加可。代表選考対象大会のみ開催。', description_en = 'Open only to JAAF-registered athletes. Held only at qualifying-selection events.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50km';
+UPDATE race_categories SET time_limit_minutes = 270, start_time = '09:30', capacity = 100, entry_fee = 14300, entry_fee_u25 = NULL, name_en = '50km', description_ja = '日本陸連登録者のみ参加可。', description_en = 'Open only to JAAF-registered athletes.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'the-challenge-race-yamaguchi-2027', 'ultra', 50, 270, '09:30', 100, 14300, NULL, '50km', '50km', '日本陸連登録者のみ参加可。代表選考対象大会のみ開催。', 'Open only to JAAF-registered athletes. Held only at qualifying-selection events.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50km');
+  SELECT 'the-challenge-race-yamaguchi-2027', 'ultra', 50, 270, '09:30', 100, 14300, NULL, '50km', '50km', '日本陸連登録者のみ参加可。', 'Open only to JAAF-registered athletes.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'ultra' AND distance_km IS 50 AND name_ja IS '50km');
 UPDATE race_categories SET time_limit_minutes = 270, start_time = '09:30', capacity = 300, entry_fee = 11000, entry_fee_u25 = NULL, name_en = 'Full Marathon', description_ja = '小学生以上。', description_en = 'Elementary school students and older.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
   SELECT 'the-challenge-race-yamaguchi-2027', 'full', 42.195, 270, '09:30', 300, 11000, NULL, 'フルマラソン', 'Full Marathon', '小学生以上。', 'Elementary school students and older.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'the-challenge-race-yamaguchi-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン');
@@ -33623,16 +33518,16 @@ INSERT INTO races (
   '20',
   '上田市',
   'Ueda City',
-  '長野県上田市の太郎山を舞台にした登山競走大会。VERTICAL（バーティカル）とSKY（スカイ）の2つのレースが用意されている。',
-  'A mountain climbing race held on Mt. Taro in Ueda City, Nagano Prefecture. Two races are offered: VERTICAL and SKY.',
+  '長野県上田市の太郎山を舞台にした山岳レース。5月3日は山頂まで駆け登るバーティカル、5月4日は登って下るスカイレースを行う。小学生から参加できるコースから、岩場を含む上級者向けの27kmまで7コースがそろう。',
+  'Mountain races on Mt. Taro in Ueda City, Nagano. Uphill-only vertical races take place on May 3, followed by up-and-down sky races on May 4. The seven courses range from one open to elementary school children to an advanced 27 km route with rocky sections.',
   'https://www.uedavertical.com/',
   NULL,
-  0,
-  0,
+  1,
+  1400,
   '2026-12-20',
   '2027-04-03',
   0,
-  'none',
+  'race_day',
   '',
   '',
   '["登山競走","バーティカル"]',
@@ -33660,7 +33555,7 @@ INSERT INTO races (
   NULL,
   NULL,
   '2026-12-29T10:15:27.165Z',
-  '2026-12-29T10:15:27.165Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -33705,7 +33600,28 @@ INSERT INTO races (
   start_lat = excluded.start_lat,
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
-DELETE FROM race_categories WHERE race_id = 'ueda-vertical-race-2027';
+DELETE FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND NOT ((distance_type IS 'other' AND distance_km IS 5 AND name_ja IS 'バーティカル SASUKE（猿飛佐助コース）') OR (distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル YUKIMURA（真田幸村コース）') OR (distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル TREKKING（応援トレッキング）') OR (distance_type IS 'other' AND distance_km IS 27 AND name_ja IS 'スカイ UEDA SKYRACE（上田スカイレース）') OR (distance_type IS 'other' AND distance_km IS 20 AND name_ja IS 'スカイ TARO（太郎コース）') OR (distance_type IS 'other' AND distance_km IS 9 AND name_ja IS 'スカイ AKIWA（秋和コース）') OR (distance_type IS 'other' AND distance_km IS 3 AND name_ja IS 'スカイ NINJA（忍者コース）'));
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = 7000, entry_fee_u25 = NULL, name_en = 'Vertical SASUKE', description_ja = '5/3開催。標高差+1,000m。中学生以上。', description_en = 'Held May 3. +1,000 m of climbing. Junior high school age or older.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS 'バーティカル SASUKE（猿飛佐助コース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 5, 0, '', 0, 7000, NULL, 'バーティカル SASUKE（猿飛佐助コース）', 'Vertical SASUKE', '5/3開催。標高差+1,000m。中学生以上。', 'Held May 3. +1,000 m of climbing. Junior high school age or older.', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS 'バーティカル SASUKE（猿飛佐助コース）');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = 6000, entry_fee_u25 = NULL, name_en = 'Vertical YUKIMURA', description_ja = '5/3開催。標高差+700m。小学生以上。小中学生4,000円、親子ペア9,000円、大人ペア11,000円。', description_en = 'Held May 3. +700 m of climbing. Elementary school age or older. 4,000 yen for elementary and junior high students, 9,000 yen per parent-child pair, 11,000 yen per adult pair.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル YUKIMURA（真田幸村コース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 3.5, 0, '', 0, 6000, NULL, 'バーティカル YUKIMURA（真田幸村コース）', 'Vertical YUKIMURA', '5/3開催。標高差+700m。小学生以上。小中学生4,000円、親子ペア9,000円、大人ペア11,000円。', 'Held May 3. +700 m of climbing. Elementary school age or older. 4,000 yen for elementary and junior high students, 9,000 yen per parent-child pair, 11,000 yen per adult pair.', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル YUKIMURA（真田幸村コース）');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = 3000, entry_fee_u25 = NULL, name_en = 'Vertical TREKKING', description_ja = '5/3開催。標高差+700m。順位のつかない体験部門。小学生以上。小中学生2,000円。', description_en = 'Held May 3. +700 m of climbing. A non-competitive hike. Elementary school age or older. 2,000 yen for elementary and junior high students.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル TREKKING（応援トレッキング）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 3.5, 0, '', 0, 3000, NULL, 'バーティカル TREKKING（応援トレッキング）', 'Vertical TREKKING', '5/3開催。標高差+700m。順位のつかない体験部門。小学生以上。小中学生2,000円。', 'Held May 3. +700 m of climbing. A non-competitive hike. Elementary school age or older. 2,000 yen for elementary and junior high students.', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3.5 AND name_ja IS 'バーティカル TREKKING（応援トレッキング）');
+UPDATE race_categories SET time_limit_minutes = 450, start_time = '', capacity = 0, entry_fee = 16000, entry_fee_u25 = NULL, name_en = 'Sky UEDA SKYRACE', description_ja = '5/4開催。標高差±3,100m、途中関門4カ所。18歳以上。岩稜帯の通行技術と山岳レース経験が必要。悪天時は24km。', description_en = 'Held May 4. 3,100 m of ascent and descent, with 4 cut-off points. Age 18 or older. Requires skill on rocky ridges and mountain race experience. 24 km in bad weather.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 27 AND name_ja IS 'スカイ UEDA SKYRACE（上田スカイレース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 27, 450, '', 0, 16000, NULL, 'スカイ UEDA SKYRACE（上田スカイレース）', 'Sky UEDA SKYRACE', '5/4開催。標高差±3,100m、途中関門4カ所。18歳以上。岩稜帯の通行技術と山岳レース経験が必要。悪天時は24km。', 'Held May 4. 3,100 m of ascent and descent, with 4 cut-off points. Age 18 or older. Requires skill on rocky ridges and mountain race experience. 24 km in bad weather.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 27 AND name_ja IS 'スカイ UEDA SKYRACE（上田スカイレース）');
+UPDATE race_categories SET time_limit_minutes = 390, start_time = '', capacity = 0, entry_fee = 12000, entry_fee_u25 = NULL, name_en = 'Sky TARO', description_ja = '5/4開催。標高差±2,100m、途中関門2カ所。高校生以上。岩稜帯での登山経験と山岳レース経験が必要。', description_en = 'Held May 4. 2,100 m of ascent and descent, with 2 cut-off points. High school age or older. Requires rocky-ridge hiking and mountain race experience.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 4 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS 'スカイ TARO（太郎コース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 20, 390, '', 0, 12000, NULL, 'スカイ TARO（太郎コース）', 'Sky TARO', '5/4開催。標高差±2,100m、途中関門2カ所。高校生以上。岩稜帯での登山経験と山岳レース経験が必要。', 'Held May 4. 2,100 m of ascent and descent, with 2 cut-off points. High school age or older. Requires rocky-ridge hiking and mountain race experience.', NULL, NULL, NULL, '[]', 4 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS 'スカイ TARO（太郎コース）');
+UPDATE race_categories SET time_limit_minutes = 210, start_time = '', capacity = 0, entry_fee = 8000, entry_fee_u25 = NULL, name_en = 'Sky AKIWA', description_ja = '5/4開催。標高差±1,000m、途中関門1カ所。中学生以上。2027年の新コース。', description_en = 'Held May 4. 1,000 m of ascent and descent, with 1 cut-off point. Junior high school age or older. New for 2027.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 5 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 9 AND name_ja IS 'スカイ AKIWA（秋和コース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 9, 210, '', 0, 8000, NULL, 'スカイ AKIWA（秋和コース）', 'Sky AKIWA', '5/4開催。標高差±1,000m、途中関門1カ所。中学生以上。2027年の新コース。', 'Held May 4. 1,000 m of ascent and descent, with 1 cut-off point. Junior high school age or older. New for 2027.', NULL, NULL, NULL, '[]', 5 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 9 AND name_ja IS 'スカイ AKIWA（秋和コース）');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = 6000, entry_fee_u25 = NULL, name_en = 'Sky NINJA', description_ja = '5/4開催。標高差±300m。中学生以上。制限時間なし。', description_en = 'Held May 4. 300 m of ascent and descent. Junior high school age or older. No time limit.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 6 WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3 AND name_ja IS 'スカイ NINJA（忍者コース）';
+INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
+  SELECT 'ueda-vertical-race-2027', 'other', 3, 0, '', 0, 6000, NULL, 'スカイ NINJA（忍者コース）', 'Sky NINJA', '5/4開催。標高差±300m。中学生以上。制限時間なし。', 'Held May 4. 300 m of ascent and descent. Junior high school age or older. No time limit.', NULL, NULL, NULL, '[]', 6 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'ueda-vertical-race-2027' AND distance_type IS 'other' AND distance_km IS 3 AND name_ja IS 'スカイ NINJA（忍者コース）');
 DELETE FROM race_entry_periods WHERE race_id = 'ueda-vertical-race-2027' AND NOT ((label_ja IS '一般エントリー'));
 UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-12-20', end_date = '2027-04-03', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'ueda-vertical-race-2027' AND label_ja IS '一般エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)
@@ -34047,16 +33963,16 @@ INSERT INTO races (
   'Toda City',
   '「水と緑のオアシス」と呼ばれる彩湖の景観を楽しめる、1周5kmの周回コースで行われる大会です。フラットで走りやすく、初心者から上級者まで楽しめます。計測があり、完走後すぐに記録入りの完走証が発行されます。',
   'This race is held on a 5 km loop course around scenic Lake Saiko, known as an oasis of water and greenery. The flat, easy-to-run course suits beginners and experienced runners alike. Times are measured, and a finisher''s certificate with the recorded time is issued right after the race.',
-  'https://up-run.jp/events/up-saiko46/',
+  'https://up-run.jp/events/up-saiko47/',
   NULL,
-  0,
-  0,
+  1,
+  500,
   '2026-11-08',
   '2027-02-11',
   0,
   'race_day',
-  'ゼッケンの事前郵送はなく、大会当日の受付でゼッケンと注意事項のパンフレットを渡されます（第46回の記載に基づく）。参加通知は開催2日前までにメールで届きます。',
-  'Bib numbers are not mailed in advance. Bibs and an information pamphlet are handed out at race-day reception (based on the 46th edition''s page). Participation notices are sent by email up to 2 days before the event.',
+  '当日8:30から彩湖・道満グリーンパークで受付（各種目スタートの30分前まで）。ゼッケンの事前郵送はなく、受付で渡される。参加通知は開催2日前までにメールで届く。',
+  'Race-day check-in opens at 8:30 at Saiko Doman Green Park and closes 30 minutes before each start. Bibs are not mailed and are handed out at check-in. Participation details are emailed at least 2 days before the event.',
   '["フラットコース","周回コース","湖畔"]',
   NULL,
   0,
@@ -34082,7 +33998,7 @@ INSERT INTO races (
   35.828384,
   139.635315,
   '2026-12-29T10:06:08.485Z',
-  '2026-12-29T10:17:43.636Z'
+  '2026-12-29T13:43:39.056Z'
 ) ON CONFLICT(id) DO UPDATE SET
   name_ja = excluded.name_ja,
   name_en = excluded.name_en,
@@ -34128,27 +34044,27 @@ INSERT INTO races (
   start_lng = excluded.start_lng,
   updated_at = excluded.updated_at;
 DELETE FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND NOT ((distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン') OR (distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km') OR (distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン') OR (distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20kmリレー') OR (distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km') OR (distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km') OR (distance_type IS 'other' AND distance_km IS 5 AND name_ja IS '5km親子マラソン'));
-UPDATE race_categories SET time_limit_minutes = 330, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = 'Full Marathon', description_ja = '男女18歳以上', description_en = 'Men and women aged 18 or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン';
+UPDATE race_categories SET time_limit_minutes = 330, start_time = '09:30', capacity = 0, entry_fee = 5000, entry_fee_u25 = NULL, name_en = 'Full Marathon', description_ja = '男女18歳以上', description_en = 'Men and women aged 18 or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 0 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', 'full', 42.195, 330, '', 0, NULL, NULL, 'フルマラソン', 'Full Marathon', '男女18歳以上', 'Men and women aged 18 or older', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン');
-UPDATE race_categories SET time_limit_minutes = 300, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '30 km', description_ja = '男女高校生以上', description_en = 'Men and women, high school age or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km';
+  SELECT 'up-run-saiko-marathon-2027', 'full', 42.195, 330, '09:30', 0, 5000, NULL, 'フルマラソン', 'Full Marathon', '男女18歳以上', 'Men and women aged 18 or older', NULL, NULL, NULL, '[]', 0 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'full' AND distance_km IS 42.195 AND name_ja IS 'フルマラソン');
+UPDATE race_categories SET time_limit_minutes = 300, start_time = '10:00', capacity = 0, entry_fee = 4500, entry_fee_u25 = NULL, name_en = '30 km', description_ja = '男女高校生以上', description_en = 'Men and women, high school age or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 1 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', 'other', 30, 300, '', 0, NULL, NULL, '30km', '30 km', '男女高校生以上', 'Men and women, high school age or older', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km');
-UPDATE race_categories SET time_limit_minutes = 180, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = 'Half Marathon', description_ja = '男女高校生以上', description_en = 'Men and women, high school age or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン';
+  SELECT 'up-run-saiko-marathon-2027', 'other', 30, 300, '10:00', 0, 4500, NULL, '30km', '30 km', '男女高校生以上', 'Men and women, high school age or older', NULL, NULL, NULL, '[]', 1 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 30 AND name_ja IS '30km');
+UPDATE race_categories SET time_limit_minutes = 180, start_time = '10:30', capacity = 0, entry_fee = 4000, entry_fee_u25 = NULL, name_en = 'Half Marathon', description_ja = '男女高校生以上', description_en = 'Men and women, high school age or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 2 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', 'half', 21.0975, 180, '', 0, NULL, NULL, 'ハーフマラソン', 'Half Marathon', '男女高校生以上', 'Men and women, high school age or older', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン');
-UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '20 km Relay', description_ja = 'どなたでも参加可。2〜4人のチームで1本のタスキをつなぎ、計4周（20km）を走ります。走順・周回数は自由です。', description_en = 'Open to everyone. Teams of 2 to 4 pass one sash and run 4 laps (20 km) in total. Running order and number of laps per runner are free.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20kmリレー';
+  SELECT 'up-run-saiko-marathon-2027', 'half', 21.0975, 180, '10:30', 0, 4000, NULL, 'ハーフマラソン', 'Half Marathon', '男女高校生以上', 'Men and women, high school age or older', NULL, NULL, NULL, '[]', 2 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'half' AND distance_km IS 21.0975 AND name_ja IS 'ハーフマラソン');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '11:00', capacity = 0, entry_fee = 3000, entry_fee_u25 = NULL, name_en = '20 km Relay', description_ja = 'どなたでも参加可。2〜4人のチームで1本のタスキをつなぎ、計4周（20km）を走ります。走順・周回数は自由です。参加費は1名あたり。', description_en = 'Open to everyone. Teams of 2 to 4 pass one sash and run 4 laps (20 km) in total. Running order and number of laps per runner are free. The fee is per person.', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 3 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20kmリレー';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', 'other', 20, 0, '', 0, NULL, NULL, '20kmリレー', '20 km Relay', 'どなたでも参加可。2〜4人のチームで1本のタスキをつなぎ、計4周（20km）を走ります。走順・周回数は自由です。', 'Open to everyone. Teams of 2 to 4 pass one sash and run 4 laps (20 km) in total. Running order and number of laps per runner are free.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20kmリレー');
-UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '10 km', description_ja = '男女中学生以上', description_en = 'Men and women, junior high school age or older', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 4 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km';
+  SELECT 'up-run-saiko-marathon-2027', 'other', 20, 0, '11:00', 0, 3000, NULL, '20kmリレー', '20 km Relay', 'どなたでも参加可。2〜4人のチームで1本のタスキをつなぎ、計4周（20km）を走ります。走順・周回数は自由です。参加費は1名あたり。', 'Open to everyone. Teams of 2 to 4 pass one sash and run 4 laps (20 km) in total. Running order and number of laps per runner are free. The fee is per person.', NULL, NULL, NULL, '[]', 3 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 20 AND name_ja IS '20kmリレー');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '11:00', capacity = 0, entry_fee = 3500, entry_fee_u25 = NULL, name_en = '10 km', description_ja = '男女中学生以上。ペア割は1組6,500円', description_en = 'Men and women, junior high school age or older. Pair discount: 6,500 yen per pair', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 4 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', '10k', 10, 0, '', 0, NULL, NULL, '10km', '10 km', '男女中学生以上', 'Men and women, junior high school age or older', NULL, NULL, NULL, '[]', 4 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km');
-UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '5 km', description_ja = 'どなたでも参加可', description_en = 'Open to everyone', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 5 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km';
+  SELECT 'up-run-saiko-marathon-2027', '10k', 10, 0, '11:00', 0, 3500, NULL, '10km', '10 km', '男女中学生以上。ペア割は1組6,500円', 'Men and women, junior high school age or older. Pair discount: 6,500 yen per pair', NULL, NULL, NULL, '[]', 4 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '10k' AND distance_km IS 10 AND name_ja IS '10km');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '11:00', capacity = 0, entry_fee = 3000, entry_fee_u25 = NULL, name_en = '5 km', description_ja = 'どなたでも参加可。ペア割は1組5,500円', description_en = 'Open to everyone. Pair discount: 5,500 yen per pair', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 5 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', '5k', 5, 0, '', 0, NULL, NULL, '5km', '5 km', 'どなたでも参加可', 'Open to everyone', NULL, NULL, NULL, '[]', 5 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km');
-UPDATE race_categories SET time_limit_minutes = 0, start_time = '', capacity = 0, entry_fee = NULL, entry_fee_u25 = NULL, name_en = '5 km Parent and Child Run', description_ja = '3歳〜小学生のお子様と保護者', description_en = 'A child aged 3 to elementary school age together with a parent or guardian', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 6 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS '5km親子マラソン';
+  SELECT 'up-run-saiko-marathon-2027', '5k', 5, 0, '11:00', 0, 3000, NULL, '5km', '5 km', 'どなたでも参加可。ペア割は1組5,500円', 'Open to everyone. Pair discount: 5,500 yen per pair', NULL, NULL, NULL, '[]', 5 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS '5k' AND distance_km IS 5 AND name_ja IS '5km');
+UPDATE race_categories SET time_limit_minutes = 0, start_time = '11:00', capacity = 0, entry_fee = 2000, entry_fee_u25 = NULL, name_en = '5 km Parent and Child Run', description_ja = '3歳〜小学生のお子様と保護者。1組（保護者1名・子ども1名）の参加費', description_en = 'A child aged 3 to elementary school age together with a parent or guardian. Fee is per pair (one guardian and one child)', eligibility_ja = NULL, eligibility_en = NULL, course_gpx_file = NULL, waves = '[]', sort_order = 6 WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS '5km親子マラソン';
 INSERT INTO race_categories (race_id, distance_type, distance_km, time_limit_minutes, start_time, capacity, entry_fee, entry_fee_u25, name_ja, name_en, description_ja, description_en, eligibility_ja, eligibility_en, course_gpx_file, waves, sort_order)
-  SELECT 'up-run-saiko-marathon-2027', 'other', 5, 0, '', 0, NULL, NULL, '5km親子マラソン', '5 km Parent and Child Run', '3歳〜小学生のお子様と保護者', 'A child aged 3 to elementary school age together with a parent or guardian', NULL, NULL, NULL, '[]', 6 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS '5km親子マラソン');
+  SELECT 'up-run-saiko-marathon-2027', 'other', 5, 0, '11:00', 0, 2000, NULL, '5km親子マラソン', '5 km Parent and Child Run', '3歳〜小学生のお子様と保護者。1組（保護者1名・子ども1名）の参加費', 'A child aged 3 to elementary school age together with a parent or guardian. Fee is per pair (one guardian and one child)', NULL, NULL, NULL, '[]', 6 WHERE NOT EXISTS (SELECT 1 FROM race_categories WHERE race_id = 'up-run-saiko-marathon-2027' AND distance_type IS 'other' AND distance_km IS 5 AND name_ja IS '5km親子マラソン');
 DELETE FROM race_entry_periods WHERE race_id = 'up-run-saiko-marathon-2027' AND NOT ((label_ja IS '一般エントリー'));
 UPDATE race_entry_periods SET category_id = NULL, label_en = 'General Entry', start_date = '2026-11-08', end_date = '2027-02-11', entry_fee = NULL, sort_order = 0, closed_early = 0 WHERE race_id = 'up-run-saiko-marathon-2027' AND label_ja IS '一般エントリー';
 INSERT INTO race_entry_periods (race_id, category_id, label_ja, label_en, start_date, end_date, entry_fee, sort_order, closed_early)

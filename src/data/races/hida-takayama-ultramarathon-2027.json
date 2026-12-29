@@ -17,13 +17,13 @@
   "entry_capacity": 3500,
   "entry_start_date": "2026-12-11",
   "entry_end_date": "2027-04-02",
+  "entry_closed": true,
   "reception_type": "pre_mail",
   "reception_note_ja": "ナンバーカード・計測タグは大会前に発送。参加案内は大会約3週間前（5月中旬予定）にメールで配信。",
   "reception_note_en": "Bib numbers and timing tags are mailed before the event. Participant information is emailed about 3 weeks before the race (planned for mid-May).",
   "tags": [
     "ウルトラマラソン",
-    "一般道コース",
-    "ウェーブスタート"
+    "一般道路"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -44,7 +44,7 @@
       "time_limit_minutes": 840,
       "start_time": "04:30",
       "capacity": 2300,
-      "entry_fee": null,
+      "entry_fee": 23000,
       "entry_fee_u25": null,
       "name_ja": "100km",
       "name_en": "100km",
@@ -58,7 +58,7 @@
       "time_limit_minutes": 660,
       "start_time": "04:30",
       "capacity": 1200,
-      "entry_fee": null,
+      "entry_fee": 19500,
       "entry_fee_u25": null,
       "name_ja": "70km",
       "name_en": "70km",
@@ -75,19 +75,19 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:16:56.205Z",
-  "updated_at": "2026-12-29T10:17:37.106Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.r-wellness.com/takayama/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107728）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
       "出典：公式サイト（r-wellness.com/takayama）の大会要項・エントリー・アクセス・ふるさと納税ページ。",
-      "参加費は種目・区分（一般/U25）・居住地（国内/海外）で異なるため、全体の entry_fee および各種目の entry_fee は null とし、金額は種目説明に記載。",
-      "エントリー期間は2026-12-11〜2027-04-02で、候補情報と一致。ただし公式エントリーページでは全募集枠が定員に達し受付終了と記載されている。",
       "定員は合計3,500名（予定）。100km 2,300名（一般2,200・U25 50・ふるさと納税50）、70km 1,200名（一般1,150・U25 25・ふるさと納税25）と記載されており、内訳の表記には曖昧さがある。",
       "制限時間は100kmが14時間00分、70kmが11時間00分。募集人数の結果によりウェーブスタートが増える場合がある。",
       "コース路面の種類は公式テキストに明記がなく、一般道路を走行するとの記載から road と判断した。",
       "受付方法（ゼッケン受け取り）は明記がなく、ナンバーカードを大会前に発送するとの記載から pre_mail とした。",
-      "大会専用駐車場は別途申込制（2,500円、先着1,200枠）。"
+      "大会専用駐車場は別途申込制（2,500円、先着1,200枠）。",
+      "全募集枠（ふるさと納税枠を含む）が定員に達し受付終了（公式エントリーページ、2026-12-29確認）。本来の期間は2026-12-11〜2027-04-02",
+      "entry_fee は一般・国内在住の金額。U25・海外在住の金額は種目の説明に記載"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
@@ -100,7 +100,8 @@
       "end_date": "2027-04-02",
       "entry_fee": null,
       "category_id": null,
-      "sort_order": 0
+      "sort_order": 0,
+      "closed_early": true
     }
   ],
   "motif": null,

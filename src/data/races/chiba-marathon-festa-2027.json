@@ -9,7 +9,7 @@
   "prefecture": "12",
   "city_ja": "千葉市",
   "city_en": "Chiba City",
-  "description_ja": "Jリーグの試合でも使われるフクダ電子アリーナを メイン会場に、蘇我スポーツ公園内の1周3kmのフラットな周回コースを走る大会。3歳～6歳のチャレンジランから6km、12km、ハーフ、30km、フル、リレーまで幅広い種目があり、初心者から走り慣れた方まで楽しめる。",
+  "description_ja": "Jリーグの試合でも使われるフクダ電子アリーナをメイン会場に、蘇我スポーツ公園内の1周3kmのフラットな周回コースを走る大会。3歳～6歳のチャレンジランから6km、12km、ハーフ、30km、フル、リレーまで幅広い種目があり、初心者から走り慣れた方まで楽しめる。",
   "description_en": "Held at Soga Sports Park with Fukuda Denshi Arena as the main venue, this event takes place on a flat 3 km loop course. It offers a wide range of events from a Challenge Run for ages 3 to 6 to 6 km, 12 km, half, 30 km, full marathon and relays, suitable for beginners and experienced runners alike.",
   "official_url": "https://www.goodsports.jp/gs-marathon/ichiran/0130chiba/",
   "entry_fee": null,
@@ -22,8 +22,8 @@
   "reception_note_en": "Race-day registration at Fukuda Denshi Arena (inside Chiba Soga Sports Park) from 8:30 (from 11:30 for the 6 km and 12 km). Registration closes 20 minutes before each event's start. Bibs are not mailed in advance and are handed out after check-in.",
   "tags": [
     "フラットコース",
-    "周回コース",
-    "3kmの周回"
+    "1周3km周回コース",
+    "ペースランナーあり"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -187,7 +187,7 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:04:00.904Z",
-  "updated_at": "2026-12-29T10:04:00.904Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.goodsports.jp/gs-marathon/ichiran/0130chiba/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
@@ -200,7 +200,8 @@
       "親子ペアマラソンの参加費3,980円は1組あたり、定員150は組数。",
       "主催: FUNランニング実行委員会（事務局 GoodSports 内）。",
       "周回コースのため、制限時間を超えると次の周回には入れない。",
-      "ハーフ・30km・フルの時間制限や距離は公式サイトの表記に基づく。"
+      "ハーフ・30km・フルの時間制限や距離は公式サイトの表記に基づく。",
+      "30kmとリレーのスタート時刻は公式10:30、スポーツエントリー10:40で食い違う。公式を採用"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
@@ -230,20 +231,8 @@
   "course_highlights": [],
   "info_urls": [
     {
-      "url": "https://www.goodsports.jp/",
-      "label": "エントリーをお待ちしております🎵\n\n1月23日　  ランニングフェスタin国営昭和記念公園2026　ラン＆ウォーク\n1月30日　  第8回千葉マラソンフェスタ\n2月11日　  第11回柏の葉パークマラソン\n2月28日　  立川ランニングフェスタin国営昭和記念公園2026　ラン＆ウォーク\n3月6日　　第14回豊洲のうみべマラソン\n3月22日　  柏の葉春らんRUNマラソン\n\n2027年3月までの大会でエントリーを開始しております♪　　　\nenjoy　running   Good　Sports"
-    },
-    {
-      "url": "https://www.goodsports.jp/gs-marathon/volunteer/",
-      "label": "ボランティア募集"
-    },
-    {
-      "url": "https://www.goodsports.jp/%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%E5%8B%9F%E9%9B%86/",
-      "label": "ペースランナー募集"
-    },
-    {
-      "url": "https://www.goodsports.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
-      "label": "会社概要"
+      "url": "https://gsrun.jp/chiba/",
+      "label": "大会公式ホームページ"
     }
   ],
   "completion_gifts": [],

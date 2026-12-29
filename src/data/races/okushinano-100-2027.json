@@ -9,21 +9,20 @@
   "prefecture": "20",
   "city_ja": "木島平村",
   "city_en": "Kijimadaira Village",
-  "description_ja": "長野県木島平村とその周辺の高社山トレイルを舞台に、100km・50km・25km・8km・キッズの種目で行われるトレイルランニング大会です。100kmはITRA 4ポイントが付与され、Western States 100の2028年予選対象レースです。「トレイルランニングと奥信濃が100年続くように」という願いが込められています。",
-  "description_en": "A trail running event held in Kijimadaira Village, Nagano, and on the Takayashiro-yama trails nearby. It offers 100km, 50km, 25km, 8km and kids' races. The 100km awards 4 ITRA points and is a 2028 Western States 100 qualifying race. The event is named in the hope that trail running and Okushinano will thrive for 100 years.",
+  "description_ja": "長野県木島平村とその周辺の高社山トレイルを舞台に、100km・50km・25km・8km・キッズの種目で行われるトレイルランニング大会です。100kmはITRA 4ポイントが付与され、Western States 100の2028年予選対象レースです。「トレイルランニングと奥信濃が100年続くように」という願いが込められています。競技は6月5日に行われ、6月4日は前日受付。",
+  "description_en": "A trail running event held in Kijimadaira Village, Nagano, and on the Takayashiro-yama trails nearby. It offers 100km, 50km, 25km, 8km and kids' races. The 100km awards 4 ITRA points and is a 2028 Western States 100 qualifying race. The event is named in the hope that trail running and Okushinano will thrive for 100 years. Races are held on June 5, with pre-day check-in on June 4.",
   "official_url": "https://okushinano100.com/",
   "entry_fee": null,
   "entry_fee_by_category": true,
   "entry_capacity": 2000,
   "entry_start_date": "2026-12-24",
   "entry_end_date": "2027-05-09",
-  "reception_type": "race_day",
-  "reception_note_ja": "受付は大会会場（スノーリゾートロマンスの神様）の受付ブースで、ゼッケン番号と氏名を伝えてゼッケンと参加賞を受け取ります。ハガキ等の郵送物はありません。受付時間はスケジュールページに掲載されています。",
-  "reception_note_en": "Bib pickup is at the reception booth at the venue (Snow Resort Romance no Kamisama). Tell the staff your bib number and name to receive your bib and participant gift. Nothing is mailed in advance. Reception hours are listed on the schedule page.",
+  "reception_type": "both",
+  "reception_note_ja": "前日受付は6月4日 13:00〜18:00。100kmは前日受付のみ。50km・25km・8km・キッズは6月5日の当日受付もあり。身分証明書による本人確認を行う。ハガキ等の郵送物はない。",
+  "reception_note_en": "Pre-day check-in is June 4, 13:00-18:00. The 100km has pre-day check-in only; the 50km, 25km, 8km and kids races also have check-in on June 5. Photo ID is checked. Nothing is mailed in advance.",
   "tags": [
     "トレイルラン",
-    "ITRA認定",
-    "高社山周辺"
+    "ITRAポイント対象"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -48,8 +47,8 @@
       "entry_fee_u25": null,
       "name_ja": "100kmの部",
       "name_en": "100km",
-      "description_ja": "18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。",
-      "description_en": "Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race.",
+      "description_ja": "18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。定員に達し受付終了。",
+      "description_en": "Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race. Entries closed (full).",
       "waves": null
     },
     {
@@ -62,8 +61,8 @@
       "entry_fee_u25": null,
       "name_ja": "50kmの部",
       "name_en": "50km",
-      "description_ja": "18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。",
-      "description_en": "Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points.",
+      "description_ja": "18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。定員に達し受付終了。",
+      "description_en": "Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points. Entries closed (full).",
       "waves": null
     },
     {
@@ -117,19 +116,18 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:16:14.979Z",
-  "updated_at": "2026-12-29T10:17:40.359Z",
+  "updated_at": "2026-12-29T13:43:39.056Z",
   "_metadata": {
     "data_source": "公式サイト（https://okushinano100.com/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108133）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
       "情報源は公式サイト（okushinano100.com）の大会概要・エントリー・アクセス・NEWSページ。公式サイトは2027年大会の内容で、候補情報と一致している。",
-      "開催日は公式の「2027年6月4-6日（金-日）」の初日。主な競技は6月5日（土）に行われる（100kmスタート5:00、シャトルバス表より）。",
       "回数（第何回）は記載がなく null。",
       "定員2,000人は100km 700、50km 400、25km 300、8km 300、キッズ 300の合計。ペーサーは含まない。",
       "100km・50kmは2026年12月25日に定員到達によりエントリー受付終了（NEWS）。25km・8km・キッズは受付継続中。",
       "エントリー期間ごとの参加費は区分が複数種目にまたがるため null。参加費は種目別に categories に記載。",
       "キッズ種目の制限時間は記載なし。distance_km は上限の2km。",
-      "25km・8kmは2026年12月時点の情報に基づく。受付時間の詳細はスケジュールページ（未提供）にあり、受付形態は当日会場受付と判断。"
+      "開催期間は6/4（金）〜6/6（日）。date は公式表記の初日とした。競技は全種目6/5（土）、6/4は受付のみ（公式スケジュールページ、2026-12-29確認）"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
@@ -142,7 +140,8 @@
       "end_date": "2027-02-28",
       "entry_fee": null,
       "category_id": null,
-      "sort_order": 0
+      "sort_order": 0,
+      "closed_early": true
     },
     {
       "label_ja": "ペーサー・25km・8km・キッズ エントリー",
@@ -169,19 +168,23 @@
   "info_urls": [
     {
       "url": "https://okushinano100.com/raceinfo/",
-      "label": "RACE INFO大会概要"
+      "label": "大会概要"
+    },
+    {
+      "url": "https://okushinano100.com/schedule/",
+      "label": "スケジュール"
     },
     {
       "url": "https://okushinano100.com/access/",
-      "label": "ACCESSアクセス"
+      "label": "アクセス"
     },
     {
       "url": "https://okushinano100.com/entry/",
-      "label": "ENTRY"
+      "label": "エントリー"
     },
     {
       "url": "https://okushinano100.com/news/#news20261225",
-      "label": "2026.12.25\n                                                100km・50km、エントリー終了のお知らせ"
+      "label": "100km・50km エントリー終了のお知らせ"
     }
   ],
   "completion_gifts": [],

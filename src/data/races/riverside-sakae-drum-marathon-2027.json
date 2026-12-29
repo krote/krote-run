@@ -9,20 +9,21 @@
   "prefecture": "12",
   "city_ja": "栄町",
   "city_en": "Sakae Town",
-  "description_ja": "アップダウンが少なく、初心者にも走りやすいコースが特徴の大会です。千葉県印旛郡栄町が主催しています。",
-  "description_en": "The course has few ups and downs, making it easy to run even for beginners. The event is organized by Sakae Town in Imba District, Chiba Prefecture.",
+  "description_ja": "アップダウンが少なく、初心者にも走りやすいコースが特徴の大会。千葉県栄町が主催し、ハーフ・10km・5km・2km・親子1kmの5種目を行う。2027年大会のゲストランナーは柏原竜二さん。",
+  "description_en": "The course has few ups and downs, making it easy to run even for beginners. Organized by Sakae Town, Chiba, the event offers five distances: half marathon, 10km, 5km, 2km and a 1km parent-child run. The 2027 guest runner is Ryuji Kashiwabara.",
   "official_url": "https://www.town.sakae.chiba.jp/marathon/",
   "entry_fee": null,
-  "entry_fee_by_category": false,
+  "entry_fee_by_category": true,
   "entry_capacity": null,
   "entry_start_date": "2026-10-01",
   "entry_end_date": "2026-12-31",
-  "reception_type": null,
-  "reception_note_ja": null,
-  "reception_note_en": null,
+  "reception_type": "pre_mail",
+  "reception_note_ja": "当日の受付なし。ゼッケン・計測チップ等は2月上旬に発送予定で、当日は必ず持参する（忘れると参加不可）。参加賞の引換は7:00から。",
+  "reception_note_en": "No race-day check-in. Bibs and timing chips are scheduled to be mailed in early February and must be brought on race day; runners who forget them cannot take part. Participation gifts can be collected from 7:00.",
   "tags": [
     "アップダウン少なめ",
-    "初心者向け"
+    "初心者おすすめ",
+    "ゲストランナー"
   ],
   "course_gpx_file": null,
   "course_info": {
@@ -36,7 +37,92 @@
     "notes_ja": null,
     "notes_en": null
   },
-  "categories": [],
+  "categories": [
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": null,
+      "start_time": "09:30",
+      "capacity": null,
+      "entry_fee": 6000,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "高校生以上。実測21.06km。",
+      "description_en": "High school age or older. Measured distance 21.06 km.",
+      "waves": null
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": null,
+      "start_time": "10:00",
+      "capacity": null,
+      "entry_fee": 5500,
+      "entry_fee_u25": null,
+      "name_ja": "10km",
+      "name_en": "10km",
+      "description_ja": "高校生以上。実測10.03km。",
+      "description_en": "High school age or older. Measured distance 10.03 km.",
+      "waves": null
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": "09:45",
+      "capacity": null,
+      "entry_fee": 3000,
+      "entry_fee_u25": null,
+      "name_ja": "5km 一般",
+      "name_en": "5km Open",
+      "description_ja": "高校生以上。実測5.17km。",
+      "description_en": "High school age or older. Measured distance 5.17 km.",
+      "waves": null
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": "09:45",
+      "capacity": null,
+      "entry_fee": 1000,
+      "entry_fee_u25": null,
+      "name_ja": "5km 中学生",
+      "name_en": "5km Junior High",
+      "description_ja": "中学生。栄町在住者は500円。実測5.17km。",
+      "description_en": "Junior high school students. 500 yen for Sakae residents. Measured distance 5.17 km.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 2,
+      "time_limit_minutes": null,
+      "start_time": "09:05",
+      "capacity": null,
+      "entry_fee": 1000,
+      "entry_fee_u25": null,
+      "name_ja": "2km 小学生",
+      "name_en": "2km Elementary School",
+      "description_ja": "小学4〜6年生。栄町在住者は500円。実測2.14km。",
+      "description_en": "Elementary school grades 4-6. 500 yen for Sakae residents. Measured distance 2.14 km.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1,
+      "time_limit_minutes": null,
+      "start_time": "08:45",
+      "capacity": null,
+      "entry_fee": 2000,
+      "entry_fee_u25": null,
+      "name_ja": "1km 親子ペア",
+      "name_en": "1km Parent-Child Pair",
+      "description_ja": "3歳〜小学3年生と18歳以上の大人のペア。1組の参加費。実測1.12km。",
+      "description_en": "A child aged 3 to grade 3 paired with an adult aged 18 or older. Fee is per pair. Measured distance 1.12 km.",
+      "waves": null
+    }
+  ],
   "aid_stations": [],
   "checkpoints": [],
   "access_points": [],
@@ -45,17 +131,14 @@
   "participation_gifts": [],
   "result": null,
   "created_at": "2026-12-29T10:07:45.377Z",
-  "updated_at": "2026-12-29T10:07:45.377Z",
+  "updated_at": "2026-12-29T13:43:47.704Z",
   "_metadata": {
     "data_source": "公式サイト（https://www.town.sakae.chiba.jp/marathon/）の公開情報から自動生成（2026-12-29）",
     "data_accuracy_notes": [
       "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107162）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
-      "出典は栄町公式サイトおよび町の告知ページ。開催日2027年2月21日（日）は公式サイトで確認済み。",
-      "申込期間は延長され、申込期限は令和8年12月31日（2026年12月16日付の告知）。開始日は公式サイトに記載がなく、候補情報の2026-10-01は未確認のため null とした。",
-      "12月21日以降は振替払込用紙での申込は不可で、インターネット（RUNNET、スポーツエントリー）または電話での申込となる。",
-      "参加費、定員、種目、会場、受付方法、回数は取得したページに記載がなく null / [] とした。",
-      "種目・コースの詳細ページ（開催要領、各種部門・コース）は取得内容に含まれていない。",
-      "交通規制の実施が告知されているが、詳細は交通規制図PDFにあり、内容は未確認。"
+      "種目・参加費・スタート時刻・会場・受付方法は、栄町公式サイトの開催要領と各種部門・コースのページで確認（2026-12-29）",
+      "申込期間は12/20までから12/31までに延長（12/16付の公式告知）。開催要領は延長前の表記のまま。12/21以降はインターネット（RUNNET、スポーツエントリー）または電話で申込む",
+      "全部門で定員なし。制限時間は公式の開催要領に記載がないため null"
     ],
     "last_verified": "2026-12-29",
     "detail_level": "light"
@@ -85,26 +168,30 @@
   "course_highlights": [],
   "info_urls": [
     {
-      "url": "https://www.town.sakae.chiba.jp/page/page003255.html",
+      "url": "https://www.town.sakae.chiba.jp/marathon/m-event-details/page003253.html",
+      "label": "開催要領"
+    },
+    {
+      "url": "https://www.town.sakae.chiba.jp/marathon/m-course/page003254.html",
+      "label": "各種部門・コース"
+    },
+    {
+      "url": "https://www.town.sakae.chiba.jp/marathon/m-entry/page003255.html",
       "label": "エントリー"
     },
     {
-      "url": "https://www.town.sakae.chiba.jp/page/page003256.html",
+      "url": "https://www.town.sakae.chiba.jp/marathon/m-access/page003256.html",
       "label": "アクセス"
     },
     {
       "url": "https://www.town.sakae.chiba.jp/sakae-contact-plaza/page008763.html",
-      "label": "2027リバーサイドさかえドラムマラソン申込期間延長について"
-    },
-    {
-      "url": "https://www.town.sakae.chiba.jp/sakae-contact-plaza/page007911.html",
-      "label": "2027リバーサイドさかえドラムマラソン開催に伴う交通規制の実施について"
+      "label": "申込期間延長について"
     }
   ],
   "completion_gifts": [],
-  "venue_name_ja": null,
-  "venue_name_en": null,
-  "venue_address": null,
-  "start_lat": null,
-  "start_lng": null
+  "venue_name_ja": "ふれあいプラザさかえ",
+  "venue_name_en": "Fureai Plaza Sakae",
+  "venue_address": "千葉県印旛郡栄町安食938-1",
+  "start_lat": 35.843433,
+  "start_lng": 140.247314
 }

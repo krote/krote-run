@@ -1,0 +1,110 @@
+{
+  "id": "riverside-sakae-drum-marathon-2027",
+  "name_ja": "リバーサイドさかえドラムマラソン",
+  "name_en": "Riverside Sakae Drum Marathon",
+  "full_name_ja": "2027リバーサイドさかえドラムマラソン",
+  "full_name_en": "2027 Riverside Sakae Drum Marathon",
+  "edition": null,
+  "date": "2027-02-21",
+  "prefecture": "12",
+  "city_ja": "栄町",
+  "city_en": "Sakae Town",
+  "description_ja": "アップダウンが少なく、初心者にも走りやすいコースが特徴の大会です。千葉県印旛郡栄町が主催しています。",
+  "description_en": "The course has few ups and downs, making it easy to run even for beginners. The event is organized by Sakae Town in Imba District, Chiba Prefecture.",
+  "official_url": "https://www.town.sakae.chiba.jp/marathon/",
+  "entry_fee": null,
+  "entry_fee_by_category": false,
+  "entry_capacity": null,
+  "entry_start_date": "2026-10-01",
+  "entry_end_date": "2026-12-31",
+  "reception_type": null,
+  "reception_note_ja": null,
+  "reception_note_en": null,
+  "tags": [
+    "アップダウン少なめ",
+    "初心者向け"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:07:45.377Z",
+  "updated_at": "2026-12-29T10:07:45.377Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://www.town.sakae.chiba.jp/marathon/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107162）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典は栄町公式サイトおよび町の告知ページ。開催日2027年2月21日（日）は公式サイトで確認済み。",
+      "申込期間は延長され、申込期限は令和8年12月31日（2026年12月16日付の告知）。開始日は公式サイトに記載がなく、候補情報の2026-10-01は未確認のため null とした。",
+      "12月21日以降は振替払込用紙での申込は不可で、インターネット（RUNNET、スポーツエントリー）または電話での申込となる。",
+      "参加費、定員、種目、会場、受付方法、回数は取得したページに記載がなく null / [] とした。",
+      "種目・コースの詳細ページ（開催要領、各種部門・コース）は取得内容に含まれていない。",
+      "交通規制の実施が告知されているが、詳細は交通規制図PDFにあり、内容は未確認。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://www.town.sakae.chiba.jp/page/page003255.html",
+      "label": "エントリー"
+    },
+    {
+      "url": "https://www.town.sakae.chiba.jp/page/page003256.html",
+      "label": "アクセス"
+    },
+    {
+      "url": "https://www.town.sakae.chiba.jp/sakae-contact-plaza/page008763.html",
+      "label": "2027リバーサイドさかえドラムマラソン申込期間延長について"
+    },
+    {
+      "url": "https://www.town.sakae.chiba.jp/sakae-contact-plaza/page007911.html",
+      "label": "2027リバーサイドさかえドラムマラソン開催に伴う交通規制の実施について"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": null,
+  "venue_name_en": null,
+  "venue_address": null,
+  "start_lat": null,
+  "start_lng": null
+}

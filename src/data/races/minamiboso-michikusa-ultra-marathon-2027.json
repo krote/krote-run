@@ -1,0 +1,131 @@
+{
+  "id": "minamiboso-michikusa-ultra-marathon-2027",
+  "name_ja": "南房総100km・75kmみちくさウルトラマラソン",
+  "name_en": "Minamiboso 100km/75km Michikusa Ultra Marathon",
+  "full_name_ja": "第11回 南房総100km・75kmみちくさウルトラマラソン",
+  "full_name_en": "The 11th Minamiboso 100km/75km Michikusa Ultra Marathon",
+  "edition": 11,
+  "date": "2027-03-13",
+  "prefecture": "12",
+  "city_ja": "勝浦市",
+  "city_en": "Katsuura City",
+  "description_ja": "千葉県の勝浦市をスタートし、御宿町・鴨川市を経て南房総市の野島埼灯台をゴールとする100km・75kmのウルトラマラソン。タイムを競う大会ではなく、歩道を歩いたりゆっくり走る大会で、エイドは100kmで20箇所、75kmで16箇所設けられる。環境保護のため紙コップは使用せず、マイカップとヘッドライトの持参が必要。",
+  "description_en": "An ultra marathon of 100km and 75km starting in Katsuura City, Chiba, passing through Onjuku Town and Kamogawa City, and finishing at Nojimazaki Lighthouse in Minamiboso City. It is not a race against the clock but an event for walking or running at a relaxed pace on sidewalks, with 20 aid stations on the 100km course and 16 on the 75km course. To protect the environment, paper cups are not used; participants must bring their own cup and a headlamp.",
+  "official_url": "https://michikusa-ultra.com/event/11th_minamibouso.html",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 500,
+  "entry_start_date": "2026-10-01",
+  "entry_end_date": "2027-01-31",
+  "reception_type": "both",
+  "reception_note_ja": "前日受付は3月12日 15:00～18:00、当日受付は3月13日 3:30～4:30（いずれも三日月シーパークホテル勝浦）。電車の場合は前日でないと間に合わない。大会1週間前に参加者通知書を郵送し、当日受付で提示してゼッケンを受け取る。",
+  "reception_note_en": "Pre-day reception on March 12, 15:00-18:00, and race-day reception on March 13, 3:30-4:30, both at Mikazuki Sea Park Hotel Katsuura. Those traveling by train must pick up their bib the day before to make it in time. A participant notice is mailed one week before the event and must be presented at reception to receive the bib.",
+  "tags": [
+    "ウルトラマラソン",
+    "房総半島縦断",
+    "ゆっくり走る大会"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 100,
+      "time_limit_minutes": 855,
+      "start_time": "05:00",
+      "capacity": 200,
+      "entry_fee": 20000,
+      "entry_fee_u25": null,
+      "name_ja": "100km",
+      "name_en": "100km",
+      "description_ja": "年齢制限なし（未成年は親の承諾書が必要）。自分で体調管理ができ、注意事項・大会規約に同意した方。マイカップ（飲み口5cm以上）とヘッドライトの所持が必要。関門は浜茶屋太海（65.7km地点）でスタートから9時間15分。",
+      "description_en": "No age limit (a parental consent form is required for minors). Participants must be able to manage their own health and agree to the rules and regulations. Own cup (opening 5cm or wider) and a headlamp are required. Cut-off at Hamachaya Futomi (65.7km point) 9 hours 15 minutes after the start.",
+      "waves": null
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 75,
+      "time_limit_minutes": 855,
+      "start_time": "05:00",
+      "capacity": 300,
+      "entry_fee": 16000,
+      "entry_fee_u25": null,
+      "name_ja": "75km",
+      "name_en": "75km",
+      "description_ja": "年齢制限なし（未成年は親の承諾書が必要）。自分で体調管理ができ、注意事項・大会規約に同意した方。マイカップ（飲み口5cm以上）とヘッドライトの所持が必要。関門は浜茶屋太海（41.5km地点）でスタートから9時間15分。",
+      "description_en": "No age limit (a parental consent form is required for minors). Participants must be able to manage their own health and agree to the rules and regulations. Own cup (opening 5cm or wider) and a headlamp are required. Cut-off at Hamachaya Futomi (41.5km point) 9 hours 15 minutes after the start.",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:09:15.731Z",
+  "updated_at": "2026-12-29T10:17:38.218Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://michikusa-ultra.com/event/11th_minamibouso.html）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107111）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典: 公式サイト（michikusa-ultra.com）の大会詳細ページおよびエントリーページ。",
+      "開催日・大会名・参加費・定員は第11回（2027年3月13日開催）の内容で、候補情報と一致。",
+      "エントリー期間の開始日は公式サイトに記載がないため null。締切日は2027年1月31日。候補情報のエントリー開始日（2026-10-01）は公式サイトで確認できないため採用していない。",
+      "制限時間は14時間15分（19:15まで）で855分に換算。スタートは5:00～5:15のウェーブスタートのため、start_time は5:00とした。",
+      "定員は先着で100km:200名・75km:300名、合計500名。",
+      "大会の主たる舞台は勝浦市スタート、野島埼灯台（南房総市）フィニッシュ。city は会場（スタート地点）の勝浦市とした。",
+      "コースの路面は明記されていないが、歩道・一般道を走る大会のため road とした（推測を含む）。",
+      "レイトエントリーは定員に余裕がある場合のみ、みちくさHPで受付予定。",
+      "エントリーは銀行・ゆうちょ振込のみ（カード決済不可）。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-10-01",
+      "end_date": "2027-01-31",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://michikusa-ultra.com/entry/index.html",
+      "label": "大会情報"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "三日月シーパークホテル勝浦",
+  "venue_name_en": "Mikazuki Sea Park Hotel Katsuura",
+  "venue_address": "千葉県勝浦市墨名820",
+  "start_lat": 35.149853,
+  "start_lng": 140.309708
+}

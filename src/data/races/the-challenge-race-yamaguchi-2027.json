@@ -1,0 +1,211 @@
+{
+  "id": "the-challenge-race-yamaguchi-2027",
+  "name_ja": "THE CHALLENGE RACE YAMAGUCHI",
+  "name_en": "THE CHALLENGE RACE YAMAGUCHI",
+  "full_name_ja": "THE CHALLENGE RACE YAMAGUCHI 2",
+  "full_name_en": "THE CHALLENGE RACE YAMAGUCHI 2",
+  "edition": 2,
+  "date": "2027-02-20",
+  "prefecture": "35",
+  "city_ja": "山口市",
+  "city_en": "Yamaguchi City",
+  "description_ja": "山口きらら博記念公園の1周2.5kmの周回コースで行われる日本陸連公認の記録挑戦型マラソン大会です。高低差1.5m以内の高速フラットコースで、目標タイムに応じた11グループのペーサーを配置し、給水ではドリンクとジェルも用意されます。",
+  "description_en": "A JAAF-certified, record-oriented marathon held on a 2.5 km loop course in Yamaguchi Kirara Expo Memorial Park. The fast, flat course has an elevation difference of 1.5 m or less, with pacers in 11 groups by target time and drinks and gels at the aid station.",
+  "official_url": "https://race.rdc-run.com/series/yamaguchi/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 500,
+  "entry_start_date": "2026-08-12",
+  "entry_end_date": "2027-02-16",
+  "reception_type": "race_day",
+  "reception_note_ja": "ゼッケン等の事前送付はなく、当日8:00〜9:00に大芝生広場駐車場前の受付で、エントリーサイトの決済ページを提示して受け取ります。受付時間に遅れると出走できません。",
+  "reception_note_en": "Bibs are not mailed in advance. Pick up on race day between 8:00 and 9:00 at the reception in front of the Oshibafu Hiroba parking lot by showing the payment page of the entry site. Runners who arrive after reception closes cannot start.",
+  "tags": [
+    "高速コース",
+    "フラットコース",
+    "日本陸連公認"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 50,
+      "time_limit_minutes": 270,
+      "start_time": "09:30",
+      "capacity": 100,
+      "entry_fee": 14300,
+      "entry_fee_u25": null,
+      "name_ja": "50km",
+      "name_en": "50km",
+      "description_ja": "日本陸連登録者のみ参加可。代表選考対象大会のみ開催。",
+      "description_en": "Open only to JAAF-registered athletes. Held only at qualifying-selection events.",
+      "waves": null
+    },
+    {
+      "distance_type": "full",
+      "distance_km": 42.195,
+      "time_limit_minutes": 270,
+      "start_time": "09:30",
+      "capacity": 300,
+      "entry_fee": 11000,
+      "entry_fee_u25": null,
+      "name_ja": "フルマラソン",
+      "name_en": "Full Marathon",
+      "description_ja": "小学生以上。",
+      "description_en": "Elementary school students and older.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 30,
+      "time_limit_minutes": 192,
+      "start_time": "09:30",
+      "capacity": 300,
+      "entry_fee": 7700,
+      "entry_fee_u25": null,
+      "name_ja": "30km",
+      "name_en": "30km",
+      "description_ja": "小学生以上。",
+      "description_en": "Elementary school students and older.",
+      "waves": null
+    },
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 150,
+      "start_time": "09:30",
+      "capacity": 300,
+      "entry_fee": 7700,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "小学生以上。",
+      "description_en": "Elementary school students and older.",
+      "waves": null
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": null,
+      "start_time": "09:30",
+      "capacity": 200,
+      "entry_fee": 5500,
+      "entry_fee_u25": null,
+      "name_ja": "10km",
+      "name_en": "10km",
+      "description_ja": "小学生以上。",
+      "description_en": "Elementary school students and older.",
+      "waves": null
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": "09:30",
+      "capacity": 200,
+      "entry_fee": 3300,
+      "entry_fee_u25": null,
+      "name_ja": "5km",
+      "name_en": "5km",
+      "description_ja": "小学生以上。",
+      "description_en": "Elementary school students and older.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 1.609,
+      "time_limit_minutes": null,
+      "start_time": "09:35",
+      "capacity": null,
+      "entry_fee": 3300,
+      "entry_fee_u25": null,
+      "name_ja": "1マイル",
+      "name_en": "1 Mile",
+      "description_ja": "小学生以上。特設コースで実施。",
+      "description_en": "Elementary school students and older. Held on a special course.",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:07:18.320Z",
+  "updated_at": "2026-12-29T10:17:42.541Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://race.rdc-run.com/series/yamaguchi/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/106838）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典: 公式サイト(race.rdc-run.com/series/yamaguchi/)。公式サイトの2027年2/20(土)開催の「YAMAGUCHI 2」が候補の開催日と一致。",
+      "エントリー開始日(2026-08-12)は候補情報(スポーツエントリー)のみの記載で、公式サイトには記載なし。締切(2027-02-16)は公式の「開催週の火曜日いっぱい」の原則および候補情報と一致。",
+      "定員は「全種目合計500人で先着順に受付終了」。種目別定員は大会要項の記載で、複数回開催のシリーズ共通の可能性あり。1マイルの定員は記載なし。",
+      "制限時間は公式内で食い違い(要項:10km 70分・5km 35分、Q&A・競技規約:10km 90分・5km 40分)のため10km・5kmはnull。1マイルは記載なし。",
+      "50kmは要項・料金表に記載があるが、代表選考対象大会のみ開催とされ、この回での実施は未確認。50kmの制限時間はフルと同じ4時間30分として要項に記載。",
+      "開催日時は複数日開催のため要項では個別日程が明記されていない。回数「2」はシリーズ内の開催順(YAMAGUCHI 2)で、通算回数ではない可能性がある。",
+      "距離換算: ハーフは21.0975km、1マイルは約1.609kmとして記載。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-08-12",
+      "end_date": "2027-02-16",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://race.rdc-run.com/series/yamaguchi/#overview",
+      "label": "概要"
+    },
+    {
+      "url": "https://race.rdc-run.com/entry?event=EVT_98cba814",
+      "label": "この大会にエントリー →"
+    },
+    {
+      "url": "https://race.rdc-run.com/entry?event=EVT_5d73343e",
+      "label": "20272/20（土）\n        THE CHALLENGE RACE YAMAGUCHI 2\n                エントリー受付中"
+    },
+    {
+      "url": "https://race.rdc-run.com/entry?event=EVT_236f0486",
+      "label": "20273/20（土）\n        THE CHALLENGE RACE YAMAGUCHI 3\n                エントリー受付中"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "山口きらら博記念公園マラソンコース",
+  "venue_name_en": "Yamaguchi Kirara Expo Memorial Park Marathon Course",
+  "venue_address": "山口県山口市阿知須509-50",
+  "start_lat": 34.01339,
+  "start_lng": 131.367538
+}

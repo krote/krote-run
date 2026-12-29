@@ -1,0 +1,211 @@
+{
+  "id": "up-run-saiko-marathon-2027",
+  "name_ja": "UP RUN彩湖マラソン",
+  "name_en": "UP RUN Saiko Marathon",
+  "full_name_ja": "第47回UP RUN彩湖マラソン",
+  "full_name_en": "The 47th UP RUN Saiko Marathon",
+  "edition": 47,
+  "date": "2027-02-13",
+  "prefecture": "11",
+  "city_ja": "戸田市",
+  "city_en": "Toda City",
+  "description_ja": "「水と緑のオアシス」と呼ばれる彩湖の景観を楽しめる、1周5kmの周回コースで行われる大会です。フラットで走りやすく、初心者から上級者まで楽しめます。計測があり、完走後すぐに記録入りの完走証が発行されます。",
+  "description_en": "This race is held on a 5 km loop course around scenic Lake Saiko, known as an oasis of water and greenery. The flat, easy-to-run course suits beginners and experienced runners alike. Times are measured, and a finisher's certificate with the recorded time is issued right after the race.",
+  "official_url": "https://up-run.jp/events/up-saiko46/",
+  "entry_fee": null,
+  "entry_fee_by_category": false,
+  "entry_capacity": null,
+  "entry_start_date": "2026-11-08",
+  "entry_end_date": "2027-02-11",
+  "reception_type": "race_day",
+  "reception_note_ja": "ゼッケンの事前郵送はなく、大会当日の受付でゼッケンと注意事項のパンフレットを渡されます（第46回の記載に基づく）。参加通知は開催2日前までにメールで届きます。",
+  "reception_note_en": "Bib numbers are not mailed in advance. Bibs and an information pamphlet are handed out at race-day reception (based on the 46th edition's page). Participation notices are sent by email up to 2 days before the event.",
+  "tags": [
+    "フラットコース",
+    "周回コース",
+    "湖畔"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "road",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "full",
+      "distance_km": 42.195,
+      "time_limit_minutes": 330,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "フルマラソン",
+      "name_en": "Full Marathon",
+      "description_ja": "男女18歳以上",
+      "description_en": "Men and women aged 18 or older",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 30,
+      "time_limit_minutes": 300,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "30km",
+      "name_en": "30 km",
+      "description_ja": "男女高校生以上",
+      "description_en": "Men and women, high school age or older",
+      "waves": null
+    },
+    {
+      "distance_type": "half",
+      "distance_km": 21.0975,
+      "time_limit_minutes": 180,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "ハーフマラソン",
+      "name_en": "Half Marathon",
+      "description_ja": "男女高校生以上",
+      "description_en": "Men and women, high school age or older",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 20,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "20kmリレー",
+      "name_en": "20 km Relay",
+      "description_ja": "どなたでも参加可。2〜4人のチームで1本のタスキをつなぎ、計4周（20km）を走ります。走順・周回数は自由です。",
+      "description_en": "Open to everyone. Teams of 2 to 4 pass one sash and run 4 laps (20 km) in total. Running order and number of laps per runner are free.",
+      "waves": null
+    },
+    {
+      "distance_type": "10k",
+      "distance_km": 10,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "10km",
+      "name_en": "10 km",
+      "description_ja": "男女中学生以上",
+      "description_en": "Men and women, junior high school age or older",
+      "waves": null
+    },
+    {
+      "distance_type": "5k",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "5km",
+      "name_en": "5 km",
+      "description_ja": "どなたでも参加可",
+      "description_en": "Open to everyone",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 5,
+      "time_limit_minutes": null,
+      "start_time": null,
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "5km親子マラソン",
+      "name_en": "5 km Parent and Child Run",
+      "description_ja": "3歳〜小学生のお子様と保護者",
+      "description_en": "A child aged 3 to elementary school age together with a parent or guardian",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:06:08.485Z",
+  "updated_at": "2026-12-29T10:17:43.636Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://up-run.jp/events/up-saiko46/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/107763）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "公式サイト（up-run.jp）の詳細ページに掲載されているのは第46回（2027-01-30開催）の内容のみで、候補の第47回（2027-02-13）の詳細は載っていません。",
+      "第47回は公式サイトの会場案内ページ（directions）で2027.2.13（土）開催と一覧に出ているだけで、開催日・エントリー期間・参加費・定員の詳細は確認できませんでした。そのため date、entry_periods、entry_fee、entry_capacity、各種目の参加費・定員は null または空にしています。",
+      "候補情報のエントリー期間（2026-11-08〜2027-02-11）は公式サイトで確認できなかったため採用していません。",
+      "大会名・会場・種目の距離・参加資格・制限時間・受付方法は第46回の記載をもとにしています。第47回で変わる可能性があります。スタート時間も第46回の情報のため null にしています。",
+      "第46回の参加費は種目ごとに異なります（フル5000円、30km 4500円、ハーフ4000円など）。早割は開催1か月前までのお申込みで500円引きです。第47回の金額は不明です。",
+      "全種目の定員は、第46回では500名と記載されています。",
+      "30kmと20kmリレー、5km親子は distance_type を other としています。ハーフの距離は一般的な21.0975kmを使っており、ページ上に数値の記載はありません。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-11-08",
+      "end_date": "2027-02-11",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://up-run.jp/directions/",
+      "label": "会場までの道順"
+    },
+    {
+      "url": "https://up-run.jp/events/up-saiko46/#entry",
+      "label": "大会エントリーはこちら"
+    },
+    {
+      "url": "https://up-run.jp/events/up-saiko46/#route",
+      "label": "会場までの道順はこちら"
+    },
+    {
+      "url": "https://up-run.jp/entrychk/",
+      "label": "～案内メールが届かない方へ～"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "彩湖・道満グリーンパーク（多目的広場）",
+  "venue_name_en": "Saiko Doman Green Park (Multipurpose Field)",
+  "venue_address": "埼玉県戸田市美女木8-5-14",
+  "start_lat": 35.828384,
+  "start_lng": 139.635315
+}

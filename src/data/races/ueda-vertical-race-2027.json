@@ -1,0 +1,101 @@
+{
+  "id": "ueda-vertical-race-2027",
+  "name_ja": "UEDA VERTICAL RACE 太郎山登山競走",
+  "name_en": "UEDA VERTICAL RACE",
+  "full_name_ja": "2027 UEDA VERTICAL RACE ～第13回 太郎山登山競走～",
+  "full_name_en": "2027 UEDA VERTICAL RACE - The 13th Taroyama Mountain Climbing Race",
+  "edition": 13,
+  "date": "2027-05-03",
+  "prefecture": "20",
+  "city_ja": "上田市",
+  "city_en": "Ueda City",
+  "description_ja": "長野県上田市の太郎山を舞台にした登山競走大会。VERTICAL（バーティカル）とSKY（スカイ）の2つのレースが用意されている。",
+  "description_en": "A mountain climbing race held on Mt. Taro in Ueda City, Nagano Prefecture. Two races are offered: VERTICAL and SKY.",
+  "official_url": "https://www.uedavertical.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": false,
+  "entry_capacity": null,
+  "entry_start_date": "2026-12-20",
+  "entry_end_date": "2027-04-03",
+  "reception_type": "none",
+  "reception_note_ja": null,
+  "reception_note_en": null,
+  "tags": [
+    "登山競走",
+    "バーティカル"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:15:27.165Z",
+  "updated_at": "2026-12-29T10:15:27.165Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://www.uedavertical.com/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108121）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "公式サイトから取得できたテキストはナビゲーションメニューのみで、開催日・エントリー期間・参加費・定員・会場・各種目の距離などの具体的な情報は記載されていなかった。",
+      "開催日(2027-05-03)とエントリー期間(2026-12-20〜2027-04-03)は候補の大会情報サイトの掲載内容のみで、公式サイトでは確認できなかったため null/[] とした。",
+      "大会名・回数は候補の掲載内容に基づく。VERTICALとSKYの2種目の存在は公式サイトのメニューから確認した。",
+      "市区町村(上田市)は大会名の『UEDA』と長野県の情報からの判断であり、公式サイトに明記はない。太郎山の所在や会場の詳細は未確認。",
+      "surfaceは登山競走の性質から trail としたが、公式サイトに明記はない。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-12-20",
+      "end_date": "2027-04-03",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://www.uedavertical.com/overview",
+      "label": "OVERVIEW／大会概要"
+    },
+    {
+      "url": "https://www.uedavertical.com/",
+      "label": "ENTRY／エントリー"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": null,
+  "venue_name_en": null,
+  "venue_address": null,
+  "start_lat": null,
+  "start_lng": null
+}

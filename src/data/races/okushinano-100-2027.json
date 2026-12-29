@@ -1,0 +1,193 @@
+{
+  "id": "okushinano-100-2027",
+  "name_ja": "奥信濃100",
+  "name_en": "Okushinano 100",
+  "full_name_ja": "2027奥信濃100",
+  "full_name_en": "2027 Okushinano 100",
+  "edition": null,
+  "date": "2027-06-04",
+  "prefecture": "20",
+  "city_ja": "木島平村",
+  "city_en": "Kijimadaira Village",
+  "description_ja": "長野県木島平村とその周辺の高社山トレイルを舞台に、100km・50km・25km・8km・キッズの種目で行われるトレイルランニング大会です。100kmはITRA 4ポイントが付与され、Western States 100の2028年予選対象レースです。「トレイルランニングと奥信濃が100年続くように」という願いが込められています。",
+  "description_en": "A trail running event held in Kijimadaira Village, Nagano, and on the Takayashiro-yama trails nearby. It offers 100km, 50km, 25km, 8km and kids' races. The 100km awards 4 ITRA points and is a 2028 Western States 100 qualifying race. The event is named in the hope that trail running and Okushinano will thrive for 100 years.",
+  "official_url": "https://okushinano100.com/",
+  "entry_fee": null,
+  "entry_fee_by_category": true,
+  "entry_capacity": 2000,
+  "entry_start_date": "2026-12-24",
+  "entry_end_date": "2027-05-09",
+  "reception_type": "race_day",
+  "reception_note_ja": "受付は大会会場（スノーリゾートロマンスの神様）の受付ブースで、ゼッケン番号と氏名を伝えてゼッケンと参加賞を受け取ります。ハガキ等の郵送物はありません。受付時間はスケジュールページに掲載されています。",
+  "reception_note_en": "Bib pickup is at the reception booth at the venue (Snow Resort Romance no Kamisama). Tell the staff your bib number and name to receive your bib and participant gift. Nothing is mailed in advance. Reception hours are listed on the schedule page.",
+  "tags": [
+    "トレイルラン",
+    "ITRA認定",
+    "高社山周辺"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "trail",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "ultra",
+      "distance_km": 100,
+      "time_limit_minutes": 1260,
+      "start_time": "05:00",
+      "capacity": 700,
+      "entry_fee": 32000,
+      "entry_fee_u25": null,
+      "name_ja": "100kmの部",
+      "name_en": "100km",
+      "description_ja": "18歳以上。累積標高4,800m、関門7ヶ所、制限時間21時間。U29割（29歳以下）22,400円。ペーサー参加可（ペーサー参加費12,000円）。ITRA 4ポイント、Western States 100 2028予選。",
+      "description_en": "Age 18 or older. Elevation gain 4,800m, 7 cut-off points, 21-hour time limit. U29 discount (age 29 and under) is 22,400 yen. Pacers allowed (pacer fee 12,000 yen). 4 ITRA points; Western States 100 2028 qualifying race.",
+      "waves": null
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 50,
+      "time_limit_minutes": 630,
+      "start_time": "11:30",
+      "capacity": 400,
+      "entry_fee": 16500,
+      "entry_fee_u25": null,
+      "name_ja": "50kmの部",
+      "name_en": "50km",
+      "description_ja": "18歳以上。累積標高2,500m、関門3ヶ所、制限時間10時間30分。U29割（29歳以下）11,550円。ITRA 3ポイント。",
+      "description_en": "Age 18 or older. Elevation gain 2,500m, 3 cut-off points, 10.5-hour time limit. U29 discount (age 29 and under) is 11,550 yen. 3 ITRA points.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 25,
+      "time_limit_minutes": 420,
+      "start_time": "07:00",
+      "capacity": 300,
+      "entry_fee": 10000,
+      "entry_fee_u25": null,
+      "name_ja": "25kmの部",
+      "name_en": "25km",
+      "description_ja": "高校生以上。累積標高1,500m、関門1ヶ所、制限時間7時間。U29割（29歳以下）7,000円。ITRA 1ポイント。",
+      "description_en": "High school age or older. Elevation gain 1,500m, 1 cut-off point, 7-hour time limit. U29 discount (age 29 and under) is 7,000 yen. 1 ITRA point.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 8,
+      "time_limit_minutes": 120,
+      "start_time": "07:30",
+      "capacity": 300,
+      "entry_fee": 5000,
+      "entry_fee_u25": null,
+      "name_ja": "8kmの部",
+      "name_en": "8km",
+      "description_ja": "中学生以上。累積標高380m、関門なし、制限時間2時間。高校生以下は3,500円。",
+      "description_en": "Junior high school age or older. Elevation gain 380m, no cut-offs, 2-hour time limit. High school students and younger pay 3,500 yen.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 2,
+      "time_limit_minutes": null,
+      "start_time": "14:00",
+      "capacity": 300,
+      "entry_fee": 3000,
+      "entry_fee_u25": null,
+      "name_ja": "未就学児／小学生の部",
+      "name_en": "Preschool / Elementary School Kids Race",
+      "description_ja": "距離は500m～2km。未就学児・小学生が対象。",
+      "description_en": "Distances range from 500m to 2km. For preschool and elementary school children.",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:16:14.979Z",
+  "updated_at": "2026-12-29T10:17:40.359Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://okushinano100.com/）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108133）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "情報源は公式サイト（okushinano100.com）の大会概要・エントリー・アクセス・NEWSページ。公式サイトは2027年大会の内容で、候補情報と一致している。",
+      "開催日は公式の「2027年6月4-6日（金-日）」の初日。主な競技は6月5日（土）に行われる（100kmスタート5:00、シャトルバス表より）。",
+      "回数（第何回）は記載がなく null。",
+      "定員2,000人は100km 700、50km 400、25km 300、8km 300、キッズ 300の合計。ペーサーは含まない。",
+      "100km・50kmは2026年12月25日に定員到達によりエントリー受付終了（NEWS）。25km・8km・キッズは受付継続中。",
+      "エントリー期間ごとの参加費は区分が複数種目にまたがるため null。参加費は種目別に categories に記載。",
+      "キッズ種目の制限時間は記載なし。distance_km は上限の2km。",
+      "25km・8kmは2026年12月時点の情報に基づく。受付時間の詳細はスケジュールページ（未提供）にあり、受付形態は当日会場受付と判断。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "100km・50km エントリー",
+      "label_en": "100km / 50km Entry",
+      "start_date": "2026-12-24",
+      "end_date": "2027-02-28",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    },
+    {
+      "label_ja": "ペーサー・25km・8km・キッズ エントリー",
+      "label_en": "Pacer / 25km / 8km / Kids Entry",
+      "start_date": "2026-12-24",
+      "end_date": "2027-05-09",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 1
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://okushinano100.com/raceinfo/",
+      "label": "RACE INFO大会概要"
+    },
+    {
+      "url": "https://okushinano100.com/access/",
+      "label": "ACCESSアクセス"
+    },
+    {
+      "url": "https://okushinano100.com/entry/",
+      "label": "ENTRY"
+    },
+    {
+      "url": "https://okushinano100.com/news/#news20261225",
+      "label": "2026.12.25\n                                                100km・50km、エントリー終了のお知らせ"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "スノーリゾートロマンスの神様（SBCリゾート木島平前）",
+  "venue_name_en": "Snow Resort Romance no Kamisama (in front of SBC Resort Kijimadaira)",
+  "venue_address": "〒389-2303 長野県下高井郡木島平村上木島3876-2",
+  "start_lat": 36.826645,
+  "start_lng": 138.492676
+}

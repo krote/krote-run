@@ -1,0 +1,165 @@
+{
+  "id": "north-kyoto-100-2027",
+  "name_ja": "NORTH KYOTO 100",
+  "name_en": "NORTH KYOTO 100",
+  "full_name_ja": "2027 NORTH KYOTO 100 TRAIL RUNNING RACE",
+  "full_name_en": "2027 NORTH KYOTO 100 TRAIL RUNNING RACE",
+  "edition": null,
+  "date": "2027-07-03",
+  "prefecture": "26",
+  "city_ja": "京都市上京区",
+  "city_en": "Kamigyo Ward, Kyoto City",
+  "description_ja": "ロングトレイル初挑戦者向けの入門レースで、京都の賀茂大橋を発着とする1周約33.5km（獲得標高約900m）の周回コースを走ります。ロードや林道が中心で、日陰のトレイルや冒険感のある区間も含まれます。暑さを避けた夕方・夜のスタート設計で、かき氷・そうめん・スイカなど夏らしいエイドが用意される予定です。",
+  "description_en": "An entry-level long trail race for those taking on their first long-distance trail, held on a loop of about 33.5 km (about 900 m of elevation gain) starting and finishing at Kamo Ohashi Bridge in Kyoto. The course centers on roads and forest roads, with shaded trail sections and some adventurous stretches. Start times are set in the evening and at night to avoid the summer heat, and summer-themed aid such as shaved ice, somen noodles and watermelon is planned.",
+  "official_url": "https://go-trail.net/pages/north-kyoto-100",
+  "entry_fee": null,
+  "entry_fee_by_category": false,
+  "entry_capacity": null,
+  "entry_start_date": "2026-12-14",
+  "entry_end_date": "2027-01-31",
+  "reception_type": "race_day",
+  "reception_note_ja": "受付は各部門のスタート前に実施。100km: 7/3(土)13:30〜14:45、66km: 7/3(土)20:00〜20:30、33km: 7/4(日)6:00〜6:45、20km: 7/4(日)6:00〜7:15。",
+  "reception_note_en": "Check-in is held before each category's start. 100km: Sat 7/3 13:30-14:45; 66km: Sat 7/3 20:00-20:30; 33km: Sun 7/4 6:00-6:45; 20km: Sun 7/4 6:00-7:15.",
+  "tags": [
+    "周回コース",
+    "夏開催",
+    "夜間走行あり"
+  ],
+  "course_gpx_file": null,
+  "course_info": {
+    "max_elevation_m": null,
+    "min_elevation_m": null,
+    "elevation_diff_m": null,
+    "surface": "mixed",
+    "certification": [],
+    "highlights_ja": null,
+    "highlights_en": null,
+    "notes_ja": null,
+    "notes_en": null
+  },
+  "categories": [
+    {
+      "distance_type": "other",
+      "distance_km": 20,
+      "time_limit_minutes": 300,
+      "start_time": "07:30",
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "20km",
+      "name_en": "20km",
+      "description_ja": "7/4(日)スタート。ロードで山幸橋のエイドへ向かい、向山・夜泣峠をめぐって戻る最短部門。",
+      "description_en": "Starts Sun 7/4. The shortest category: road to the Sankobashi aid station, then a mountain loop via Mukaiyama and Yonakitoge before returning.",
+      "waves": null
+    },
+    {
+      "distance_type": "other",
+      "distance_km": 33,
+      "time_limit_minutes": 360,
+      "start_time": "07:00",
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "33km",
+      "name_en": "33km",
+      "description_ja": "7/4(日)スタート。1周回、獲得標高約900m。",
+      "description_en": "Starts Sun 7/4. One loop, about 900 m of elevation gain.",
+      "waves": null
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 66,
+      "time_limit_minutes": 840,
+      "start_time": "21:00",
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "66km",
+      "name_en": "66km",
+      "description_ja": "7/3(土)夜スタート。2周回、獲得標高約1,800m。夜間行動を含む。",
+      "description_en": "Starts Sat 7/3 at night. Two loops, about 1,800 m of elevation gain, including night running.",
+      "waves": null
+    },
+    {
+      "distance_type": "ultra",
+      "distance_km": 100,
+      "time_limit_minutes": 1320,
+      "start_time": "15:00",
+      "capacity": null,
+      "entry_fee": null,
+      "entry_fee_u25": null,
+      "name_ja": "100km",
+      "name_en": "100km",
+      "description_ja": "7/3(土)午後スタート。3周回、獲得標高約2,700m。",
+      "description_en": "Starts Sat 7/3 afternoon. Three loops, about 2,700 m of elevation gain.",
+      "waves": null
+    }
+  ],
+  "aid_stations": [],
+  "checkpoints": [],
+  "access_points": [],
+  "nearby_spots": [],
+  "weather_history": [],
+  "participation_gifts": [],
+  "result": null,
+  "created_at": "2026-12-29T10:17:35.880Z",
+  "updated_at": "2026-12-29T10:17:39.295Z",
+  "_metadata": {
+    "data_source": "公式サイト（https://go-trail.net/pages/north-kyoto-100）の公開情報から自動生成（2026-12-29）",
+    "data_accuracy_notes": [
+      "スポーツエントリーの大会一覧（https://www.sportsentry.ne.jp/event/t/108000）で未掲載大会の候補として発見し、公式サイトの情報から自動生成（2026-12-29）",
+      "出典: 公式サイト go-trail.net の NORTH KYOTO 100 ページ、イベント一覧ページ、大会FAQ。公式サイトは2027年大会の内容。",
+      "エントリー開始日は公式で12月14日（月）開始とあり、2026-12-14と判断。終了日の2027-01-31は公式イベント一覧で確認できたのは20kmの部のみ（モシコム掲載）で、他部門の締切は不明。候補情報（スポーツエントリー）の期間と一致。",
+      "参加費・定員は公式テキストに記載がなく null。",
+      "回数（edition）は記載がなく null。",
+      "ITRAポイント（予定）: 100km 4pt、66km 3pt、33km 1pt。",
+      "エイドは3か所設置予定。紙コップの用意はなく、マイカップ持参が必要。",
+      "1周回約33.5kmのため、33km部門の距離は公式表記（約33km）に従った。"
+    ],
+    "last_verified": "2026-12-29",
+    "detail_level": "light"
+  },
+  "entry_periods": [
+    {
+      "label_ja": "一般エントリー",
+      "label_en": "General Entry",
+      "start_date": "2026-12-14",
+      "end_date": "2027-01-31",
+      "entry_fee": null,
+      "category_id": null,
+      "sort_order": 0
+    }
+  ],
+  "motif": null,
+  "motif_color": null,
+  "motif_romaji": null,
+  "tagline_ja": null,
+  "tagline_en": null,
+  "hero_image_url": null,
+  "hero_caption_ja": null,
+  "hero_caption_en": null,
+  "gallery": [],
+  "voices": [],
+  "time_buckets": [],
+  "course_highlights": [],
+  "info_urls": [
+    {
+      "url": "https://go-trail.net/pages/events",
+      "label": "イベント募集"
+    },
+    {
+      "url": "https://go-trail.net/pages/volunteer",
+      "label": "ボランティア募集"
+    },
+    {
+      "url": "https://go-trail.net/pages/race-faq#nk",
+      "label": "NORTH KYOTO 100のよくある質問装備・受付・荷物など、よくいただく質問をまとめております。質問を見る →"
+    }
+  ],
+  "completion_gifts": [],
+  "venue_name_ja": "賀茂大橋 右岸（橋下）",
+  "venue_name_en": "Kamo Ohashi Bridge, right bank (under the bridge)",
+  "venue_address": "京都府京都市上京区",
+  "start_lat": 35.029552,
+  "start_lng": 135.756714
+}
